@@ -1,0 +1,2728 @@
+{
+  "source_scope": "383 exact pruned licensed modules; every mechanical header matches the initial port algorithm on unmodified originals; retained declaration bodies byte-preserved except explicitly recorded compatibility edits and the independently proved generic wide-reader proof refactor.",
+  "files": [
+    {
+      "file": "TheoremP/BitPHP.lean",
+      "pruned_sha256": "9a772fdf2bbe51ec878c5d06aeccc6cce7d76154e655ddea9cb7e4eee6cd1dbb",
+      "ported_sha256": "f8b2153a7d720a69f964386c02d1caa3a8f61b21391e17e0a8b63f467432a42c",
+      "header_sha256": "9968410587849f2ea168057c308e900aacd4d278d102b7207aecd9429d608f29",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Blocks.lean",
+      "pruned_sha256": "6540500e126b2097b34077e65dbd84f286510482049f5a01a4c50cebd20945a3",
+      "ported_sha256": "591287b1a5cddacc9ec19aa4d51e5622027201fc9236b52e883a3fa05f00e7aa",
+      "header_sha256": "81194cf2fadef7fc2970e7477b1e7272672bca432a6822c5a7e5593a4eb9f12c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CapsProof.lean",
+      "pruned_sha256": "fa00d1955ec1fafd3bbe4918976614c019bc0c31abb2009d57ec36dbee006757",
+      "ported_sha256": "2c34eda950037ee0ecbd3a097e225a9ec65ba764ed04a99d0e82400742d5712d",
+      "header_sha256": "2cdf85e200afbe6c73f7c248a43eef971975b81c2a1f2860dbff8c2d115d48fa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Causal/SizeConversion.lean",
+      "pruned_sha256": "99e8778432c4d4bcac736c5b9922bd8b6aef9e2239c48647044dd2975846bbcb",
+      "ported_sha256": "eeb3e7335ebe9b7b01de1d70e7e12c311b95f909f974909132b45f295f3d54fb",
+      "header_sha256": "07ca405896b7942ecbeceb552d76bafb74fcb0073fd99504521831186e0bbda7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Cited.lean",
+      "pruned_sha256": "0499dcfec10c5df3ddf207f736d74f9c018ca4ce45cf56835806e2f0fb83ca3b",
+      "ported_sha256": "6f4dcb9225c331b15ed7faa13066e83f1bdc20c347208ed5eeb280ecc43214e9",
+      "header_sha256": "895a0cf7a7e6dad71b7feae05e0e905eb47fefc30d652bfb99b13188b78d1584",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CitedOrdering.lean",
+      "pruned_sha256": "30ccb867c7220ff081607759d09b6c8058a182b41f16d641408bae581eb09d41",
+      "ported_sha256": "68d9381becee031da5b29f74e8e461a6a996e1171f3e25f88a72cc4391ed238c",
+      "header_sha256": "8e021a10ab96dd8cc788d05d3962be71085a61087fff26bc1632e529cf11e893",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CitedPlancherel.lean",
+      "pruned_sha256": "c384d00f2239f23911c45ab628b8fd76beb4e763afbb6082f62405b19bd1d8ba",
+      "ported_sha256": "a6b5c0b98d9011dca1c3435cc0477be51e2dc8f759994ed7d5e9334254889651",
+      "header_sha256": "251ab6c79a92962d2b1d1d92944fdf27ca23d31dcd5b5f6c2cf900238c087988",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CitedRiis.lean",
+      "pruned_sha256": "9792dbc50d97a3c0adb2236b2f1729d2977cab72fade728b813ffdface7b1cd4",
+      "ported_sha256": "da46f0313eed96070754534d1d28b9ff4b187b5b58973eb81bd85cc855f016fd",
+      "header_sha256": "e0c01bf97be20252bf60dd7066565a2a2dd55c05e61f05700c69d4e59636b94c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CitedStraightening.lean",
+      "pruned_sha256": "6c2ebdd7a9638fc318af6d2348dc6e87cc488947f0b5d4605b9cec8fcd046109",
+      "ported_sha256": "2c0facf396a74ef8a5e5b79bd177c6acea3047f1f128a6e2007d997a9cb10423",
+      "header_sha256": "dddef1af1cc373c9cf5f7ffed69fca2330462a809fa475291a5ecac25ac78a59",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CommonEndpoints.lean",
+      "pruned_sha256": "07a829643828ba14005e4116adc00e3d4e1a58618357c049b3c5af8a0dd0e2b5",
+      "ported_sha256": "98014216488fca7b47c4aea11b3ff155e178fe06e9743039f05dd4fcc26220c5",
+      "header_sha256": "2626c342cdddd1595a59cb9069d00f0b7552880698704e2408ea0d2d1c8a9ea9",
+      "body_unchanged": false,
+      "initial_ported_sha256": "3112a81ee5d57db08c0d800f1141b0028eef30dc3605f8bdd72f6ce638449385",
+      "compatibility_edits": [
+        {
+          "old_exact": "rw [map_sdiff,map_univ_equiv",
+          "new_exact": "rw [Finset.map_sdiff,map_univ_equiv",
+          "occurrences": 2,
+          "reason": "Lean module namespace disambiguation. Historical CommonEndpoints.ilean records both original references as Mathlib.Data.Finset.Image:Finset.map_sdiff; exact originally resolved theorem name is now explicit. No proof step changed."
+        }
+      ]
+    },
+    {
+      "file": "TheoremP/CommonFamily.lean",
+      "pruned_sha256": "aacf3fe1b3dfc064505d0af6044995091aa2eb030bf081c1922840e3d6bb5109",
+      "ported_sha256": "9a972014d6d144651e962e117f28ac04c0737f346a7e8175d05d2ffb6f37a601",
+      "header_sha256": "d12ad53d8b908793a3993266c0ee864113f8f7d088a6424085d3f3ad93d367d0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CommonLight.lean",
+      "pruned_sha256": "b70a8b69f1768483c222fab6dc9270f75d33f594e90342be58cb59b04b0899b4",
+      "ported_sha256": "871dbdeed1acd3c164e9766a550b93e231192ddbb913a544aee5cf88cf060a10",
+      "header_sha256": "da78e26c91c3660441b7b219197e0191da483d117b3df1e4473ce7bc6197e1eb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CommonPacking.lean",
+      "pruned_sha256": "9c2892908cf3784278a57ac0a978ea03b2e9a60d15ff99fb24bd3e45572f5384",
+      "ported_sha256": "f376bff934c41a29ddf696d09f7ea245615c2b55c12a96dc18251b4a177322dd",
+      "header_sha256": "d12ad53d8b908793a3993266c0ee864113f8f7d088a6424085d3f3ad93d367d0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CommonShared.lean",
+      "pruned_sha256": "16d24759bc43278f7d05d45741e56400bec41dbdcdcaf804085338694b33b78b",
+      "ported_sha256": "07134d45ec762d513a6af1e032160e2256330da98f47e583b6d6952c0178599c",
+      "header_sha256": "87b694e755f43fd2c227d9f4ac6a4766782d52464f642c6ff14637fda21986aa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/CommonWeight.lean",
+      "pruned_sha256": "8e48f842c71b6ac1a5844aa3f077222a8745efcd34fd521a04fbc2f0ca271ebc",
+      "ported_sha256": "e5150f7f39eecbe6185d5d28e93e01f4988fde0921d65f5900900523fe98e7be",
+      "header_sha256": "0879306e776bdda17fa97e0f20f147e039c7326e43f9d101de5835a25fb760fb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Count.lean",
+      "pruned_sha256": "9a53ddd48895fab00ad9ba6f03ae2493aa4ed89cde67014c1d18e163057b092b",
+      "ported_sha256": "5e742485ff1cb3d643232aa6aa5aa4c85eff345195304fda49112b92042ab4d8",
+      "header_sha256": "533bab3da40e2d17f0354df4b2312118afada3b33da0c3dda317e7db703f0d32",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Agree.lean",
+      "pruned_sha256": "2250d5803e8129c5e25b1bd67123c7b4399e7e68682989a2c5fc4af34daada7b",
+      "ported_sha256": "52d8847f71c630340e5fa27fa46670b72558caa960aaa6d3e33ce2da9452d66c",
+      "header_sha256": "47f8b6d356d2bba927539fcc5028c79ac9d6a08b56792fdbf4f64f49f00d8d68",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Assembly.lean",
+      "pruned_sha256": "e83f7e79e46ac5123f01cc1594edce3256c744387d88bc4610dca033d4dc9778",
+      "ported_sha256": "616d7bcdba460ae7ff4453aeca883f6d0698d4ac843cc201bdd44615c445461d",
+      "header_sha256": "86215b9fdcaa1caee73b8cce58788840d5fc3a30330c035bae25f9c414352aa0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9BlockCode.lean",
+      "pruned_sha256": "4ce3cd3138865803cbdd8bb91c5c2123bb569f2e1e25e16fb0a44ab153c9ae57",
+      "ported_sha256": "0ebf0f351f98a88910382b1fbd0f65d96588e4cab25b920b1a90e7e34a8551c8",
+      "header_sha256": "3219dfc8dde03b57b68a0bf5bc22b35da080d929f067c35c6230eca751248548",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9BlockCollision.lean",
+      "pruned_sha256": "32bb1ca5f295cdfb4be1e3f4fe7054132e69bebd990ac154f1ac7f9c2e872b35",
+      "ported_sha256": "35ac93c20f8d4df462818fa42d6674b7a98520ca879c8364c5d6e3306c05729f",
+      "header_sha256": "7cd52b6cc4f90ef09df985b9fb273496307e6e7ad61f3c63e6d390bee46f4d3a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9BlockEnc.lean",
+      "pruned_sha256": "5021a0a1a907c683c100ad06d4a0774b122a76f64ddedfbcc381c44e24fda46a",
+      "ported_sha256": "88e332a553e4f88149fd8053db0d0a91a6c7caf2d3838a909cbe52e0ff99ed10",
+      "header_sha256": "90700121eda4e479a08165d1b7fafcb598bbe7e46a83fbf25d08b93b31c65ab9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9BlockHeight.lean",
+      "pruned_sha256": "6b8482ce03a0455820ac0d17d2e50297463ec68f562b58f2bd8dc611779ca53e",
+      "ported_sha256": "f3cf55024eef9b93c47669c57d420909497399203ea9bd54e4f126bc684f2256",
+      "header_sha256": "18b51569543058b385ce616b22b3d439697f93dd47de7d9466ddd4285d368594",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Bottom.lean",
+      "pruned_sha256": "e4eb2ca8b6debb0df5d4a38e810f2e7f811b35d69b0af03db4b5071ae927d248",
+      "ported_sha256": "f2d854d8d2899a23e2b12b16238d90fb981a40338710c65232eebb07c492961b",
+      "header_sha256": "9beac5e4243e9169ab438db80fcc3cc042ccb73748737bfe52a1be9037650b0a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Causal.lean",
+      "pruned_sha256": "04539256ce5c9680a6e28547b7511beff7edf45c045b3723e34314379c2b4f7a",
+      "ported_sha256": "227fb9301a99f8cb2076bbf8e171339638544d73da5e4aa66fa39819b0ec8fe2",
+      "header_sha256": "6daed468c051ed1a38f2caf1e9b76159d99099b4a35f7d9ddd1275a9a8b24463",
+      "body_unchanged": false,
+      "pre_proof_refactor_sha256": "c3f946c3ebe30504e1194b03e92d4b1081cbf0ac5a54d0bdc059d9cc0ee6ff24",
+      "proof_refactor": {
+        "theorem": "TheoremP.Mobius.Stage.Ordinary.reads_of_wideReader",
+        "theorem_statement_byte_identical": true,
+        "theorem_statement_sha256": "524699ef376d25d78efe22a05e6e6c261546f10babf499e625554571ef9962f9",
+        "change": "Add separate generic domain/input/layout/ReadsImage helpers, abstract the concrete good restriction set and network objects away from constructor proof checks. Replace only reads_of_wideReader proof assembly; existing mathematical lemmas and exact published statements unchanged.",
+        "new_helpers": [
+          "ReaderInputsR",
+          "ReaderPackedR",
+          "readerInputs_factsR",
+          "readerLayout_introR",
+          "readerDomain_introR",
+          "readsImage_of_readerDomainR"
+        ],
+        "exact_patch_sha256": "ad6c7b5bb64fb42ef82b49825996b885ef6f24453c73608f803d22204aac96dc",
+        "verification": "Isolated same-statement narrow stock con-ron --verified --jobs=2 accepted 13,168 declarations. Final rebuilt full export accepted by stock Lean, NanoDa, and con-ron (39,570 declarations); official Palomar verification pending."
+      }
+    },
+    {
+      "file": "TheoremP/D9Centers.lean",
+      "pruned_sha256": "45b6ab63303c544ea5bd766259aad7ce2bf90c9ce078e4cf75f6fc7e70cd117c",
+      "ported_sha256": "67c0204e3d9839909632f634891ccc0a3daea7cdb7bf2344ae780e55911c44f6",
+      "header_sha256": "873a7724cecb2d805c59ab24d5ca9e9d15aee6782d403bceaacc96286ce43900",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChildLit.lean",
+      "pruned_sha256": "291b58c7a82c25da36b4a2083f7b3bc9cce78fb7813926fc81ce5533cad1e526",
+      "ported_sha256": "59466ae17d0953648ffec86403c63c8d51b621e64e51c84101b43f68e32d8674",
+      "header_sha256": "f79e21012c372519421d139837fee9ec961010f970d8acf98a5509cabeaaa23a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChronoCut.lean",
+      "pruned_sha256": "223f406d7ceaf4b8e2dce68e270107335148fb4848bf4b43df2a582a55ef11da",
+      "ported_sha256": "22d81e0de39d893e551f44ef1e38fb4e623eba8d376e453e071fe9ede9811d8e",
+      "header_sha256": "6fb1a7ae91f2246760e8ee0d623e85cfd7312f7c6dc681e719be9348fc97b9cb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChronoLane.lean",
+      "pruned_sha256": "4b48540fe2be647d228929937e1aadf7acc9f38a1664b2813b166924083a525a",
+      "ported_sha256": "cfae1850204f59d813f22f07b74f859358ad92433a9739e2fe9308950663aa22",
+      "header_sha256": "5ffacd98e4e9f8a247333f2dddfe5da6170d312447405ddbb209f3dcb70a52bb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChronoMeta.lean",
+      "pruned_sha256": "efb33070a5fe60ad63710cd6e06bd7a4dbaa3dae425b9bc849beaf82c2edddc8",
+      "ported_sha256": "3c5b366504036aff37bc3667673cdf8aa873c3161469050afdd6d30f3364f84b",
+      "header_sha256": "0bf067ccbd45bdfb066ed826d3239b8b04cab76988eb2fd9528f6b116be28b74",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChronoRoles.lean",
+      "pruned_sha256": "7c9c0ea68b669ca632bf03da39003e34aeacc1d5ac363793bc5f796e313a934c",
+      "ported_sha256": "9d650e54918b25086b8679eaa25425da0aaf11d216f49958f9947c626fe4ff03",
+      "header_sha256": "6fb1a7ae91f2246760e8ee0d623e85cfd7312f7c6dc681e719be9348fc97b9cb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ChronoWitness.lean",
+      "pruned_sha256": "431e5cf3792b9ab8b2a57dfd82b0dfb95f890797dfcdee527b376dbac995a572",
+      "ported_sha256": "4d87a29daec643e9a778a24553b21aea9a2711a3a61ae3f33ca6144d20f02a66",
+      "header_sha256": "9b7a56b48ceefe16f53aafead4cd16447b9d805b2af9636dced60ab784386102",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassActual.lean",
+      "pruned_sha256": "9869b4bc1d8d02b57199a880ffbab72cc28af4635769a0fc7dc45dee1ba9ffed",
+      "ported_sha256": "28ce5aaa6d2921f3302fd10b4ffe31c4ce3fd0239010817c623d734411a76696",
+      "header_sha256": "4c3399f99ad330e9c9daa084065af3a7d022bfacef4ccab04b90f90bc702f98e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassCodec.lean",
+      "pruned_sha256": "5e4462faf4ca0882920ac68dfaa0647d6d68d55dcd1f28107950dc9bcdd5bae8",
+      "ported_sha256": "892d5df283e7d46e262972f8a8832162e1504ab0885c65b155963bff434393dd",
+      "header_sha256": "0310749fc76648515d0730f896813c10e05c2caee518a107e5a609587d9c1c84",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassCover.lean",
+      "pruned_sha256": "0a392a64ce300a954955f2a2b72fcf0a63b9dde3dda1bbbff5dcf50eaa578962",
+      "ported_sha256": "4c74a1a839d1333274d837617979d829878d6bb8ea50872a36c62418f2f7533a",
+      "header_sha256": "d29a4e9ae681ac54acde1d55bbf316f56160c4c96694b98b0490d58f3fab2f33",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassFlags.lean",
+      "pruned_sha256": "62a5db00721e0e8bd88e07893bb823c490d56f4b46a079341b6d144a7455e6cb",
+      "ported_sha256": "81a7cbe68ddc3e1d8c46da6d5598373b7de34ad99baa2bf876993a14d5a21830",
+      "header_sha256": "48684a1201abf529f40e6ca59883c291f984fbf63d8b2d5394a21071acedde9f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassLanes.lean",
+      "pruned_sha256": "3680aada70bf58fb53f26bf4e9d4741dc0c3477b15c74158bc582af90b66ef6f",
+      "ported_sha256": "56a2073e789bed989f1553c3c8a8eafa17ee72b1d91ae786537abfa7941cf657",
+      "header_sha256": "46c644502256af8a80324b2541c5a0ee25bb210a89f7084e3339ad2965f50fff",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassOverlay.lean",
+      "pruned_sha256": "251d1c77caa61ca115e6d1ed66c761153ce4fa19d7e563dfc55ad335cfa28471",
+      "ported_sha256": "01ae88e0c08baddf9c8a0a5c3af408d42feae1fae88de7fe759ac2c5c10da481",
+      "header_sha256": "b7b8153c582b41d20b8f38c3bcdfe3a0141242501796334c6caa1bd612f782ca",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassPartner.lean",
+      "pruned_sha256": "36853032a024ede89601ee91163b0c7e9637e4a7b9a55a4cbe5bd739b4795087",
+      "ported_sha256": "4689ad7fa0aad81df26b0374c0fcdff13e0d1fda944ee8f25b7d7f3367c5360b",
+      "header_sha256": "2d15994308dc8c5d6c0af75ad16d37375d5b2d9125da9210633b516a1deea1ad",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassQuery.lean",
+      "pruned_sha256": "a98243e0587dd35b5ef52e32b17565440f56d8c2185ea468c2d30e31645405bc",
+      "ported_sha256": "aeabbf86de71ee85d0b5c9d50407657bd4f6a350be6c34b453ce599d642fb696",
+      "header_sha256": "e4de96e2cd2294fbbfc7bb02395465f86976ebe524ea2ede2942f66ed5ff1dd0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassRead.lean",
+      "pruned_sha256": "c1e1f5ab551fe42a1b93d2c989a38b58191376b5378b59a9d388464f38914cc4",
+      "ported_sha256": "5b3003e26ca463b1077f9800e521fbf842b0d8580c52aeb7b5dd4d74486b3226",
+      "header_sha256": "bf677b844675618cbfacc49c2fd85cf387b7e507f63de2c25991773780c3dee7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassRemainder.lean",
+      "pruned_sha256": "2e8398138a27614e9fdd60bfc42869d46ce98e25fd49c49f8076dc3616126040",
+      "ported_sha256": "0e46e9318e6395760ca765cefca3a2009a8ce58bceb8b4bbd7fe4be76f4654d6",
+      "header_sha256": "691e885ca78ddfb13d905d8722d20b0b09caf28d698e8ca3ded569619b46a715",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassSample.lean",
+      "pruned_sha256": "8a36970adbe59d9a6fd2cb0d396bf78719be282ad66fd4bb56e497dfeca3bba7",
+      "ported_sha256": "e5fc8a0d00e428889fa40ebef7ba9a06ce8012ded0a52dc3cae2f0f390f0fbf9",
+      "header_sha256": "d4e46ac2c390cec71a3f3c5d1a74521ace0aa50d6a1c944cfff8f85e5e65de52",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassTape.lean",
+      "pruned_sha256": "e4b52b86a8d4b216535c35db08e4052682ef48f5a70a9e7dde7c80d7c518f3da",
+      "ported_sha256": "fb704007030a8a13ebf59758aba0dece90b4a7c0456f9851574c4d0fb799e30c",
+      "header_sha256": "9130531d923c6b9280eb7dcb5d2511a355505eaac931ffec5f1212cb50efe8a4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ClassTrace.lean",
+      "pruned_sha256": "818f93776a4add6594bc23a17d0bdb03d9e0ec79fee364be1b5714f1943c1b6f",
+      "ported_sha256": "58034f0af88135c99f1b98959dbf951bbc948109cc6aebaa62a20201ab1a0c13",
+      "header_sha256": "89a68463686e94a56e4b7471f0c302d145691c4b37efca6d4e0cdd483c8786d8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Classes.lean",
+      "pruned_sha256": "04864b6f43dd0c015f0465e55a7e4da607c2c54d5ca8da8f4b5577951baabbbd",
+      "ported_sha256": "d7aa3a33ba9994e1fa1404f263d1b2161042b1bb746f97c1bb3f236f3892c5ab",
+      "header_sha256": "fb191c6ac7a0780cd49c423bcc1e864e08ba85005356a21056f132ab9d3a63a8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9CommitBridge.lean",
+      "pruned_sha256": "71e7149348c61e5f18fe872e92cd8816d57a36c1142f0a6a747f6bb1e4bea8ea",
+      "ported_sha256": "884dc49e701d959bf397c69c0df0c6804773c824526f3682506a26aff6992dbb",
+      "header_sha256": "ec455c8f9434a0fe95c583c92280489d3d05dae52b62551b5f21478558be1980",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9CommitTag.lean",
+      "pruned_sha256": "a041ea35d2eb4bbdd40d6fd64efd7d4f1817700c29c20fb09e1f520a512043b7",
+      "ported_sha256": "10d3202352a97f8d314483dd2641e42044ea0b2c4384b4599dbee30f5a8fce52",
+      "header_sha256": "007ed2a7cd48c5da98771fc30ba3a0e54ffa026f1377fc1d0b59e63e7af37d94",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Count.lean",
+      "pruned_sha256": "918996454db259fe40c309624debce8e0e1f8532ec9956dccce81c43022b9e7f",
+      "ported_sha256": "053aac59a0ac23b70116dffcfca4622562d9679c0332c041eea65284aa82d5e0",
+      "header_sha256": "8ca37e3101f529aa37ae5d0437a7f7d0d2adef3351242d00b0c5ba45e36e2522",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9CutCenters.lean",
+      "pruned_sha256": "b0f9d48a3b6d9b91a44709e4f312e183e05a3e3141cc7a6cb1440c496e561b3b",
+      "ported_sha256": "938865e4c405cf083225a9644a5f3986b51f0efc0160bb616e8ff6655c159a25",
+      "header_sha256": "b8c6c4060fe7965b1acfee64795dbc5c784e2decb7e8fdebdb15fd87d2fc005b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9CutFamily.lean",
+      "pruned_sha256": "6b3a33678ab18130e67330893cc2a572192d65b3cc8b410bb02a6cb3eb0de5b8",
+      "ported_sha256": "a16eb52d204e6f7017588ae88b39479224155525c4d20f63327faa71ecfc78c6",
+      "header_sha256": "b891b356df562935d5ac51ece3c33ae8073d7c5ecafc31b9b71637e1fd22c96b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9DecodeStage.lean",
+      "pruned_sha256": "bf020047573cfe3952af502742a2661dfb5a1e94fa7510cce220b0ed145a3f72",
+      "ported_sha256": "8d968e6af0721a9bfbf47eeb41a8d2aa999051eb4561f295ba60cf02e8761ead",
+      "header_sha256": "07a11684e10a24a5ca3f20679b58c7227f882443c6addcccf0d00622ac136158",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Decoder.lean",
+      "pruned_sha256": "88ceb088b83817172c721f7962e9ecbcaa55712889d5ecebafb0d482e64d5221",
+      "ported_sha256": "e95925945b9059ecce65d4b9f3f864fdf798fc2afdfff064597a4494e36a8bb7",
+      "header_sha256": "37bdad619970c62191c9005aa38aa362862f0c1a92123dcb686de4876cfe75d7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9DecoderState.lean",
+      "pruned_sha256": "12f746f0ea7106bcf30f911a18f06703b5fe04da2d23166ff9a822a187a87c97",
+      "ported_sha256": "ad074e0155418f1ae1fce5bc96e3753b11cf3804df45eb4ef6bc5a43fb6c3e4e",
+      "header_sha256": "3552086c152da93d4fcb85cb870ae80bce40616f50d5ae097d176e2579f6ec45",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Delayed.lean",
+      "pruned_sha256": "3f29f369cadbf82ba5f68224fc82748c24e04942ae4a5f3f01e38f0f5c466f41",
+      "ported_sha256": "35ab120ec4a0bc814c0dc7772fd043f109527b1520dc2a04f928d582da55c46c",
+      "header_sha256": "4577fe129c6270b28917cb8bdf31e56dbdc193de0dcd48ec5c866f2c839a4cb1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9DelayedTree.lean",
+      "pruned_sha256": "50e1141aa4d6e031fb3f028f7ff45ac159d75a5a9f9d169de4886974ffaa1cdc",
+      "ported_sha256": "1326f3ea3e65661f1f596ed356795d58d434b4956a2e2ab6e958ecc42f118212",
+      "header_sha256": "64baba5ca2ee3e2d5400b2f9a89dbf2d7025e09f42e9423431023a75bdcd9275",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9DelayedWords.lean",
+      "pruned_sha256": "32f0eaeff7a6dea65d5b5e72f1ed25fb5d1e3d5236cf31f10ac8da08911130fc",
+      "ported_sha256": "706d9df88127d613cf3b31283ce4c5f942849eaf3333e39283f18dd67ed04977",
+      "header_sha256": "280158ad93c9a5161cb42810d518bdb76deaa998d8ce44dad127c455ca3f3505",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Dense.lean",
+      "pruned_sha256": "17b00f460c5d604f8efbc8d8f101233f2a9161a626330f3ad2285dfbeba6bade",
+      "ported_sha256": "9a91dff6bd6f41bd664ccafac2e3772df8c0a8227ac1b113a90869d1d989f00b",
+      "header_sha256": "c93d2a22f5a7751d1d2ddc1e17de8783e3cfb91a9f4836de6b0ed4735624b37e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9EdgeNet.lean",
+      "pruned_sha256": "8c32e234d279c258e94ed6a2ddb9128edc73f4733cb9443ddb414318bfe854e5",
+      "ported_sha256": "c711958f1f83b02d831a81edbcbcd997554737c3ad766f491f1b609a9c9869a3",
+      "header_sha256": "5e9d2d8dce5c11d5e5717a319ad29c1f7fb01cb166cb1a68b834d224935628db",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9EdgeRead.lean",
+      "pruned_sha256": "382c95de59dd358fd6bfe6c5af6edb37ef4a8ff0d2e97f309bc25e3100887374",
+      "ported_sha256": "3c0fac13a7a43df57cd4b31e8f908463462e39b71def21b063200779992cff1b",
+      "header_sha256": "ca005b926ddb2514391aaca74409bb6581c90fe333d04d317b9720717f19df4e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Enc.lean",
+      "pruned_sha256": "25fd2542df6058031314c7fe0a06bb9dd34d174c18c719c5aa961066b936940c",
+      "ported_sha256": "bdc9f444f8d698f353d12c5fa006fc18bba8788abe09bb7fae01fda02e7137ef",
+      "header_sha256": "95d42a5617bdf5c149b3e145364069e4e28ada91af38a49ddb9a2c389bfcfe08",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9EncLayer.lean",
+      "pruned_sha256": "cdd2b07a0807ccc9df14514df5f6d04e2b32d7120850dcb76030d6d8c6a701bc",
+      "ported_sha256": "6c2ccb24983d947db52476fb3eac177374b958d99afd9d8d37d80117da443afa",
+      "header_sha256": "b7482332bdbca8acb0f132339369147e29e4313ffffe1948ffbb0a6aa5c2f05d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ExtendDet.lean",
+      "pruned_sha256": "6dc003c11d846119059d6a79bb29439dc32c71459686d4ddc586ade009573738",
+      "ported_sha256": "3128c3cda086cc0cc1e3a8d88c5b9ba91d95c85f4d476c7b6515e249fff17679",
+      "header_sha256": "ec1cf1a02f8a3e58a42d0497dcafb977a9802761a2d1d6761a18072f0bc51071",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Extras.lean",
+      "pruned_sha256": "9a0b3d5792fcd11f6571334f4743cb249743731169e5cc9e0d1f8eabdb3115c1",
+      "ported_sha256": "d81dbb24ffec86c225871486f75dce2967d59265afc82ae277a75c7657a2a1cd",
+      "header_sha256": "4d2847aa96eeef838c612bd9291efba3298238276950b5a5b591ef09819d8166",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FailLeaves.lean",
+      "pruned_sha256": "ec8a2156318e3adb2079d0890e78d54138e825e43cec2958fa69188c8cdaa510",
+      "ported_sha256": "dd76b4e7d4a11efb4ae283989f39c5997e468908ebbf7c0a9a44a1d4cb3d8ffb",
+      "header_sha256": "42119b8d6f870e1fe4996a80d6e27a3991da0302f740ced5354bda932f4ed018",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Fb.lean",
+      "pruned_sha256": "c7153e653d91204c9148a10297f9022dc0ffdfbc42cb35ec1e1050479dfef551",
+      "ported_sha256": "3b97bdd5a555aa4aef86abd21f86626ffb1110238162f39323bd4e1efcc1b53c",
+      "header_sha256": "b4931846dbead83452496eca8b4823e1c757cad37b49d095969dbdeddc0b0b36",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Fict.lean",
+      "pruned_sha256": "3c3fe2cb822105523861dbf6f951163a60c663ec1fb1cf33c44ab160689f562f",
+      "ported_sha256": "195e00a148f88241cdc2264a83c47f43f8daa22330e37e48b258f3e5f4fad654",
+      "header_sha256": "9a7f8dfef01d093a0d7d4f4cb2a4c3d059e7ffb9ff170ea53f93408225aa7f11",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FictDec.lean",
+      "pruned_sha256": "3ca0617c1b3538c7105e2df39cf06f7918fbe341317cf73d42316197c67f25ea",
+      "ported_sha256": "f94dbbd4ceb31b81326604b6bc2b2d848dd32e38d05b3251f9943284cc5ee500",
+      "header_sha256": "389afae9eb4a88297153c410d1fa505356a3884c5756e014d995465fb72d0546",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FictDisj.lean",
+      "pruned_sha256": "df980f86f38e73acc5638a3698ca21baf22d05e88c60854b4597aaf472d9b599",
+      "ported_sha256": "e56f62ab1cacea2882663e42fa26adfc98a2c3e66c965a1a0224b80a75892e03",
+      "header_sha256": "07ce432bbdc59bbb38403562dab42a983375903f7e1838d6aa98bf5d0e849178",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FictFull.lean",
+      "pruned_sha256": "5d413795ca3929713f4653d3bd0e6da074c466731356dd5144e45362681e5091",
+      "ported_sha256": "f73b78843866757e2adb8b3af5e3a166ac2da9f33a6767a96c0fd763380c4f9a",
+      "header_sha256": "174c9a65dae69dc98f8cdf4f56539b3637d5030c08cb68c2b377d5280913b377",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FictState.lean",
+      "pruned_sha256": "260428ac5b04132b9d6c2c9775e1e08459621a61dbf1c047bb856ca8218d48d5",
+      "ported_sha256": "f923686f72a527b972335dd53d1e99a173e41638d670bdee13a5ca111411c0d1",
+      "header_sha256": "3552086c152da93d4fcb85cb870ae80bce40616f50d5ae097d176e2579f6ec45",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FirstFin.lean",
+      "pruned_sha256": "4f424592b44bcd6c9269b9693b43ee51563a89aced5e0947d2c4449ae45e44be",
+      "ported_sha256": "759d8b51c9c54fbb67c61609a859dcb2b0caf4bc2d0d26855c53a96947c5724e",
+      "header_sha256": "c3511593e53b804854adc94bc30b6c7199889162a98e8ba10fa8e354aae4e71c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Fresh.lean",
+      "pruned_sha256": "fa322791267f8a1675f1e45a6110f71d5d7752c5bce0342a58a7b6675e7ffc69",
+      "ported_sha256": "60c0980ca848451953c6242b93ac1e733a5db9fedabc2dae2d9937fab5cf65a6",
+      "header_sha256": "dd0579776ad8e0c55f21a5bd04c3097b4f4711b05fb5734301a93ec013776cae",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9FreshWit.lean",
+      "pruned_sha256": "4d31fd4b6b32ea669c4a000d7850cf6bbd9d72d07bea873feb165138b6a0b50b",
+      "ported_sha256": "eba7f55aaa253b132df8dba9d7b7faf825a3e9bf545d18f9d3c42621645ee498",
+      "header_sha256": "07a9569a37dd92c5cad90f7cf3972b9e0d0708a3b4c70476f69bc8725986d2f3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GateMid.lean",
+      "pruned_sha256": "dc4249e6a59b625d658a1dfe8f786e06bef9a9448f2a62590bdcf162051adf2d",
+      "ported_sha256": "439638a906b0cabab19b398bbc8748c7a88e2e633f5532b585d4b7f7604ab8d5",
+      "header_sha256": "3fbbf44e3ce34f704c61529ba9ccf71d9c459676050864db5b1c9625b71ffc09",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GateP.lean",
+      "pruned_sha256": "b279d9a0b01b4b9b1d1eeadaa11d515fb7895f3f537ec64b9cb6d7c80c9deafb",
+      "ported_sha256": "3878ff032b762c0bae32826780d6d280efa73e425e44c16c1986f2e66dafc79a",
+      "header_sha256": "f10b1d41ca7460e97bebf9f35bd94f461a3932b0c788ec789a615b6928459e0d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GateUnion.lean",
+      "pruned_sha256": "3ab86b2464847ed15fb10ca7920651c1577ddf90267e595ccdaf00087cf40160",
+      "ported_sha256": "1932da5fc7873cc7d98fa420e48d08698ec8e403bbccdfa35dcf61ff7becd221",
+      "header_sha256": "fb92a746a61566a54c74b74d55e13a2ee13dd6d9def9c416bf9df20c6fb4e48d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Global.lean",
+      "pruned_sha256": "e0f407b8d79be868edcc7e3125b22ef3eff907089f63b28f760e277a32296291",
+      "ported_sha256": "1ca44040eb09dd440e79f9c99d0838bf2cf91d0efef8edfbdc5f438e0f655a97",
+      "header_sha256": "79892ae49d7fb6a7002b4a333b630a3995fe221cfd14c612fd1353c012207a44",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GlobalSweep.lean",
+      "pruned_sha256": "ef01889d3e86c4d079551cb99d825eed78215b11f4a7a73e4525fc9662de630c",
+      "ported_sha256": "e627c72340ce7d048c0fbd959770a4c5e35cf253e04f6eb28d900cf99f92089e",
+      "header_sha256": "57b0976ab4288315224b414d928388118dc84a770a9d6707bad1ad8775d13649",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GoodLayer.lean",
+      "pruned_sha256": "cad4085b1ee2150cbd949f2810ccd32713a0a4c553be11c61f83e1eb10610674",
+      "ported_sha256": "b01ddb612c96c86edd9e61d96985353b3ab1535106dcc2de0f692a8c04b98195",
+      "header_sha256": "4578d7f8fb294305a60fa1cd18b8128380eece17e0eb56ae02b4bd1ceebbc4dd",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9GoodSample.lean",
+      "pruned_sha256": "635d849f6c9ed77ff2c3660aff930b8a4646cf0ef1b9102076cf6ccc2e64ceac",
+      "ported_sha256": "ab161da607eb82f9093e09eabdc3dd57e957db2b798e7bfe2d4a942fd68d89be",
+      "header_sha256": "49849e4a5778e600b2f77e550980af88e03c7ae1ab8652a7f1073cb4d2af1a5b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2Regime.lean",
+      "pruned_sha256": "298d52c760b90445528f3c7fcef0c89c7629fca6565e72450045f0da453bd8a0",
+      "ported_sha256": "7b8d964def7e01621f8157845dff1535ae68c9bfd8c6a766bb1ed47af026c21a",
+      "header_sha256": "b16fa24d70bbd154b961cc8c252e59d85fcbe1edc8d7cbbf5b44b2e85d275a91",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2RegimeX.lean",
+      "pruned_sha256": "7274c1ce90138067468ad525eb09800fd9a62d13e023b861d19652ed7feb4f3a",
+      "ported_sha256": "8f60448651c70486d5ad4f888066e2b2f26084ff69cfa51ce6ec4d7b4f9d7eb5",
+      "header_sha256": "8926019bfd98d5f5265d8e4571267d0fa91daa6839c8a04102b88991072e61e8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2Top.lean",
+      "pruned_sha256": "3078a6ef52f9fe6e3d93a16f147efb49dab140489c3744ee605649be9c6e8529",
+      "ported_sha256": "3885c7e7723bb9d579ba789536e3185075a2e4a4d23065c7ad32b21e68100280",
+      "header_sha256": "62286801b85bb617eee01cfd4d7109a4dafeceb82f7a4c5272d879c42408c976",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2TopLit.lean",
+      "pruned_sha256": "7d34a82ae4a9e90465b4157a7c71a1849b50c16e4cd52336f744c60bbd9c4a62",
+      "ported_sha256": "d2bb24a353e2a2e0c12bf28e085454ed07352c5389e3ff972c4f561e7b576180",
+      "header_sha256": "b16fa24d70bbd154b961cc8c252e59d85fcbe1edc8d7cbbf5b44b2e85d275a91",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2TopX.lean",
+      "pruned_sha256": "cb9427fef77ce63567b6618e82d2482a03787af796c5cb0d778b10ef9a107471",
+      "ported_sha256": "ccdfaf8f773c494cd80f52884f43cd0bc3000c8e55413861abbbdc073d429f8c",
+      "header_sha256": "52d1b8a74be492bba7fdd69de3117c61b6d13941c81a90b2730bc18572334ba1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9H2Window.lean",
+      "pruned_sha256": "a4936297ab78b5c1aceb710ecbd1b2318049b490535ca631e0a233e62d0df483",
+      "ported_sha256": "8a87a56129c68d79ce4fe4ba7a3e45bbe169b3ad458d5ae144c9ba6bc65c8e13",
+      "header_sha256": "c5a407696de9f28a47a32aae32338588993524e24687901974788708d4ac7100",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Half.lean",
+      "pruned_sha256": "b502bee71c07ec809b840880738be77dbf0a677262b8bdc9beeeb8570bd92f6b",
+      "ported_sha256": "ed802614441cd4d1b5083971ef1fbb657f438f4b761f33b288a66c06e94716e7",
+      "header_sha256": "a4850d645682463bfcf5c8a175bb4abac391885e91e9045140a3638b74200adb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9HinjSplit.lean",
+      "pruned_sha256": "f0069741301c385f75a0ba92f4897964dfa5e0f15f1398647c6be18fdaf7c216",
+      "ported_sha256": "6ffeb8e051c5d6b35fca9759d8b0d162cd82fb599617507988e36381e4776b75",
+      "header_sha256": "3e499707fd381a3f889dad7fabe9f7a8867d75dcbe62b6670b12494287c84fd8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9HsatGood.lean",
+      "pruned_sha256": "a2ebf2892c02ae9a5a373b5d17e8cb9a78c2f0cb4f71259678e595b455b2cfd8",
+      "ported_sha256": "1f78739e733866ad1ce939a5413e42cb3b85385011a94c1b7c5ef648717d9698",
+      "header_sha256": "9707aeacc3fe0dbc80f4e79dd4434e8b63cdd3a9505ba671ed97a86d472b7ec4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9HwordsSD.lean",
+      "pruned_sha256": "513c57cf721180e09a975f49f67c95d54c2d4f0d767dfec6fdbb3e80e021f453",
+      "ported_sha256": "a34f50888592a05be9035fc339ffee11f8dc26c1187cfd2c4db22f03cca8949a",
+      "header_sha256": "7a9528012f4750bade603b37c5d775bf3e1fad0696449167f46d80dfc66dfaa4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Idem.lean",
+      "pruned_sha256": "a8ab57296d3cde043b96a049563d0f6f442338e4423f0df32f5c29b211899896",
+      "ported_sha256": "b51d22f767fb88430353be32474d86dbc9deedb1cfe240ae5cf778b47524d49b",
+      "header_sha256": "d8b41a4141742ea0ff5059e3c908dc5d458e8185b84c7c8b708e40ffbe155ed8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Identify.lean",
+      "pruned_sha256": "9ae5f1cc7cba86131d783b6fb688aea0226144855f105746d38fff35fdb558d8",
+      "ported_sha256": "26ae54733be76880e9367e686a5d42f83835c53b85eec6b1b70d34b63074cf42",
+      "header_sha256": "8e5ef20b7f5cbc78a8cb0e46fb10feece307140b4ef713f5315975ec902be871",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ImageEndpoint.lean",
+      "pruned_sha256": "b0479c71d9545b06c13287474b9c6087141a7e09bdfc5273f78697d54fe0ef29",
+      "ported_sha256": "8e840226c3f38f9ef0128fd9a1215618623bebcabfbb81d0a8197bff0c6f9949",
+      "header_sha256": "8f3bc6e3cdd8424250e17902894d81450b65772fe17e37bbcf1dde170743f16c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Incidence.lean",
+      "pruned_sha256": "c01261ab4c7f881caa495e47c685044633dd034a20b35a643f162e56b16d058a",
+      "ported_sha256": "0b4398f30fa42ab61f845e0682c86f5a17ddd53276d8fd74b65ddde43f35204a",
+      "header_sha256": "1a168d129f94dc11e4c284cb272b0466f3ed10740ed2dd055784410b9a2c613b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Inj.lean",
+      "pruned_sha256": "f44e54c09f85eaa5412a3bbc6e0ce128360dfa6a106700a20b344ae39f511b9b",
+      "ported_sha256": "fb4d2d956f99c8b5e3d8411b8ce348ed7c190939bcb6ccc1075d29bf0dab8bce",
+      "header_sha256": "19c7deb82f01ad50e7862a3f57cb095b0e69440f51c79d8508acf82ac17e19cb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Item2.lean",
+      "pruned_sha256": "289b62d81393e56aa4cdce1e27dcfa169921405bd6800f81070a051068e60789",
+      "ported_sha256": "ef0dd517b44f5194ddea547337d83b46878af5f08ce2e35e500f2b5bb503bc34",
+      "header_sha256": "167c9fab260ae131671258aa93ef944852d2b736ecc8eacb970bd933effd94b3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Join.lean",
+      "pruned_sha256": "53d27dfab57f7508848d6e98c79fa4d798dfb12e04c265f5bd051260e1163b4b",
+      "ported_sha256": "d2a0de5f32ee8b0edf280fcd3a1ca770298af70e73166a6a800654cf64311b9d",
+      "header_sha256": "ca584f79442bf6458049536269f1232ee303c0e045f1912fd26a5e906f3eaaca",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9JointWord.lean",
+      "pruned_sha256": "887e2337593b2d49afd3538ef99830babe1a641a1241443d3be28d67dd678969",
+      "ported_sha256": "03446bf08b8188b8df56bcbeb2d21c94b56ab8440e58273ae0d5b596a24bd917",
+      "header_sha256": "67c1f573f30df669a39816a0bc8c1970955dcb1b8ffe595a1817782c2c0287cb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Kill.lean",
+      "pruned_sha256": "35f9dce7c84a6ceebfaf3bcf645da3a34f7726cbc49da3e85d0d12ac22df3055",
+      "ported_sha256": "f9a225fa214dc065eebe59e3d9c5fb9ef3b17b3fdd79bc70bbe2b6bec30d40ae",
+      "header_sha256": "4d9198a1898903b3fc3f52c1977e90fb2cc2ab001d8a88d18d2671b1484319f4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Labels.lean",
+      "pruned_sha256": "e630d85e9abbaf7468d691b013183e6ae61551972c6aa65762b008590606f820",
+      "ported_sha256": "a947e6aa805c280e9cbc611bbde238b450408d1dc40da354912910c811aeabae",
+      "header_sha256": "1bd9fdfe9ae9f3470d6d1f99863e8dc9b1a3598013adb66f4b10448d572fcd8a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9LastCount.lean",
+      "pruned_sha256": "6fe9861e121f93200a81cac522514ef9fe64f1c284f3a5fe14c2893e9640d831",
+      "ported_sha256": "b70af03c7fa229facfaa27b065188fff2ef213818df197ec4a3898fd5a58ee4a",
+      "header_sha256": "b14fadf68d433fa6be373a122eb352a21c46e9ff4543fdb1d961e53c20741ddd",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9LaterMarks.lean",
+      "pruned_sha256": "a3c7f56a7eb9af227a7f3a066c9ab53471215499f52ffd8a2ff3665a0e8c413a",
+      "ported_sha256": "e35676331eae2196395787cfe9945f42aee3d4348723f5398524837ff093b455",
+      "header_sha256": "d1fd673aac2d1a740a8a03f7ab613492b6d78c201599078c8b335662160a71d2",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Layer.lean",
+      "pruned_sha256": "9e4973a888a6101b4e0888ac0233606d478c14331f48dcd789bbe2e97da3f33b",
+      "ported_sha256": "6c6a33c7207b1c1e1ba6a6ba35c6e66819b57463baefe75c512a128e8ec5e358",
+      "header_sha256": "70f0c2b180374491d189af731e1f32bb185e3336aee896a29db34f71575fefe0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9LeafInv.lean",
+      "pruned_sha256": "f507ac77ae9e2844c1a2bc772843b300da3ee555bccd60aa0bb8343f3afc2160",
+      "ported_sha256": "1d11b727704c6798c7e69b37269ea6e107c3c0842b91d66279cec9aff2849c2f",
+      "header_sha256": "80fdbe3fe3c3e7a6bb91fc28b93abb59e36b88149dc80cc1807612a15d0a6598",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Leaves.lean",
+      "pruned_sha256": "e413ef1ace749668df3e0b8147f941e5a21800964bc9c42320dd647ac0a4501a",
+      "ported_sha256": "ce02096ac8b04124c5cb261a08268b4480c8ca3ca74dfdc9fe2d92dfb140c5f3",
+      "header_sha256": "fea12567c81ad0a2fc0187abe84c26adea2899b64459890f45f3ef4904f9fdb4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Lift.lean",
+      "pruned_sha256": "d88c962db767a0893af382b436d436157cb4054e12391d72a4833a23fd1b0861",
+      "ported_sha256": "eb4e459c6f11dfae7a59a84ee34c001df0118f0b52e57351eb1facb7d0ec8e49",
+      "header_sha256": "0d89cf1c73ea566c3de2e35a6bbbb0b402c5460cf24b3571b647b948cc317be5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Link.lean",
+      "pruned_sha256": "183a223391be540a1216a16dd839c521d6b1004ef4423c5a7415884e6952ab9c",
+      "ported_sha256": "6b7c9ade14d598e9301bf64d65a38467c227e8504a45d5e289a43445cd1a5896",
+      "header_sha256": "a9c9eda0202b0c1cc6a2ab598b3399dd37c9caa4ddf88765356c8c12b7fa5984",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Main.lean",
+      "pruned_sha256": "c64dda346c82d6000a99bc7633fa0aa08170800d397cc0eab3412547e14b395b",
+      "ported_sha256": "bed7707f8739b841694ba67e2dcc169ffac36602922d0519b1316924393e5b7a",
+      "header_sha256": "a8a387b782942170d5de3a4f89ed9085d543529932944668a3757a5ca3bf2f56",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MainS.lean",
+      "pruned_sha256": "02643f1d009ccab3ebe023d91783caf6cc4c5a8a8c3901319388907358f4ce70",
+      "ported_sha256": "a9b8ebfbe2effab2ac437073a1b329b6322d2fd2e670def58fe6ca65cea7b7d5",
+      "header_sha256": "7dadb5f4b379603c137ff6839efce1be57f4ef34afd4b44bdb0897efdb5fd9ef",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkBudget.lean",
+      "pruned_sha256": "0dfb8ae383237a5c2fa7d98ba6707a9f9b0def875d53c95d4f4d7ff48ebbc401",
+      "ported_sha256": "03c7f58fe507c793c705a1a7cf90627365c9c690c9b6509d8be8e50580b66709",
+      "header_sha256": "e84508c77c5f03da2cccca778bb17396251d323bd5606f6a25436cd2f38fa682",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkBudgetFeed.lean",
+      "pruned_sha256": "daad3c3768ed6c0833ef022457cf2347e8606b7ce6e8da1541cd6966b19aa5d3",
+      "ported_sha256": "e3bbcc26808c92896efb9f20039d1117257673fb0ba186cb1e74cdbadbdf440a",
+      "header_sha256": "349c120aaa870a1ba68e4dbc97ad9ddf7f790ee361a483db216fc37eb00742eb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkBudgetOrient.lean",
+      "pruned_sha256": "b5c17fee9245316040a723271945784a0ff460f59303d4921b269de77a6060a6",
+      "ported_sha256": "459f1051300e1a11ba8b43fb78d9a529593f590b72d7cb44d46c73aaab0fbe8f",
+      "header_sha256": "c89b6f8c231dd9fe27f5398e1e01591877ae520e2a3d4b0f1e8cc2b3166714d1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkBudgetTiming.lean",
+      "pruned_sha256": "a323b63ef8b04b77eeb3ba4c732ed297586ab055d7a32f6508ed7f8c28f45df5",
+      "ported_sha256": "a9b48dfe1c229318362b4531fdb4555e1e1a5b89eaa3cb06e5d5ac3d38727afa",
+      "header_sha256": "c04bf96c9ac0838f3bb303d6935e128a7a0136c58928975f0c028c03d08ad289",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkExtra.lean",
+      "pruned_sha256": "c76b7378939d6fc7c1f31162bcd5bd3786e68efe25a6af597d97a58c040fe2b4",
+      "ported_sha256": "dae4b6575500f342b0d0b39940d08018579ee71e18fff4f7cf5b3fc6ce573023",
+      "header_sha256": "73a501a518e956858a3e8cc520c7a76908cfe8e4fd265a700dd3437aec5538f1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkIdentify.lean",
+      "pruned_sha256": "741556cec6a6a1f009bc63ccf9f860c5a40f6d2b6407bb706a66114a2c2b265d",
+      "ported_sha256": "f49cd3ae8c46ccec5d4f76c69354605afe7798095707fc4a9b4126ecf3ac2b4b",
+      "header_sha256": "fb51bbd1e780278fc3ee1f33141ab966b7694b90fe976858c1cc9011c73da9ac",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkPassE.lean",
+      "pruned_sha256": "c9e1d9d7e797c8832455ac6d760d6edf9fbbd0a133fa9cdc83c0d65bb120ea91",
+      "ported_sha256": "4f92980a0453d19bd95d98531099e214ea78c053d4c049d5f31799e88aef8961",
+      "header_sha256": "47f8b6d356d2bba927539fcc5028c79ac9d6a08b56792fdbf4f64f49f00d8d68",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkRun.lean",
+      "pruned_sha256": "a7e9f0dd13c9a2905a273f014bb49ab8afad281cce09a6f010103a20ad4b27f4",
+      "ported_sha256": "6ad8f6513174a0ab593c1ea08bff7189d63427f76823557ab199064a64221fca",
+      "header_sha256": "2fd341d4151aca3329fa143b1bf0701952ddcf35a3a1f6443c7503147f134445",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MarkStages.lean",
+      "pruned_sha256": "ae884de49688fdba61e00be1cf7f7e66dded637919ad8f42869cd3a42bdf2955",
+      "ported_sha256": "792b1f51199ba46979d861149de4abcd37d11c144cfca26e15dc8d198fde24c6",
+      "header_sha256": "e95aef0a6ff0c24a408341db150fa89b532d08d96b03883edec313acaa22861f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MaskFixed.lean",
+      "pruned_sha256": "3b75db6910b54f3b83d51fae6f8355f74516599f559607532464e96e0306b832",
+      "ported_sha256": "b7902fc832852577eaa84ad73870165fd71ae24688400f51638990deaea97c5d",
+      "header_sha256": "eda1755a5e3d905a106283e9658d99e651e553ec283d1708e9a5ae7e56ff509f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MaskNet.lean",
+      "pruned_sha256": "1d5541a2236088ff4e941ab118143340efc146bf455c64163eb9bc1efa48991b",
+      "ported_sha256": "b26d71de9914caa06c49a8f9a6a7126564975ebe07213704d173c461350930a2",
+      "header_sha256": "1a5be19a37c68b62ba0d18bf7e9dc4c25ddad5f07e97d2597938340839220ed8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MaskPHP.lean",
+      "pruned_sha256": "73796c42e0b7c05523df1732b890c4a21d4b7da272415f0299fb3afa9c8c1f26",
+      "ported_sha256": "e6a0b41f100e678499fe7d6eba254107ea1a21e1dbbec59f67b79c4e2de24ae1",
+      "header_sha256": "ac4e43dc8aa88adec93f233bf9d7be749783d1e733691e9433e84b1d940d0b34",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MaskQuery.lean",
+      "pruned_sha256": "61a1de1170451951961a6fb15146da39ca1a5720630831bcee8c6f8407b911f2",
+      "ported_sha256": "730f5eaa36d584d5cc21680c71f39d8375df1b2cbf44b634286ff6c4d5dc0dd3",
+      "header_sha256": "486d688ac3bfb23d9f2f9e915d12d344c6be7c5a7b94c2dedf0740703a311e94",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9MaskTrace.lean",
+      "pruned_sha256": "8325cb7a439eda12f655d3d8e6a466a811f30e3bace7de008d5b24c866db32b0",
+      "ported_sha256": "2379fde61860e61b43b7ea1b12967577dbb7f0655192fe2c3e1567cf923ecc28",
+      "header_sha256": "fe4138b76125ddf242a22f3e46452395c0aac2c62a6909276793321b4f806630",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Mid.lean",
+      "pruned_sha256": "096dc4283730266201d40fa79d3bb8e3b8136fd982f5a752d47a9f421f689ddd",
+      "ported_sha256": "7afaf25a022c5d7d5f723fed26a05a423b1f789592c9a8cb7af8804991f72152",
+      "header_sha256": "355e2fcaeba616b69c815db46de47b76ca430bf6c8afd7669c0592b156b32aa5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Net.lean",
+      "pruned_sha256": "9ffce297bf66faac32c6190a2fe98d5d3a5a1a6be28b80630dcbfb9c8bb939e2",
+      "ported_sha256": "7cda0a3781c588bf89a1eff03f1c61560d0ebfc804132285142a3383d02ec6da",
+      "header_sha256": "7052d9133d0b2254a47ba7d0f624514bec7aab8f9fd981ac829358e9b6d6629c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9NetS.lean",
+      "pruned_sha256": "dd3e1258af5768c3c15f930a1d5456ba0991f4b4dc8c24750d4915d6985784b6",
+      "ported_sha256": "a8fb1fd8b9d8259df514f19e9e84d2081829a5d706b5dcfcdc4e87c04563e1b0",
+      "header_sha256": "bc1cbb926d26d735f4a98b2e5d3f9739346c0b9bfd4918773c916d917ef301c8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9NextPrefix.lean",
+      "pruned_sha256": "dfb8e64405643e986b03e66c494c2cda3c323d42a8d0057eb5c32d7d2f25b049",
+      "ported_sha256": "b5ff93ca9c074bd7fa4ebccbe7106f401625c326a58c70f96bd49773f7191d8d",
+      "header_sha256": "684de96209d321a4e92dbf1c73136c76e43bc0c2e5a4c59af77c7996551bc68e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9NextViews.lean",
+      "pruned_sha256": "e4c8b04a9a7f186e5970f9c2c4dadd346d8553b5cd513ba685bfaaa774d8c8af",
+      "ported_sha256": "a4f21e92cc48906df015de49e0618bf229c3ec4f6cb185a8e68090f0578c403f",
+      "header_sha256": "1502acfacab4a0c5e3a915d76c7faac8cd6eb0e1da1d47890eca185e534b64b4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OddGate.lean",
+      "pruned_sha256": "1a4889de0d4387e649b63ce3c4e748cd4da18ee109fec3f09ceb14e73d045068",
+      "ported_sha256": "f486cd4eecac3908863f0fd455604dc9a66d8e0cc7e4cad0cc4258972d52d7a1",
+      "header_sha256": "30346ff6e4ba74218cfa5c1f86dc646123cbf9ecf71d13c78837941f5ea751a2",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OnlyInj.lean",
+      "pruned_sha256": "507999a7e0ee28a348acfeb18c50ac03a47817407880200cab85847dccf337f4",
+      "ported_sha256": "3a63b56a67b5b4082c6e78e23e05982716d01d1d514e592934fb6f3ec320193f",
+      "header_sha256": "c4ff41b30dbc2abf948671d6e22b56f5fa3f284751b49cc7113a5b6d3d02d2aa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrderLen.lean",
+      "pruned_sha256": "193d41d5a479d200c500812a1cfc71b5ec0d5b89879277f8ef6cecddadcb17f0",
+      "ported_sha256": "5be756c511401f40c5cae9c19171490c86934b79e5c960524679933fca9b30cd",
+      "header_sha256": "945fc47cd347a3ce5f4b4b273a18a66539c8d29b321ecd5c7879509e87c288d7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryAll.lean",
+      "pruned_sha256": "444e6dd7f74d20ee0fff65daeb49c88bc49eed162923911157bed46c5fd1daf8",
+      "ported_sha256": "617dbe33c344ecf8f869417e5d56661f071c6b203283f2d58f0e98f1d736286f",
+      "header_sha256": "de9968c72e70947292b4313530a3c1001613efcae50220c4c942cdbda70e8226",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryLit.lean",
+      "pruned_sha256": "bb917052b913ea378055fb94060b0713f74a385fc004461175bb50b1fd55be17",
+      "ported_sha256": "b6ff4d81f8b12bed9b9e554b7f637cc0234b062dbfc9600aa1b014ab22468772",
+      "header_sha256": "bac363d70297ecb54ab5745a7d788224b9d64077547918208ec13003aefe63ba",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryMarks.lean",
+      "pruned_sha256": "5e3967963e6bfbb43ed16c05dbd4d28badc68777b178d5313fd24827531a0d3a",
+      "ported_sha256": "3d297c3126f0d9748a41fba5efa4d3eb5e7ff1eec727146be2e750abd608b436",
+      "header_sha256": "feeb824ae5a11243fbb5b0bdf719cb20fa8b0906347783822613aed97a7616ae",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryReplay.lean",
+      "pruned_sha256": "6ba1e341287c759d0ad08adc13ee095763ab570e8d415ff602ecb795e98b73ab",
+      "ported_sha256": "889c4200fc14fd68a18d5fde1606f85b6df2484a0219ce7269cecc6bd28f694c",
+      "header_sha256": "7971b2b1d7d3b14f7cd3997ad9301b64476cd054b8258c51bf26340433300479",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryScan.lean",
+      "pruned_sha256": "3d4659ebf9c4ef489d91bb0eef18a524ab9ee990a983a91333751dd1c6d34ef6",
+      "ported_sha256": "554deb1aaac790fdc596213dd48173dcd291223d55b0273aa64d0e88e834b47e",
+      "header_sha256": "32c87a9dab04dba0216875f1846e2db5063d914264874d0674655bf69b68ac2c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryStage.lean",
+      "pruned_sha256": "cd6791d9c516b9d7c9be9cdd367f9ec4ceb10baa6be7f9d3ff2bd7deacd09a15",
+      "ported_sha256": "7fcbf0fd48e137ab25d7469cc5e0e7383046331083ae4a6e5273c33ceb5b8b47",
+      "header_sha256": "8ccc03edc6dbdf6de04f26ce03559bcf557a6c0670dbba48200e38e161cb117c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryTiming.lean",
+      "pruned_sha256": "976ca0859edf038f4bbb5808fcc4ebf6afc08603802fc54f0e560fbfc792b754",
+      "ported_sha256": "a63bcc6245b71f81d533b32e4e15d0f1ec3f8ccb7210c11b6c0bdb0675877074",
+      "header_sha256": "5132fdb7d3811fa9fbe65bbe119efef271ea6c25a44b81ec89812a6bed14afeb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9OrdinaryWitness.lean",
+      "pruned_sha256": "843dc9fe49486efcb3e0940d4fce649260b796863ae4f347832320b3b7d714b5",
+      "ported_sha256": "6f06733f6df8d8868ad62c740089177d592c65960e27647eb4e8f1c51d81b206",
+      "header_sha256": "de9968c72e70947292b4313530a3c1001613efcae50220c4c942cdbda70e8226",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Orient.lean",
+      "pruned_sha256": "0014c9962ac0118628baa83be060f6b2f72f83c476d254e3ead95339ef105521",
+      "ported_sha256": "41d05c608dd71189f89db6b8ec879ec176d311249966939057db995c0cf9640a",
+      "header_sha256": "af7fbbcbc298e1d4496ae8470b08e9a87f4fa0d425232a10ef9e7fb5093ccf22",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Orig.lean",
+      "pruned_sha256": "9e1709abff31033d1bf0ec174535532883e8a249a9bbd5be73ae9a7e9aa64858",
+      "ported_sha256": "400b92e4ca778ef4664bf3ed973461954f3c4d4ad664df4946de05c65e6c3422",
+      "header_sha256": "12aea09c9319cbf221fb42a4251c760d47e74a383f7032cd53666e8c06c4e321",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Out.lean",
+      "pruned_sha256": "2af625b0100504c2d7eaa7e0d04b781bd053ed34cb40012f59d127d6af78547b",
+      "ported_sha256": "00f4bcf77829b913f5777c16fdcbc5346b17d252189184492f480059946721db",
+      "header_sha256": "31036e789e086dc51c920b437d140e647afae9be908d2d2e47367c517e814007",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PHP.lean",
+      "pruned_sha256": "fd84bfa70233f250ac6f2947bd1fa2706768f556df21063090348aaf729cc7f0",
+      "ported_sha256": "818b924c61d152c8744c6d7ae66ebd0cb025884ee1977d8f344a2c60564b949c",
+      "header_sha256": "1c876a08777cf7d5dd0cf7a4a7decea9f4e6f66d98229397fa87d1dcaa9a4d79",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PackedAnswers.lean",
+      "pruned_sha256": "aeddfd08b91f71a77672f9f3990b460549fa7842a41e01a6d4e2118a5ba508b1",
+      "ported_sha256": "8682e9432a8e3b926f4bd296ec9c648aca383ac5e0b011bb36c0ef0b99791d1d",
+      "header_sha256": "d29a4e9ae681ac54acde1d55bbf316f56160c4c96694b98b0490d58f3fab2f33",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PaidImage.lean",
+      "pruned_sha256": "ddce40365806e6446f7501da940d2f657a3f89d80922ec703a3fae61668c95c8",
+      "ported_sha256": "132743c9aea2785278bc9cd1e35dc8ff966af1eba47cb130977ddf3cafc6e21d",
+      "header_sha256": "6135f2ac35dd6ab74e30b9b327ed7cdd86f4aa0271a2366706db25fb1b07cf89",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PaidPrefix.lean",
+      "pruned_sha256": "73de3ca260b9eed632d95a0d033c9244174a79b2d10494c998ee09f8ac29f7a5",
+      "ported_sha256": "6054361f4ba170e874d7c90ae75b0d2d13b6371b901d46ca64be16b5f6b6b8cc",
+      "header_sha256": "61ba3626405288fe49b49e5719676d976d03e71db216521be12377d9bbf2dc26",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PaidRun.lean",
+      "pruned_sha256": "2db6b90485e54930f720ac0ac63a5e1a6e37dde6e2161ae949db70e3e32df033",
+      "ported_sha256": "b0d20c47d7f9a1a6ad80e3ebd4bc749bbd27c50d50a7c232e4148979eba62797",
+      "header_sha256": "5210e48cf38397198aae0f7ecc9a5e4257dd902a01e4bdda7a48d3b211117583",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PaidWord.lean",
+      "pruned_sha256": "9aabfd45dc5766d74c38fbbf811031ab0d35c9a25043dab50af8e089af02d8ea",
+      "ported_sha256": "bac939b3b35123b762668a271b0c7d57615f622ccccf3e9fe09fa7a86e8c8552",
+      "header_sha256": "51379a7ba23daa04f076e867950f307a65b34f2d8fe004f8694fe1242d9d9745",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PairReplay.lean",
+      "pruned_sha256": "17c139afd4d2582ddf32a28253140341daab5487e4fb3172dee4a2bc8eb182a2",
+      "ported_sha256": "4133696520f55f5e37e44bed1f04f0b6c364d529fe3e42f2df01ed117f165878",
+      "header_sha256": "391d541b44231f27056d7dd93ae4448190e45268d9f7152fcf1484e6d1b02488",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PartnerTape.lean",
+      "pruned_sha256": "70a55a235e698d2cd8c51e8626aa5dad98b43baca3e764684d39d2d5c3a383ca",
+      "ported_sha256": "552bc92525f57bedb05c75c758481461cb61cebc287a2244c757d295ca528052",
+      "header_sha256": "41a16cd0daf7be648639ee8ebded1d882042369030b7e9aadfca8e57143827c1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Partners.lean",
+      "pruned_sha256": "99ca1e99214c84648e1730feddfa71f7d95e3c05a7bbc6f22ad43df88f4d83f1",
+      "ported_sha256": "5b85312cbaf2f4202c3397eecd1fde0cb6e82c63997e9c0481ba7bb52e82c395",
+      "header_sha256": "58f898c02085698ccafadc243f6d2b7d8a70f9a41e32b9248890de7c8f143cbd",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Peel.lean",
+      "pruned_sha256": "06d9ec16b551e481bd7ec24865d57299e73e4c4164a72760ac0760803a389470",
+      "ported_sha256": "5f6331a5727748b7bee6ad89155c0e3d849fa96430772c3d51b89d1c87a75b61",
+      "header_sha256": "4629e763b641d0dc6d3d186e082b289176d4ffbbda04ec1b862d0c731966d6aa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PendingCenters.lean",
+      "pruned_sha256": "efe524693f4d1e3635ee4d89b1fc3932909abfb8ec8e90a43a41379736cf1bc9",
+      "ported_sha256": "fb3a09f0b8cd6f6e9fb4be87a7f9d41de9ce0391b166de64601471b5c59b0657",
+      "header_sha256": "a205c5a70bf7d794352e1a2f342f3319b55af17dd3698990989b2db670b0c7cc",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PendingPaid.lean",
+      "pruned_sha256": "1b8eaeb70d0aca48451456456554b7c5c7298e811578cb95ddc15675df17bbf1",
+      "ported_sha256": "91ba2cfc8233ab9644db551c18afdd18570677357afa228ea1979d284c45c368",
+      "header_sha256": "f869ec8df110ed866a513ef832c9eb67f554ea5aa2e2ce5d53352f5b081aa954",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PerEdge.lean",
+      "pruned_sha256": "6aa977d25e19ed99e03d17b0ea2cfab14b583823573da4f1b29aa7e86f9b5c7f",
+      "ported_sha256": "4524d876666890673063e801cfd416ef6e64f9dd9a7573dc0a540cc710b381ac",
+      "header_sha256": "3b78cc4fba6f061b8494bfe6e03a134aac842f5c99bcb5310b172c5142a02a75",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Policy.lean",
+      "pruned_sha256": "61c746b9f4d99d62b398e4285048a82abeb0addf9e7ee115c86d83622122d0f2",
+      "ported_sha256": "7d710caa58d93fe8b192b453f4fbd7d70f88ce87a8759e84de35b260fa89c51a",
+      "header_sha256": "e76719ac0264c099eabf15b6d61857b80d4346f7ae5af69549f2358e58672ec1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Potential.lean",
+      "pruned_sha256": "29d4dad907b29c9c81ad3dc17c32a9e6787246b970fdc34f3ef3d77a3a13c0e1",
+      "ported_sha256": "a969650d39fe8e380ca153adf6ba74f57c7c608a5bd52ee4104b6581d05bb678",
+      "header_sha256": "02a1567713f00f6e103df6673ac0b643a01451698d13b32843ad09a824ea2efc",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9PrefixIdem.lean",
+      "pruned_sha256": "d5634aa39c39f9c07ee8838a8048c0bb3ba863c36763b5e2a70e76019be4a92e",
+      "ported_sha256": "7c690b902c75b4246374d3d6b208cf55b563a2c5427aeeea4c5ec53c3819c3eb",
+      "header_sha256": "a35cda0172a64c0fa860d441ce5e56a300912b7b5cf28ea1a5bc4157d5b5d185",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9QueryLen.lean",
+      "pruned_sha256": "256a3dd3ea3e3a1632e6a50aa70e903edf3d0169908719ccfd79be4d761c4cf8",
+      "ported_sha256": "a44bf8843c2361d2b02db97cf421ebfd327a46ee94425b5b9bc56e13d41f26f1",
+      "header_sha256": "f1b357035f8492123f6ae42bcaa0616faa769f704a2399905870c6f5570b02b8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ReadMarks.lean",
+      "pruned_sha256": "394342086a94cdb964ef4a4e0a80bf4e34afa6bafd99e3cf7fb84fcdf3347822",
+      "ported_sha256": "169404630ad783bd4fa41695c3d0307215c5a87c675bbdec4c3c97873d2ae81c",
+      "header_sha256": "a44f4466914409d0c4d054a336643f2cf83784f7552bd26d30f712fa1603e3ed",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ReadResidual.lean",
+      "pruned_sha256": "915ca13bfbdf4e6869f01c02ec62a7eb78dca7661898c2d22d621741f0715e35",
+      "ported_sha256": "9fb7e1d68364ea25beed963ecd188fc7e35a2f8a9799b9093391fdb2bdc115b7",
+      "header_sha256": "33322c1ff70ff88e0a787e2aa8fd8f2f70a09058a2e0b064b2a91c83abdd02ad",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Realize.lean",
+      "pruned_sha256": "28d0f7e1c1eaeaa951375310f6d658dc6df37795221e6c3d72aed74c7f09ff22",
+      "ported_sha256": "9caecb817dffeb3707752a67d61f94e853400b7c90618d0092b04278a0f306db",
+      "header_sha256": "0948d39097c9690172bfd792fee2ebd74ec880ee524d3d66088443279926939d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Replay.lean",
+      "pruned_sha256": "e5af4e33def5ad82205490ee6a9eeb320bd020cc167e20e0bd6eb76728048e2e",
+      "ported_sha256": "874dd2e17c0346498cd8c685a38acc25272c9e20116c9dd25cdaf2deb7cdaac7",
+      "header_sha256": "b04aa7b322afa725e7f6ba80220b73b06faff6ca08955a44d37a0cd6ed045080",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ResidualAnswer.lean",
+      "pruned_sha256": "7e13900021b0280a2208cb41d636c0d047a73c6651d94a5d352bc90185c3c504",
+      "ported_sha256": "26b1a975dbabf01ded7595269518c23feb2ebef430b71f488fb37df490efe93b",
+      "header_sha256": "8c3aa520d9a198b83c2eb50eed1f7553649c8abea788a1b9f37c57225e920875",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ResidualRoles.lean",
+      "pruned_sha256": "3b7c58f03da72ba0295c3f9d84bbde4f6e0f28e9a4dac11a3b372dc2dbe35071",
+      "ported_sha256": "e20e3050215bcd4425c925a85540a83d8a11f6ccef7cb11385094e0d8b8f043c",
+      "header_sha256": "a3b39976c0ceedd2713443482f04445b300e1e55ba3edd9ada0b51abb3b20963",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Restrict.lean",
+      "pruned_sha256": "14765e46093f3991c43ea602aba3de877ab50f8649a745e814e7d3fcaade58d0",
+      "ported_sha256": "730bf8d133ef24eec2c6f1a24a0a9dfe1679dab16ddfeebe133a41260c287f0a",
+      "header_sha256": "e146da7ee31c7a0ccef85acb2929a6367b0d38b6523104d0d6fdd03756a0d335",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9RestrictLayer.lean",
+      "pruned_sha256": "161540280e030a05b32c9aaa1abd29f219a002e3c1234c85a51644676766d97b",
+      "ported_sha256": "f40b39a5975b352e220e33e0a819fa029d99b0952924afa6d20206cbca78c5e6",
+      "header_sha256": "f30b7b72560564b4b3bbc2761b8178c384b73606749db1f5528e098faa2f7603",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9RoleWord.lean",
+      "pruned_sha256": "d7e9af16e9b012f346b7ed00e4ad64e16ab5caae7b062264dd2a1169cc80660c",
+      "ported_sha256": "13a3d301a258f506368a0286c8ee57c990972b6df27a43e54ef5aa269927eda1",
+      "header_sha256": "5948bedfc12e34ab59d3d0906c837d721e607d697689d4975345f8e22d27dc85",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9RoleWordCollision.lean",
+      "pruned_sha256": "6cd10edd97c70b051166388b7fb7885cc32c32ce9800042a1a059e68736ff29c",
+      "ported_sha256": "d7285040e4ced4c211ef10ee6cc716dfc7b14566ba23fd7b2503b1715ce71b01",
+      "header_sha256": "fb1b3e2b11551de8f5b6ed7754d8d1024ded13038a14bdb73bcc0542bd0e6a67",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9RootValid.lean",
+      "pruned_sha256": "e2029e060c0f7d2aa015c765d80be5d3e25f61dce32d3ee4e4c5e09c4c5df696",
+      "ported_sha256": "e25ed23fec339f093f4e22f2d86470d6eb12d9d4071b2d45c6d9da60231f275a",
+      "header_sha256": "1b1bbfc40e616f1e85bf3dab5e52b70bda4ffa9bcdce4c9d62823e1a42f1c33c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9RunFeed.lean",
+      "pruned_sha256": "5ca29eb99985b1f0bf2a6b9d43728ac8019ecebf46e1286b8c1f1f01f139c64c",
+      "ported_sha256": "a84323de21bf0ffabbd4a338bca8a255ad89be7bd7d8558cea8c936bd72bb658",
+      "header_sha256": "ebb2e3cdbcb12f5790d317a4e62d00c6be568c2f30cbbc39fabdde9379d2a67b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SampleSharp.lean",
+      "pruned_sha256": "76605862466bc4605f224fecab8728afa52b7df33748734b7bd07c9ca1005609",
+      "ported_sha256": "f278cc4e69fcad4de9d302f490bc47f0976f2fb51f2d2e80897f13b9cadcc5a7",
+      "header_sha256": "c93d2a22f5a7751d1d2ddc1e17de8783e3cfb91a9f4836de6b0ed4735624b37e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SatAnswer.lean",
+      "pruned_sha256": "05d920b0ee12f2826856bca59bbf8f8550ca66b001cf4adecd2f8850d8b4455a",
+      "ported_sha256": "4942bf5c05feff47dacb51acba916e110bd5a54a9e14236dcd96b79fb3c1b56b",
+      "header_sha256": "936c101f6d844449e8232591793c043b383b64a18dbb5e46f0ea7e11cb14dea9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SatOrig.lean",
+      "pruned_sha256": "88284ede89a245b67985dabd408f8cbb3af10000a6ef75e58dbd08f919539422",
+      "ported_sha256": "5c145059f39f3f92cb371b3a317cbb1632cb1240411d4e3c1a8dec6c574e6b3f",
+      "header_sha256": "5f6238a2b5e94a0f5bd9911bd8794cd91e5e6a6614ba844c429958bb25c53cb1",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SatPhi.lean",
+      "pruned_sha256": "54f872d51b4353438c6e228af57325669715cbda22ae02730c71b09f2f5008ec",
+      "ported_sha256": "8a94f1a7867c0011f019e5c73ece4d7e492d6b128650e9bbba55dcf0edec000d",
+      "header_sha256": "cb09a5642bf034057700148bf8db303d9185589d9d8e331de24edd4445eed056",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SatSweep.lean",
+      "pruned_sha256": "bc1fdc1b50046c60bfd0a68a68b281a9eec6890a711d5cde814bbc2c431e4b70",
+      "ported_sha256": "6f309a34d3f33e1b9fef32a763a245b51a0c4d28793e98784c2ac4fc3d0def34",
+      "header_sha256": "22d0a9fcd6d2d5f0d784ad3e9e2032b20f8f9295ac9a21d14d7f32c9426eee1e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SaturationDegree.lean",
+      "pruned_sha256": "a9b68a7f955ad5db7064360ca59e3929763f5e38bf980b136ce2e454a0af5d9c",
+      "ported_sha256": "81c678e566f38362957bc200f9930b5134828531d2db1250dfad239819d55f2d",
+      "header_sha256": "a837267123718521a5d2a7ed1a1e131db5df33053dfecff0fa8cc32c44294f94",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ScanOrder.lean",
+      "pruned_sha256": "161d69ff6a1b508924c9af4c0d64ba63f8de21563469328a02acf583d31108b6",
+      "ported_sha256": "5c5d4a10f6a1296eb9bef36ecc87cafdb0416048e2474b8dc7338d5169b3b160",
+      "header_sha256": "9fa4e3043c578db41a0d49e2a47e2e7655cbd662dcc87238a3e7efe7365cbae3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Schedule.lean",
+      "pruned_sha256": "1bf5a0c389855aac15fe153bcfe6223ea417fa76801345eb55066134aeb46abf",
+      "ported_sha256": "4ee11ff180340317c0c826291a3a157e92d25de2c18ca98a6ae2c3ee251b7b3f",
+      "header_sha256": "32044a59c8fef2b9815a8c9c87969bb98194e118d4d42949a462f4be13c6afab",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ScheduleBits.lean",
+      "pruned_sha256": "2e2404d62d8a298a1bb9606db75d892d8c40554f5f19c86fc0a03582e28a4e9a",
+      "ported_sha256": "839ae3adcca426f6226b5ed5998d92aa9c9844f5ca8b1e828163c8250d328746",
+      "header_sha256": "7524d4f0a5a6d53125e6acdb8bca2fc3dba3b076606b9a30a3855d475f4fe3f6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9ScheduleLift.lean",
+      "pruned_sha256": "b7e88bc9c0e7a1b9f4892661ef60797e93059a7e7d31b51f15efe164c6b80476",
+      "ported_sha256": "1fdc11dc7ec80920068ce5287187d52d23818553bbb4e34c75dd0bbb7caa1881",
+      "header_sha256": "11f234e24924074a7fe98a60e5e309281c79d0421de0c210a94ea1df4393d2d7",
+      "body_unchanged": false,
+      "initial_ported_sha256": "62dcb03c842975e785181df3471dd3c3715d69563d85a9ab6deb9261f61f8932",
+      "compatibility_edits": [
+        {
+          "old_exact": "private def invert {α β : Type}",
+          "new_exact": "def invert {α β : Type}",
+          "occurrences": 1,
+          "reason": "Lean exposed public definition visibility. The historical private helper invert is used by exposed public defs digitsOf, put, read and undo; the helper is made public, preserving its existing complete type and value. No proof or mathematical definition body change."
+        }
+      ]
+    },
+    {
+      "file": "TheoremP/D9Script.lean",
+      "pruned_sha256": "aa8dd79833be547b45bb5f6268a952dae4a496a4519548a1e957eab5b6644006",
+      "ported_sha256": "a8fe4056b17293f58c4a0dfb41c1d003b1903d76f6f8fb18253cd37eec1fd8e7",
+      "header_sha256": "5dbe5df66fefa175c25d95f9ab91d35ef88d7666a0d6c5873af6843468ebbe56",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Seed.lean",
+      "pruned_sha256": "d55fdc441fde3e4960dba2fdecbb7afc8a1e5d236a0a3ce80692850fdaa5dd7b",
+      "ported_sha256": "5abd0ffe7418e8e54adbc6b47eb8906801e94f1f5d8cdb67fc25a4c3a3f48138",
+      "header_sha256": "4aa405d53db65efa0eb813489c752285cd4db790c891cda8fcbca879be71807d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SeedChange.lean",
+      "pruned_sha256": "20e0e6301926e44e6b2e94e42db2f2efe8cb503c5e7e7a60a79893445079d01b",
+      "ported_sha256": "a90b850ce7404e627e1c2c9ac495340d3e36a0b08f515be67037d9d3221b2f4e",
+      "header_sha256": "deaf17eecd86ba38df189e109c61aadf35c321a8f990ec5ca3a7dd1942f23282",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SeedGate.lean",
+      "pruned_sha256": "298a8c6ad90d0952a30d38bd46b7715cc10e6d4f9469d4f9071b3e218227ed0f",
+      "ported_sha256": "7fea3b163fa1d29bc4d559ecb8b5ad1368f1a828acfe74fcb1c1ff4d4f7ffac3",
+      "header_sha256": "1c128dc43197812528b85215809a046448dac3bed09a43560a7143b08a875026",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SignedCut.lean",
+      "pruned_sha256": "6ffc56a99d2f8df4111b74505a82a6ac674e93f21dc140dc13952bead9ccc80a",
+      "ported_sha256": "8fe0e6e9ab499cd972fb4760f461635c8b992e75408938e66a0f93706980b6d7",
+      "header_sha256": "3b78cc4fba6f061b8494bfe6e03a134aac842f5c99bcb5310b172c5142a02a75",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Single.lean",
+      "pruned_sha256": "7b352ca8e54ca5d9a035ac4ebc9e138a1d8b221c54f23acf21e4ce4362017c4e",
+      "ported_sha256": "aa1173c4660201259172cf331dc9b6a578ebd3495c54e8cfa53b653f318b9580",
+      "header_sha256": "951cc530bfa0fb0f65363e0981096f9092cf058650d6c09425801b84dfde7703",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Size.lean",
+      "pruned_sha256": "1aed4b7316e0208ff89a9e538735f273f4b66a6b94c8a65bcff1edd9c4d7f912",
+      "ported_sha256": "252a1a8bb108bf9927ceaef127618b03029f02fbaf99d1ef3fd6e4ff6afa5440",
+      "header_sha256": "03a6dbbef1b344f393eb84e5885b7db9bd8adc6401360c44e24c22d6dd7ddeaa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SlotBound.lean",
+      "pruned_sha256": "561fe11d5e44789aef7b530a4ce010bec025ec3a10fea330a3ce7ce0b7098368",
+      "ported_sha256": "98f27a3a19b7548513eee40ca8f3f540ea31c8ec0203a157cdcfe0cb4ee28cf4",
+      "header_sha256": "b849801e6ee4aeab1ab92449da520694729f633d10be3d26fcce1fbf0a82e8b5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SlotPull.lean",
+      "pruned_sha256": "1bab3cfe26b99253aa3aba447cb47f5970cbc1977d889fb9c3217f3d1d17e140",
+      "ported_sha256": "37d021a7cc2089fed9617015c95dc5c6bc13282cb586c44c42430b87782e2c6b",
+      "header_sha256": "5b4749071d57a71f5e4b3a2f2476d1990e2bd4731d15757c1cc6dcc066b4d9c9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Snap.lean",
+      "pruned_sha256": "fc1ecc5bc096843dee2904cfbab413a2354e3d8b31406130a366af5fcdd6254b",
+      "ported_sha256": "ccbfd8c1a4c9e711950fea48ea4aecb72e0689dd08e916ff60292facae1ac8fd",
+      "header_sha256": "a7d11d25d5f3dcb1156992db08be715dd6d5878dbcf0036db073419ad76a8c70",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Snapshots.lean",
+      "pruned_sha256": "b88d6d2b5f3ca8d66d7b6a83262d2c36786d78dd266aef98ca9e7e268a04f5f9",
+      "ported_sha256": "4c8f4543a9b19c4fcf15e19754e5208e7e88c69335ee06cb39f80df26a43d672",
+      "header_sha256": "0603339845d32429a75eb8d246cab04bb0501af94554ca0daa8c748403a1137a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SourceTrace.lean",
+      "pruned_sha256": "f47e9265f04c6c2d8f9d02b60e551fb0ea143cb9d53f6bf20b9c9827acfd4fe7",
+      "ported_sha256": "d3e74de7246d3f1fa8becda0ba9a717f0eefe7ea3488cbea4e3bc6870ae90f8b",
+      "header_sha256": "9130531d923c6b9280eb7dcb5d2511a355505eaac931ffec5f1212cb50efe8a4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SourceTraceMask.lean",
+      "pruned_sha256": "2429839859e53120471b7516c878bfd9b0b6c5c944c5ee3915efd59f95b91b28",
+      "ported_sha256": "2f5f443814484b6f786921af675b38638650987e7a4f60d15d0f6731482db65a",
+      "header_sha256": "cd8669414f5b2806098809bf23bcdd7fff8445a1f2cf1be839e9093c1ada71da",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SourceTracePending.lean",
+      "pruned_sha256": "d115662e3bcb83a56ba10ccccd1559569481f975fb53afbb0e9850f278cb114b",
+      "ported_sha256": "80ec68e20e34b0ef8f6ce666a6da6161d516ea1d7822c7dbd96f5a92a4dbfe11",
+      "header_sha256": "5b80d57c1ac33d4e7cc637ff3c2a5d7ae024459c8816ddbd33285fddbc8f950a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SourceTracePos.lean",
+      "pruned_sha256": "9477f22de313d2afbd81eabd26b6b92bfab2c0fa50920663f7cb45522a5ac405",
+      "ported_sha256": "dec7667ef199f81e4adea175b2a21fd091831fb30c0f58fdd677e17ac75950fe",
+      "header_sha256": "2fedb417a86081f451c1f5ac371a051d83a98a44ebef46bb1254939547b4f58b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SourceTraceTiming.lean",
+      "pruned_sha256": "a6ae76d51bcd5ca312b1a3e59fd46f78dc308e120a0d384efc0c69b0c64b97d3",
+      "ported_sha256": "13df38d3a47202e889857a704571ecea4bd692d0e2f829df92b85407ad786916",
+      "header_sha256": "2ffc1b7b725fc3a5b02152e9e0b2d2d05a8b3430ec80e656431209d691e9fe5f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SplitReplay.lean",
+      "pruned_sha256": "9913e51533f2ebdf5a756f0b2afe28528f72858239e199fcc38fecd23d77cad6",
+      "ported_sha256": "4f58eb6246a95475870aad0a3bc1d112cf2a57f3d23ff729d987adce4f80fff9",
+      "header_sha256": "0e808e6e77c580c23dde8d13965313461df06e235b2e86934722f5650f0f9082",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SplitSlot.lean",
+      "pruned_sha256": "697f75f283617f2b0ebc3fd86ea65fed48982ad18f2fc12bfa3859845882d623",
+      "ported_sha256": "d28b1b1bb63f977977cc978df277cebf130078998da16a0999b1f18d75e062e0",
+      "header_sha256": "6952a05b1a0b0dd5be6a2ad03cd5682faec1bd4a696aba19cd81b14c45c93896",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SplitStream.lean",
+      "pruned_sha256": "e3dcfbb07eae796197511baa321307e591e3f4ef2bb4f064e2d761a8b2526ebb",
+      "ported_sha256": "1d8a895d8603c13ed653b4e0a0d1ffc766b5f206dbb15b68b3fc3b6edf83949b",
+      "header_sha256": "f99ab33feccff104433a0cbad5757fec1ca7992f827c9471652bf347793f669e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SplitWord.lean",
+      "pruned_sha256": "2af1d1e5dc579f75502af5f369db4ba3843e492b3056cf7d6d05dd3b562ca007",
+      "ported_sha256": "2fbd8b34787fa9d6b541e1755608249fbcac234fad3acc9140141fdcfb5fcddc",
+      "header_sha256": "2c58d49bd1e6c02eeb196fa1d34ed5f332704f7d7b347aab8d15fee10a8098a3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Stage.lean",
+      "pruned_sha256": "7c51891be2dd4a3aa34c47858d091627c42f6a8849747ec55b28997269e8b8b7",
+      "ported_sha256": "b604f6ba1fd60eb12ce5eb16a5470ccf29c90e10708c53f5517fe6f57d7b6121",
+      "header_sha256": "adad69eea562b0c0b553c05adec8ff15d58381e329073f8af60ef4bce6d09700",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StageCount.lean",
+      "pruned_sha256": "a08108565bef6c4ffe62cb44aa865324e5cd02e8a54cc7ba48e9708b1a57f5fb",
+      "ported_sha256": "ae317243f4a010f0be05305cc47d34ec7fc19006d4deb4b7696b5a6d50c7264b",
+      "header_sha256": "12a6d4b5a55cbd2f47dd56107ec08ed3765c6275d2bb07054dd76edb2542eae9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StageInv.lean",
+      "pruned_sha256": "017a9f7ea12de8d8612399478c25296d59c63fc9362eedad6bba26214ad2c458",
+      "ported_sha256": "300fb3f73ef5792036432382e6a76fb841ac4400d8be41ea4f8b3a38f6c70967",
+      "header_sha256": "a7d11d25d5f3dcb1156992db08be715dd6d5878dbcf0036db073419ad76a8c70",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StageK.lean",
+      "pruned_sha256": "906b76f47cd67c720492f12cd36e6907d1e9d500b6203212c8b4a72caa974713",
+      "ported_sha256": "44f3ad20869af43b64eecbaa50a9d087db0e0acad4808e6daad5411c3ebb7eba",
+      "header_sha256": "dddd17627c2f25f620c8021b17c0f881566283ed1aa1541ed1d125c65566ff65",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StarCut.lean",
+      "pruned_sha256": "dd39e568374a7832105eadedebdd63e58463626cdc023b24a1831a22b66a0d3f",
+      "ported_sha256": "9839c2c1441578d7bd985d7b39e86d9e48925fddb3cbd5c32cd3175c4c11533c",
+      "header_sha256": "2019a8c34dab0c4b6bf1293de17c05b230fba6302af2a3fa20a231629280ddcf",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StarSegment.lean",
+      "pruned_sha256": "b8425b9cf9053f99ed5ae69113f2be4aa2fcf3cbc33d2a388809d677175bdf42",
+      "ported_sha256": "d38c99209d1f8575e8c4d7c6dc683ba5ea730675115a750836e87b3c9eba485c",
+      "header_sha256": "69135fb8cc3cbaf5cdc5f616b3ddd7e65cc600c94df14fd31d467329fe4db1ec",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Steps.lean",
+      "pruned_sha256": "890a0ac875723b94776244aa6f5a2169fcd48a4fc6172593b12f753b5242b67d",
+      "ported_sha256": "1152c8e6ec54b7bef84060354a4b65c57dd7ab96d68d8c21e63b0571e87b4329",
+      "header_sha256": "5767312abfc470fbf6242272ab3f00213fe5551528677e917e181dd6884a9248",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StepsF.lean",
+      "pruned_sha256": "acc6685429173eb41f7620f6f80eb8e638ae837b8d30368deabd0fea24834372",
+      "ported_sha256": "9ee711bb986eb93df50f4bcba1f6634779007b775aeefac5d165ef585e76882b",
+      "header_sha256": "47f8b6d356d2bba927539fcc5028c79ac9d6a08b56792fdbf4f64f49f00d8d68",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9StepsFict.lean",
+      "pruned_sha256": "8009428c14f5d08c409478a2fdecceed3a5d6b219094385c7bfd150cb173f912",
+      "ported_sha256": "75fe6a289276f317eb156562fc086713743f6cc2a44135f8c7da0123349b5d1d",
+      "header_sha256": "cf224481bc4fa48f2bd058d0f61ab56d69db41888eaa398709c975c96fa70794",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SupportFam.lean",
+      "pruned_sha256": "ac730155818e056842f9013da2004087e237603c9027aea407a2fde8f57ffde5",
+      "ported_sha256": "4c85684646d03ea224411253a59d8f58a96b8b3569fa7ff0c216224c550ef06a",
+      "header_sha256": "89bb9967cdb32694f9e0cab27a60576cb671d96fd5e7a34b1f83cb19d57f2763",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SupportImage.lean",
+      "pruned_sha256": "909371ff1762edb198dea0f1404e6abc61c8241bb2ad5137c637868c045592c1",
+      "ported_sha256": "026e693791c82e07aa7755c5a4af704f64c3f315036b26188a91776fcb5d9b1c",
+      "header_sha256": "85e2409dc78215d1495ed6fe512cae7047af2f678ece298cf537e00dbe448f01",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SupportKill.lean",
+      "pruned_sha256": "1b498161ef598b25361418138340280dfab4a4a376cfdddc09a16ac47b75afd7",
+      "ported_sha256": "a24b00cc6eaf8b49e153e3ebeb92766c53912f4f63232e3deba7a601c5f517f5",
+      "header_sha256": "f58a33e7c1ee24066ef227cb574d704a58e882710d473f1c758bcc6979856c8d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SupportList.lean",
+      "pruned_sha256": "9a63d01fc52731dc2975716a70d317dcd1d204e5452e17b52084bcee8d8d1e76",
+      "ported_sha256": "f531d01b2bf369b7bfae5dd5c6d2309cc8e9dcd2e9b592e990d251498d39d411",
+      "header_sha256": "344ba5e7093dee4d9c0fbd973a85fc9760790fd933183705315aad3ed9c3c765",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SweepSlots.lean",
+      "pruned_sha256": "6c7cadc3adccb674f5449be8db233e6fcdd68d6c636e1f1e77a4df247868101a",
+      "ported_sha256": "d8d88f1ebfe39c13c4c9302809996fa7779ba5803a87278a0d2f879a1782effb",
+      "header_sha256": "265f15cd8832ae8118682277aa7f6584dc370cc88f4907d220970a0c19393acc",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9SweepWords.lean",
+      "pruned_sha256": "d8f732c4f438a3f4a95126f7bc8922f89395c26833e62f1ba4adf7d991a55d50",
+      "ported_sha256": "4ecec5bf5c437a39dbd1cc97decda4995d261769d4a23fa97e2f537df7377317",
+      "header_sha256": "5c171a0eaa6fb1c02df9cea0756390d256a031ac5e583c0906f39d0a7e43d1ca",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TagZero.lean",
+      "pruned_sha256": "5167b60866c39c0b12eef7f8826b7d4f0193c98bc8fd6ec1a37ab4e27d2c6a83",
+      "ported_sha256": "62e31316953f856d0709f10ed568b4a0e467728168a9feb5e153ddb7d61eb1b5",
+      "header_sha256": "36a9f95978d1d754de262eb41d3ca062c7448c627c0cca2eb6461b33374bddbe",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Tails.lean",
+      "pruned_sha256": "4e831fef918e71984b78a1c008495ba241a7ce25f273618053ec9f30e96d85f1",
+      "ported_sha256": "46ad2c2c2cb2c228658a1c02db4175223a5cbe9793e3a5183ebe3dd195cae78c",
+      "header_sha256": "e9f9cb50b2ada7be5da34167d8f2ef1cd5e49c8ef83688810d9fcc5075159438",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TapeRange.lean",
+      "pruned_sha256": "441b7f37b6ae037bf55b901664e81b4bbd60d2f7e43662a3904b21381686b717",
+      "ported_sha256": "f59e7478576db3d5f54b4e345932533815b242d9add7fcf419ccb8b487ab4c31",
+      "header_sha256": "44001948cfef20d98176e127dd54a25ca84ad9390e2a2b4038c3d1a78df9e1da",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Tot.lean",
+      "pruned_sha256": "be9ce28af3dc6c8cfde06273d0e9ebc099dc27597c29f0698c8c1495a459b117",
+      "ported_sha256": "7b215a3af8719a2dd7a2002fa8a770a69f1aaeb9e3b4dd4c44ba493ae0766da3",
+      "header_sha256": "8a3c6d4953cb0667110f2e6642444b3e6c98d3524515dd9a4dc6370dbe3a3cd6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TotSplit.lean",
+      "pruned_sha256": "adee79f2ac111ef1510c0083445ba7b50a73d461b9aabbeca4d100dfba071869",
+      "ported_sha256": "6e4b35569d8385c684ddadcfe32d449f70036b7154c322cada6bc8682a7f70d3",
+      "header_sha256": "b0fea9622b01b8c184e8e33967bdf18a9cbda46eeb64c9c41b9c08078e22369d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TreeFact.lean",
+      "pruned_sha256": "09b6f64ae4b9524d4a59fefe877bac1eb4321fdc8719432e3dc9a353ba218578",
+      "ported_sha256": "684ac6c370af9645deb4b6f57c1f3c9a073a6fd56fc889efcd1242dd979acbf0",
+      "header_sha256": "ff28e214ac6353328f4e9dad03b2816e1c0f597aa551637b7cf00ebf91dd79b6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TreeMax.lean",
+      "pruned_sha256": "6530feb1ba17485aa01b94bfc15e5f2788103d9ef53c92719f591d03158e9aaa",
+      "ported_sha256": "8ec0584c33fb21d1624299048804228d0dfaf30a7adaaddaf0109f60d2099d7f",
+      "header_sha256": "efe5f1a32ddd7cec8173e801fbe215e849c475b8e418bf47618ead6591b6bb5b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TreeOrder.lean",
+      "pruned_sha256": "f75c7dea6fdf54dd8972596223be3d659f362b6915ae59e718b5c7e655c24389",
+      "ported_sha256": "0c6759b745b3f2d2050f7af254d5c55a8b862f4450b420f241a652352dbf31db",
+      "header_sha256": "f64f1df96e6886af616bc3fe70e203f4026927e9e7422c50c0547ff149b168ca",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TreeSide.lean",
+      "pruned_sha256": "e971930bac21b5e2c67b714ffb61c854e0cf351b8ecb0b221ce253b423366d73",
+      "ported_sha256": "659016e06d7cd8582caf8703840a27b1ad7dd65777d054db2328dbe6f9f23c27",
+      "header_sha256": "0f079e7074d55d4b5046c003f345fac7e3725f2f724c7720e0190e1a05c9f0ba",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TreeUnion.lean",
+      "pruned_sha256": "9f5ac4a4cb5fd6a4bb40f5f9e9e37d4f5694aa57e23a30d3e6c4b36341e5afa6",
+      "ported_sha256": "eef951dc102767f0f65dbf62036f3b768b56b6941756feb49e7eea0c43d1eeac",
+      "header_sha256": "31036e789e086dc51c920b437d140e647afae9be908d2d2e47367c517e814007",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Trunc.lean",
+      "pruned_sha256": "2fb06ce6b2665dc25916060cfbc5d820f873b3a5ccf3af5d8ed87daac313ec49",
+      "ported_sha256": "cd6f80c901c4236ad67ba609c91ad8287d1f740c6b57e815f49c54f0db4ce2f3",
+      "header_sha256": "4aa405d53db65efa0eb813489c752285cd4db790c891cda8fcbca879be71807d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9TwoFam.lean",
+      "pruned_sha256": "58b13fe6d036fe1ab3068b04d3766cc4310cd47d765a590a988a72a1a3ce2434",
+      "ported_sha256": "9c1890773e8b73e52129e5e218a2426f9816683f8e6c491b6e3973c919eb3589",
+      "header_sha256": "82b45f5c433eb1846ec4d1c5411fd832d2743e6856dd64816fdc0b40798cc5ff",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9USum.lean",
+      "pruned_sha256": "0cf535b94e5f6695f89783d68fb353f2947256d0003d8305142ba2757df19dce",
+      "ported_sha256": "b6feb03a28d919d76be23a9e6adec34668244318be74df8b6a1b57cfff6f68ba",
+      "header_sha256": "38edcc5f6471b373a57011176f46ea361ca2f30010ac2418e91a401af687cabd",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9USumOut.lean",
+      "pruned_sha256": "12ee82ecbde3958e619a78e2020e308d467f43894e6f44f5e010183066896eeb",
+      "ported_sha256": "637fe167ea4f748a41d1c10306ada30e51913b6ef090ddeb343519443176a00d",
+      "header_sha256": "d91ad1bd6123f27ac837f49636ecff252da5d633d9872cc2deab26f97786bfe5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Unhit.lean",
+      "pruned_sha256": "4d64cae4fb9cb33923563aa8449657972230692eaa86e722631a72e8764b5240",
+      "ported_sha256": "e35fc795435f701a1f7895520cf7260f817ff5b0d746c13b35f8ef198996a7a9",
+      "header_sha256": "0401ca4fa60b9d8d6aaa32b35dcc0ba4945c5f429c1328c43f07f3ef052aaaae",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Uninserted.lean",
+      "pruned_sha256": "0e7ed4270786b12dec5b36b1f4d3f1e42df757e1b4031cb9b5b55fdaa663bc98",
+      "ported_sha256": "86c191394b9e6b722b18a3a0814c2c889674195a5e0ef58963327deecb0abdcf",
+      "header_sha256": "df6c0eaf1abf204f980ee7cb5204fe37763b030315a615e75a5afb9407729e3e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Union.lean",
+      "pruned_sha256": "2194645e07f3e845a705cf14c6328a1ab83a6ee6e8dfa795deb3b228ea48a91d",
+      "ported_sha256": "b908bac91403b745dbd0ae02418111f2cd06a872da8387e9c1f61bd20c4bdf8a",
+      "header_sha256": "04b887f0c815283ed848e58d703ff38b2eaea73c74b04362729ae3fc8c2a02b4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9UnionStage.lean",
+      "pruned_sha256": "bbb5368e14abb81258710ea56c830739657a420c37e5d8dbd6e309c6e85bd22c",
+      "ported_sha256": "2dd27c4b435aa93cf2d81f9b89d9e044e1f0ce2ae06b40ab8adaf0c5a1c4da5a",
+      "header_sha256": "21098dfb286a77bf9bcf99b1fc6e226963af1b32837b073592ea46bb5334283f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9UnionState.lean",
+      "pruned_sha256": "7907929e2e6dd1b2e72bef5aecbe8ed1eec40a2b86f80584ff6df73d8c6299d6",
+      "ported_sha256": "97aaf356700e1f5b5ae8257e6444b291f64b58b325b6014299ba3343cf1533f1",
+      "header_sha256": "dc5c9697fa22814198724204683620df5a6260dea3750f1d0a4793e1e9afd179",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Up.lean",
+      "pruned_sha256": "c546f98fe233ecad3bc7f0a47139fd18cdfe313ce56455b2074072b7987bcbf8",
+      "ported_sha256": "24fbdeb786ddfff5fcf155c6096f0d11328bc62fb0c096287678a5e224dd47c7",
+      "header_sha256": "b20db5ef6ccefa9cd6a2aec581f4e624b6b95d58eba572093083edf26d30c6b8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Valid.lean",
+      "pruned_sha256": "b8a5151b464806a0c55405d0881b6c4109e84affa7474ff0ba3fb9113fb757dd",
+      "ported_sha256": "5329e7b4147b0fc66192ac83c7099d62fc35569d331752d7114d2b7e3fba69a3",
+      "header_sha256": "a7d11d25d5f3dcb1156992db08be715dd6d5878dbcf0036db073419ad76a8c70",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9WitnessPeel.lean",
+      "pruned_sha256": "91d300dac9c6028467d99c87d74f683be66bc092e4d78d530fc3448e522d65f1",
+      "ported_sha256": "3b05f435ddbbf2d45eb64fadf3ea07ed30ed3197870e3d8cdba741378213ac72",
+      "header_sha256": "12d1dd75bac664bd6a8b0b28dab93380fa595cdbf8dda67a1cad06ce9b656f32",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9WordIdx.lean",
+      "pruned_sha256": "e7c0999246e5466e4eb6b0f90a93aff3190e3c40d95e4df03ca992af12f3a29e",
+      "ported_sha256": "978b236f48f4b823020235f6fc9351be1ca7048bc4ee7c76b00308e10770435a",
+      "header_sha256": "d5bea5fbae271f3e0c77ba09f594116d8b2417722273b370b48e238fb2399e86",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9Words.lean",
+      "pruned_sha256": "7075199b40a7344bccfa35a477350e4bfe795e2c092d045bf84d0dc7e0604017",
+      "ported_sha256": "09c2bca17d3cda007acd1b990f57128f2544cd9a0671ff306e3f4ab8839ca96c",
+      "header_sha256": "70f0c2b180374491d189af731e1f32bb185e3336aee896a29db34f71575fefe0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9WordsCount.lean",
+      "pruned_sha256": "b4d18990684db2804112b838656565ec857009770ac118fed2a28b8cd232b961",
+      "ported_sha256": "1b863d7fde903e2fa0babc5e2c1bc8e21c52540612bb5401c01206b1524e863c",
+      "header_sha256": "19ec34d3b19becebf4423c078c83adb86be45daded071b5bb67bcda6f023cee2",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/D9WordsX.lean",
+      "pruned_sha256": "d4de9ee5f0a1ea98b2fe0ac80ba14f3712115189ddc013f0b2eda0e8817d35bd",
+      "ported_sha256": "d154cf1ce8d86d88e7a3672cc1fdc55c591b262981a424b72d1bda46c61cc32b",
+      "header_sha256": "87b4102a822337d75d40dac10078fa7d37a0ea0075dab0817176f958b7908a5d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/DetBlock.lean",
+      "pruned_sha256": "acf1b8e4037287f3db54238632418afcff091a956da16aeabe479683e14d1055",
+      "ported_sha256": "9852a374db94d0a58f62a2f704c6b3a8de97559a70584ccf07394d7a2f969e1c",
+      "header_sha256": "7ef01fc6538a23751f0c7a2a71efe4a8e2b73e7615db6f2989dabc4b4ca77c90",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/EvalAlgebra.lean",
+      "pruned_sha256": "d8b5a8ccb34cdd6c399c07ff1e92b135641905d5b18a18fc8b1a3b703565d6dc",
+      "ported_sha256": "f3d7d9332f640871c2d12f011ecaed1e96eeba43904d26bbf4a76d445786529a",
+      "header_sha256": "aa42f1583d971ee8652b1971cc411a32997e365e9236c78e2d8b3a101b243de5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/EvalNumbers.lean",
+      "pruned_sha256": "ed320fa8f9f19da38fbf47cebd72ddcde05a5fafd0b6b81b6cb781c9276e113b",
+      "ported_sha256": "4c7f7bb6e61e157106e9849ea102e246b44fc6f875fd14475deedeae55686403",
+      "header_sha256": "ccfe00b06f8e49297f46ac235d71b499613d4a204edb173633c3dd8fc741d3f7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Evaluation.lean",
+      "pruned_sha256": "8c67e86e4c0623c34144521d0623cbd454ce66ec9034945efcac9b10bcfb594a",
+      "ported_sha256": "e8a9c7091e901372e0fdf77e7ac30e5c8ee78e97842c25109e15b4ad0941133e",
+      "header_sha256": "a762941cc252f629fdd9db6e9507c052371c47d3112387ccec781d34e8a5d62b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/ExpanderPHP.lean",
+      "pruned_sha256": "d7e98b9fc7d46513e779e1df27c43a8e7e97335f6adcf5f9c2bcc2cd179556f7",
+      "ported_sha256": "25db7697ff69cbda0ba1012e66c40aec41ffe3ad41277cc1a375bd977dc87633",
+      "header_sha256": "13fbc2720202a8bf4461da7eb85c52eb773c94cff708b17922e7335ae5ee6aad",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/FirstMatching.lean",
+      "pruned_sha256": "0029e5ef659833b768422182364318570ba3cc11eace5e054277c5111a465f3a",
+      "ported_sha256": "6a2cc9adb3bac4e3fc3e6a1bff4526097da6f67feb81d0a89cbc698737c88645",
+      "header_sha256": "0aee6f62958d273056e0c6c9d47b73b83be0c40ffff5fd60876496551d7a507e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Functional.lean",
+      "pruned_sha256": "5f5f49fa722bd3c4d281b5670fc4a1e7e2dd93e703d492bdee329a2b6bcfe3c7",
+      "ported_sha256": "d6be7883be26e97a2f66e7f76a32afd8cdedc7d42d0a0475b770b86cba8697c4",
+      "header_sha256": "10cb1fbf5ac85f26b674138ba05d2d18b378b098f54019141be2b2b7d5c355d2",
+      "body_unchanged": true,
+      "initial_ported_sha256": "c15444e233061275a9cd85282333075eeba2e66083deef284e53d08b52cf4bb6",
+      "compatibility_imports": [
+        {
+          "module": "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+          "reason": "Explicit defining-module import required for public visibility of Finset.sum_le_sum, recorded by licensed historical Functional.ilean at original lines 151 and 358. The theorem bodies are unchanged."
+        }
+      ]
+    },
+    {
+      "file": "TheoremP/GradedAssignment.lean",
+      "pruned_sha256": "0199eccfef8364bac9b011e5f14f051758824e283b63ee6ecedf29b13dacc5bd",
+      "ported_sha256": "efc4d0059d60bf52790923e6db69b37ac985eeca388b61ef828196a0f3f47f78",
+      "header_sha256": "b845ffd5323492bed7cd97f4e73f705c47e0921451d9ff8f13ee3679b0fad93d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedBit.lean",
+      "pruned_sha256": "be021579a9d37c0450d8efd24ad2b490a8663705f01f8c3842d56f7f8447e131",
+      "ported_sha256": "0f3d2377bd7b561616a3d92e8638e3dc88c5f0ee1cb95a6e23a8d980e6a209f0",
+      "header_sha256": "18a8edeaf53d2a4dd04c82e099c83c958859447dee4b8fba6f28ed5404b1b7c3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedBoard.lean",
+      "pruned_sha256": "47fdfa3dfa307401ea4e782f53b4e5e2e706e98af2763280265a747f425f51ef",
+      "ported_sha256": "bfd888e1f94b13d58728fdbfa749af328398d0e8e0717590bf26abdf9bbf7ece",
+      "header_sha256": "a5233e12176912ccb4e9b3197cf3c54f9cae5f68211a316caafee1069750b0b3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedBooleanise.lean",
+      "pruned_sha256": "b98a4d07f642b754f2e941df2c1553c5abd7d7bbb806c7e8898fa5e410420d12",
+      "ported_sha256": "323f5f9804ea62794a526482175e58f2aa784e11338212cdee1a7a560e351b6a",
+      "header_sha256": "5b348f11abe861df5b3159368761d6ad1cc91129740a3d2447552310ad028f06",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedCodes.lean",
+      "pruned_sha256": "04c4dd2f444e7bc8707480c726711772af5b618fd716f30425080e7751b86e62",
+      "ported_sha256": "d8a60e4d7e77fd545b1a82e42592c2f55d7ba7993c867b332ef104155744ced4",
+      "header_sha256": "82cc8f927d7dbbfe5a1e1fcf6d18e3b7e452525aa49d154621e5ab305275d510",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedCompress.lean",
+      "pruned_sha256": "1a9d59acb707735bef2b6017936e8a61c829c00718034899e1cae916aa6b37bb",
+      "ported_sha256": "91778c285ee7ea231c98b1b786056b70a1eb9f83ce341edc359e2f3c748c92ac",
+      "header_sha256": "b932086cf9ff6e0846df7ef6ae11e41a800aa81b2db5ef5cf88ec235fa039055",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedData.lean",
+      "pruned_sha256": "de55599af2250db1697e0bbbc41927a9fe9e34863faf7c4d4e1d48be8d8cac29",
+      "ported_sha256": "2d66303f128b274d3808d8a552f4f95de289132e160edcb49373f730cd27462e",
+      "header_sha256": "738fb8b8ff4d8df07444f10130dc372c3feee2336f4142c0ae7d6fb2e9e19504",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedExtensions.lean",
+      "pruned_sha256": "73e22087f6dc5642e082f482d75f05326965d8dae47e59aa8151cb433cc237a4",
+      "ported_sha256": "29117679b3cc20bb2ccfcc07aceba57a08da1da59245f20512b12d02744a7929",
+      "header_sha256": "fcc6a53021310d3bdc092586e9cf8505bb48d2b2e0a7cc3559225f833f722b63",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedFactorLower.lean",
+      "pruned_sha256": "fe9d55a0cb003cfbb5b7408096f29f6d7c72e7c87f8a314385c30d83f561d154",
+      "ported_sha256": "7b7200ae00215bcd50e5dd738b2c0403ae63905807f6e9d3232fbe03b389cd51",
+      "header_sha256": "37907b494b8e51e6748715be7d63d7bc62f29373de085fc7bb356bfb00041332",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedGates.lean",
+      "pruned_sha256": "cefeb0ecae72245411e4101870d9c084db9ecce7f8d608cab80456839a4dc42b",
+      "ported_sha256": "714160be982fee820c85e6fff342093c9f27fedf359cde16f58245280490531e",
+      "header_sha256": "bf32076c3007ad6e19dd19bd3c41ae0474fd38058dcf06620e415726d1f8030a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedHeadroomCost.lean",
+      "pruned_sha256": "62af8315ee827817bf35e43caa3077e1ebc9adbc15fefcecf1c642e6eda2d28a",
+      "ported_sha256": "7eb0081c354f894c8cc446c8d1b270c363e177913341404e31cec2e02da96a01",
+      "header_sha256": "edc7f9580ad7a3680aca0f76c10e16072fc9fda3e10a71ad39270eceeb1a5101",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedInversion.lean",
+      "pruned_sha256": "72a507fc5ec15559cb10dc6a43e47227aec32612c3be108167e9d623c37a130d",
+      "ported_sha256": "fc7b56cf4e1210d784d659b0457ab2994b734d8ee451170f470ce68eb6a020a8",
+      "header_sha256": "90f4dcfb318fbf37c277865ccdd22139320620cf0c4d9989944ad85dd9aa5f05",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedLogic.lean",
+      "pruned_sha256": "3e48be59f96a5c8529c3ab5eea11031c0963c0ea8c5decfb422891b862bc4fc6",
+      "ported_sha256": "b56f37f223813a5039323818bd1b9ebc7a46fe9f5f4f7ffdfe3bf70af1fca11a",
+      "header_sha256": "852a0acfb8f9b49639b255def9bbfb6c7f5a12eec841829c149b39e888149442",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedMain.lean",
+      "pruned_sha256": "1d496b3c11b7f20c32456a96d9f94a90a448a3bc8dcf6c6da174a5f2cb9ad7e9",
+      "ported_sha256": "f9703f6c96ead3a9ee25305ef460510eb49f680c991f13f3429db4d1b8a46b4d",
+      "header_sha256": "2751f33726a2098178a1889be24d5d538b521f2d2c9a2082408764dec4cf1865",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedMax.lean",
+      "pruned_sha256": "15ab8babcdcaeb49aac68b393a27411fc45df63ec2d06e143ddc244ca45f6a84",
+      "ported_sha256": "cb8167210d6bcad277a6cc48fc531a6e6a56544b5c090667d52c1dee64d93f40",
+      "header_sha256": "b845ffd5323492bed7cd97f4e73f705c47e0921451d9ff8f13ee3679b0fad93d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedMod.lean",
+      "pruned_sha256": "a5868e5cefbae31262aaa2c168fb3d825e3922819766234a3419aa0014258e16",
+      "ported_sha256": "9be87c00f34df1034e4a8e2d5a1864e1a22da9f64b708a551b17716e91495c67",
+      "header_sha256": "02039c8d44e1c34af0c923e40d35602421a34fbb9e93f66e89bc1d97cca5b478",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedParameters.lean",
+      "pruned_sha256": "9c795e94737e4b5f1ac97c71e8bd29b222c59ee0bd363fcc1d6a4b6ff3a47e7d",
+      "ported_sha256": "e345e60cd9e71f25063d3918031ae7d1d1a88533a59971a3b68d44da3e23244a",
+      "header_sha256": "5947cb1b3fa1515ca1b5d307c37289ae9d87ff6f7d8397f09941ec2348980855",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedPick.lean",
+      "pruned_sha256": "a1c93dbb6dd59137869c6083d976f2ffbafe65c4a693ebf58f6c196789ce05e3",
+      "ported_sha256": "7fc3777b3d595ca893ab03afe48a79caad51d6f7a2148dd53d9d07ed78445860",
+      "header_sha256": "f4ed98572bec69ae06cd86b71440872b47f6095c2490a84091e9313e4456adfb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedResults.lean",
+      "pruned_sha256": "3f389e689caa7e909b54b5027956b5d23892dce6122f5654fb238267dfd9394b",
+      "ported_sha256": "b9b7e28c647b417c58dc107e292e5bbe5151fe8d2c61f3c8f4878a968a82acd0",
+      "header_sha256": "6009f25058f61ffd8fa57c2c6bc8db2a2fc8f55fad6fb76d6ac539e65e8d06f2",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedScale.lean",
+      "pruned_sha256": "73effb048318e886ae905bebafdd703023e6e66bfae5de0beae65c0f788370c6",
+      "ported_sha256": "3ea51ba42986a5856ae294428f96b1fff1e9ee28cb6e6b6ac572cc21ccd4bf91",
+      "header_sha256": "738fb8b8ff4d8df07444f10130dc372c3feee2336f4142c0ae7d6fb2e9e19504",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedSelect.lean",
+      "pruned_sha256": "5b058ebeb7b1ff60140ae0333fe3055c08389b37cf068c53e2955830ca239436",
+      "ported_sha256": "ffe1d1fe99b06ba158c8557b35768bb00c21aa821e9838f5fe69316c9f266193",
+      "header_sha256": "7d436576a674721dec72c80842c2f792004e3e4add0a18e5d51b5f6228bbda1f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedShrink.lean",
+      "pruned_sha256": "89b19d12e0cadfc8090fee7dfd88840386e7bc74e97560b5265dffcf31152b65",
+      "ported_sha256": "3422bcfe64bd59c3d2d56ca1085ae8a47794ff0b36fb37809c4dcd3075ea638b",
+      "header_sha256": "7a28c79af28cb5a9572775114793f75d2a66518403a03f4a872ba93745a07709",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedSignedSum.lean",
+      "pruned_sha256": "7d6e60309a5936637b2d87cef09de165cc88f0a393b556b17c7de081614419e1",
+      "ported_sha256": "7955deb97a85005cdc479c5eda9e6c0d5114aee0c63ee678068f9e39e34696a7",
+      "header_sha256": "fd51f37205575ae1e1f3bca4b738c421821da425365cae61df1b31e2cef01d8b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedSurplus.lean",
+      "pruned_sha256": "25e5c74b130b1760bdb75ab376c7cef1da2e1296102fa8aefbb6712604837b8e",
+      "ported_sha256": "21aabeb97562dfdabf7fb3d1b761fbc12f44aaae3815132c8b1ade67fda0a910",
+      "header_sha256": "82cc8f927d7dbbfe5a1e1fcf6d18e3b7e452525aa49d154621e5ab305275d510",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedSystem.lean",
+      "pruned_sha256": "56910e00230d2309cb29f008d9e7eacb6fa72ca12d3c38e034bb4bb76d28973d",
+      "ported_sha256": "1e04f060f7c004bc177f9281e3a09cb1d5bd365027bd3cc601b873da894a0469",
+      "header_sha256": "598346fd98deaf53765925500a43c3c8a984e9070165dd62efe4999587952f4e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedTerminal.lean",
+      "pruned_sha256": "a3be9fe47c0a38003db2e515b967f8c470aae622d617ce538a48cd09ad50ff80",
+      "ported_sha256": "89ab330505eccfec26d7c7284796d1f3d23e3411406c637f07ee66e016c209ae",
+      "header_sha256": "3a38fcc1ec571b9b3147fa2017cfc025571d7866f175360d555f5c83a5ee8ca6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedUnionLaw.lean",
+      "pruned_sha256": "be6325023c17a2d8ff24e4032df29432c6a314f4cabe4dfe21e7131e0c90704c",
+      "ported_sha256": "b8b559bef9a2c8616cd809b1bfc569394df659da9b31e9190e5bfb42baafa509",
+      "header_sha256": "4c1eb1949d5887d8246e8c49c7d9800081bf9d21f96ae94fb48a68a3542c2b6f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedWindow.lean",
+      "pruned_sha256": "c125cdc63b29e2691c46b0340aa3c47793763a3b52059b42d937e7ae25ce7f17",
+      "ported_sha256": "2e1191f8228a39e5848f4f16004b0af5368c71f0e10b64a78a200777f9044e9d",
+      "header_sha256": "8af8625779fca4ff3b1cbbc505aac7c54cc008a400f3b7791728fd70c4f5e31d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedWitness.lean",
+      "pruned_sha256": "43f85778304ca7bc9c78ad09f7055bcd77f45b916f689644c517be14af6fd772",
+      "ported_sha256": "ec411f22710f007e534cb5faa20b8a96d67271b5d882ec108cbe82afb02b90ea",
+      "header_sha256": "3b114cce2e16490077836efebaf690a7f6ce8eba1eae9850d7202ebadb183ad8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GradedZero.lean",
+      "pruned_sha256": "9f59850e9f21e597bcf965f33df4bd6f7be694ad01de55a2ee86570a8d8a05d6",
+      "ported_sha256": "475084d8124e87b51ea3578c193eef43e7c9c9bd376fef28f83ad8b778d1a18e",
+      "header_sha256": "bf32076c3007ad6e19dd19bd3c41ae0474fd38058dcf06620e415726d1f8030a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/GraphPHP.lean",
+      "pruned_sha256": "aff9e5b909c834e87bf3b134f980d350f3aec4381c613d04e4d0d27db2328e8d",
+      "ported_sha256": "ecfd8b9b6681c51390baab1dbd25e9f10e1d109bcd4c030bc0d469f0c6b46d71",
+      "header_sha256": "ad9272b0f4a43dded9ad5444c29af4876afe87ea461b05c6c9cf17a807c77ff4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Layers.lean",
+      "pruned_sha256": "5476f75499bc492ee3e8b5532978c11c1a81bb40e9975aa0c3d0fd4251d2dae0",
+      "ported_sha256": "1d03083bfe0ec218bf6fb22fe0a06166b36a19ae16212945425c2d431715fb76",
+      "header_sha256": "9b8023a18ab335698c16a0e4a14fc9991ce9df28d28489aeba8d75582c4b289d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightAdditive.lean",
+      "pruned_sha256": "8b10d441814ef92575e82c693dfa1843ce5e347c178e969bc9fe616557dc67fa",
+      "ported_sha256": "2ec2c6b859c8fbd94119ca6b3a630edca9f549f60f17a1bb6e69ba6565bb889a",
+      "header_sha256": "364b4272ac4fced166550402f9622fbeda4723105bb9fd78002d90ea78a7b524",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightBoard.lean",
+      "pruned_sha256": "0fb615ddd9ee48d2e286f3645d318f66daac7fb87e7894ea774dacfc018f55c6",
+      "ported_sha256": "eef87df9df45ee5505a338235187455e36888357b76b125485180de55cec9056",
+      "header_sha256": "ae894fa6454033d51b316f43e00423c9c9cee65a362739e42292499239a47627",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightFirst.lean",
+      "pruned_sha256": "40ef608a0f65b154e8d4ae2fd95279e338264be37e79834b87174c758a8f6d5a",
+      "ported_sha256": "70f1d98314f2d6754516ffb8cc5819594ac6989bbf4244e4ba2cc71ed1387cd1",
+      "header_sha256": "0f7d6314736f15be8a7f435dadf5c210554d7405408f97d4091c361077b74547",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightHeavy.lean",
+      "pruned_sha256": "84c6e4d08289eb1816f7c6e9210642c148e22610b47f83fa05ac7dc498d676c8",
+      "ported_sha256": "6fa9baf287c9b9eb6e9e1fa921cd24386a23f87be7af0e4b8c2742ff83fad390",
+      "header_sha256": "0f7d6314736f15be8a7f435dadf5c210554d7405408f97d4091c361077b74547",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightNested.lean",
+      "pruned_sha256": "965cb326913018d6557cfa0165a35d42c569094926f3645211a7b9101bf47580",
+      "ported_sha256": "b58c58bf6d63fad189cec6b85f4150a5c8abd71fd6fba29af6807c7b4ca2a79a",
+      "header_sha256": "64c4babd1afd1ccaf0af20b2259ca71db583ea5cb7927b8a766c267e3aad593a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightPiece.lean",
+      "pruned_sha256": "f6c99cd6faf3da89adfa97dbb16c39f19d48d7aa3a65b32e3559c662a86ac6b7",
+      "ported_sha256": "45bb567c542cf02170902eca8f93ac0372b6fed42742de4ebd3dd38b675225bc",
+      "header_sha256": "470ec08a10fb7da3d1820620111eb55e54e6695cff4ed1747ceac81bd1560091",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightProb.lean",
+      "pruned_sha256": "482b014d01ae41e9cabcf2253c9b834f096e506f77a983a1e640f000de21937f",
+      "ported_sha256": "35293608b8517c3998171483f763a8bfd789356dce2aace627996f4e6067fff2",
+      "header_sha256": "364b4272ac4fced166550402f9622fbeda4723105bb9fd78002d90ea78a7b524",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightSampling.lean",
+      "pruned_sha256": "6d3f3cbbb4ae79dad3d48d8b60f90fe4affc464a9381300f393d1a8ee2931d12",
+      "ported_sha256": "bda3761b71135f29855104ff02def38543229580cece2738f1e04e586f83aa00",
+      "header_sha256": "f357037a336fd15727293c776971be150c3794615ee1c8e7c20a635baa053771",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightSaving.lean",
+      "pruned_sha256": "a439dacf00f4471f37232f7a398c673ecedbf3dd0e4285a5f866c39e3524b222",
+      "ported_sha256": "febf491d645235f05e861fdbb2c855db38a97530bfec155ab573c0d03fac5400",
+      "header_sha256": "c038a6760a972903807546099dcdb05db9881ed63fabaed0e998b656429fa1a9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightScale.lean",
+      "pruned_sha256": "ddef9f5e24f15e7ce75825884b43f79aa3d970337873873db0a626ea7916ab5f",
+      "ported_sha256": "2249d7432512b167cfe79ad181493185da0564a5ee714b024420bef19644b649",
+      "header_sha256": "0a232a9bd506e688c637c7fa00c4b621840420075b63d23c97d52779686f6449",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LightSelection.lean",
+      "pruned_sha256": "0e1b1f0870d6a6f57959e508318e85e183b96dd4a8258e072ad6ae108acd11d2",
+      "ported_sha256": "dcdc09f1c1e5dde2701381f7aa2384811565a9d9dc0c48ef0884e408c1b9b764",
+      "header_sha256": "4e6263ca71a674145046123eb64767f330f312ed6a1600ed8a39b4f1111ee012",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LocalBudget.lean",
+      "pruned_sha256": "cd3aaf91fe6bc9ac301be4670e01f1ecc18c52ca2a60b1d56b38c193deba5ee0",
+      "ported_sha256": "a5a2acbda0c1612cb0fb2d89a964fa67bd71c446ad2da25ca7107f02824ef8a6",
+      "header_sha256": "ca584f79442bf6458049536269f1232ee303c0e045f1912fd26a5e906f3eaaca",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LocalComplete.lean",
+      "pruned_sha256": "67a800dd5dac0f804261c3c0b590f02419c908216cc8f1ec1459f7072cb9f855",
+      "ported_sha256": "253bdcc65e87dffce90717dfe6f29257965ee8944b301e1bd2d090f0c35752d8",
+      "header_sha256": "46994a303ae766d69a4274b3d1b5fe199a161c7586541782e108eacc68be217c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LocalGate.lean",
+      "pruned_sha256": "b34051c62e3af060ac854c256630794da10a945e2079176e27f9a5c2e509d8c3",
+      "ported_sha256": "3b9af43f00eda66dca5790471152a1ad57cc0f5152c55071548cc7e3e415b9b0",
+      "header_sha256": "82cc8f927d7dbbfe5a1e1fcf6d18e3b7e452525aa49d154621e5ab305275d510",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LocalJoin.lean",
+      "pruned_sha256": "188b09dad6f2b9c6e3fe5abfc8b52b16f14703486efdd10fb8b13a840c160b58",
+      "ported_sha256": "b451bc932cef9a17949cb4eb53688742bdd4784c30fe848ae2ce63c9f583daa2",
+      "header_sha256": "6f660a905ada2039c24de808c6a2e4e6254bf6677328d298d8031c967cfcd18c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/LocalScale.lean",
+      "pruned_sha256": "19116106fb11a1c8222de066498880dafb17f5e1850ba06cbb28d178791495b3",
+      "ported_sha256": "5ac1533b61b3cb3b592680283e5125e3ea1aaa6a74ce9e46d5c2f5f37ff9a32b",
+      "header_sha256": "eeb8a81ce3f11e781782e81207cc8462e726a831f0ad02cf3b828ec1c97e0aae",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Main.lean",
+      "pruned_sha256": "3f525f32614a4503da45559d1b72eb03b8f5ee15231ad32a59eef41ab58eacb2",
+      "ported_sha256": "fddb787951196b790dc52a2ed37eb43b260726bc118a593f13b95808f671fa07",
+      "header_sha256": "1aec657ebe560c553adc87041fabfb49bf7d7bccce8cfc6aa43762bc912ad58d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Matching.lean",
+      "pruned_sha256": "e70350dc5d9cf894f1e2c1d33717c90a7203a38185f997963559ac4a1ee84543",
+      "ported_sha256": "c8234dfb8d83228c23c9e191236f14819da297df8b014bce62c36fe42bbb3ae5",
+      "header_sha256": "fc5c64fb82fe33775f7a687f13a84af760a7891afd5c056c5b4f66667e018c63",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusBottom.lean",
+      "pruned_sha256": "b74a5551dfac9f09db424e60fcea729aef7c97605a5c2f958f19df0413920e32",
+      "ported_sha256": "263f0abe6067507ebba94345d4170bfd1c17a34ec859da68d740654dedd85d19",
+      "header_sha256": "66b0152b244ff38c92ff5da14dba65ef44f34cce55070d4865aa252a0bbe4bde",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusCore.lean",
+      "pruned_sha256": "76d3c4b50d425911eb6839c37bdee20979ede487b6629b2ed1d372fe1c86b9dd",
+      "ported_sha256": "7cabf810328e63d12b3740f7f3ed3462635033def8670d3ed07240b450f45936",
+      "header_sha256": "41211cc8b907982a971a9703545690ab98b200d3e87290c1e4a67cb21100aff8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusDNF.lean",
+      "pruned_sha256": "e65ea052d5d228d81a6809947176db98eae6de84d779260b74f422f602baf13c",
+      "ported_sha256": "e33c5276d88b97fc1e484f31c0bff6cbca4a9258044cbb12103fac2aad7b19e5",
+      "header_sha256": "e5d698f81299ea59899015ddc44c5f93476b4ba42421d388e902c6675f9a62ff",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusForbidden.lean",
+      "pruned_sha256": "5cc458bc7eeaad4e9e22d7a2f2f74946c154fcfcd0064a90d4b062654507805e",
+      "ported_sha256": "61dd351314cc98a8eed06f5829f42bc16c6056630dfc2d11941aea7d53aa8d0b",
+      "header_sha256": "4aa405d53db65efa0eb813489c752285cd4db790c891cda8fcbca879be71807d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusLiteral.lean",
+      "pruned_sha256": "8a0eacddbf30902b2a3dd5bc63699db7c7c16edb1954dc3e87f74b4ea21fe3f4",
+      "ported_sha256": "5fffaf46265c5c58da4bcff30a32ed7897a99caf42d13f46bcd8844dac19189f",
+      "header_sha256": "e0a7a7afab2618afdc98a7f280cd06ee53a9fbf8821922a39167e71d3863c54c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusPrefix.lean",
+      "pruned_sha256": "5cc2164543ca2e1c9f22226cd76641db615ed48a8f70748fcc738d5cd52eb115",
+      "ported_sha256": "63b7f973006de3a83f705d0ed18bb32862edc7ba19d7d233bf6bdb9bb038192f",
+      "header_sha256": "d492da173206fdaa4f976aa89f81f94313dd0f8477fcceb19a40b51a76f90853",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusRestriction.lean",
+      "pruned_sha256": "50caf97b60ac0439496f75aef961ca0dec26c78056c9cf628e21f389edf6f9a8",
+      "ported_sha256": "4d44052e50f64b087469ea175aa9a649fa6afe99aa38155aa29bca8cd5594511",
+      "header_sha256": "44fe77453a99b712aa7205e6d9302ff2f420f9b45b8434dadb2e59a79b98837d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusSelectors.lean",
+      "pruned_sha256": "55e992ce841810fbc19fe63e0edf731dadb13a0d806c633c81d56ae966accbc2",
+      "ported_sha256": "21cd24d7db51a43a0d0e7e58bee49568a7d65ba0d4c98a4de7a992111954c7bc",
+      "header_sha256": "7f4b17a68ce5e96a01d968995e85a11eb02dc0fba8b0c451d5b663593a5d940e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusStars.lean",
+      "pruned_sha256": "b77a38e45d818c8abd99fc12e6a58bcb7e53f33beb410b1cd86db7fc7cc4d627",
+      "ported_sha256": "4435b0205a2b9d3515737d1427a8e65c2c1593dfc7539080259f1ad8c04dcab2",
+      "header_sha256": "360851d1dbfb26f01054f19e3be86eab5c09c4e292a06b9ca881d5b992b4db75",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusSupport.lean",
+      "pruned_sha256": "54d251849756f75a328d851406001fb726057dfdbaa06414acf9d6f3d50e268b",
+      "ported_sha256": "c574b139c30b6ea92739aff7392673290a35e256b71077a40fcf1b6ba3ff798b",
+      "header_sha256": "5e4ffaa3e2dec125e0906320c89af10108c55b093e031044f43aeaa4c089eb42",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusTransfer.lean",
+      "pruned_sha256": "5901be4558a428f9ef631639076f8227400c2117a173bc7451a0a08124d61191",
+      "ported_sha256": "37ef7ccf68672c9ea4a98b5609459176c71c6d7757d654a9daabff8a55a225d1",
+      "header_sha256": "3436dcb9ea707813d71c1b34857d060ba08e0e965cd681b65fedf90240dfb8fa",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/MobiusTrunc.lean",
+      "pruned_sha256": "83d398ff860558969f1922bbcc2d3ae66e86fa6ab0e7d7342c239e3d4068a2aa",
+      "ported_sha256": "b758b74056718e6786501b6aff14e0571c059f8f27f1d9d2084e7938274fd456",
+      "header_sha256": "d3aa08e260cc6930dbedd2b77d98b42d3d4f365146230c10aeeafc8c3aee62b0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetBottom.lean",
+      "pruned_sha256": "a9aa0d4a25df9ff48c991dfd105b83d45f3e88ce0cc3709b846090a6bdd6417b",
+      "ported_sha256": "312a1e7c42ee13f3f21a22394f8d72f0ef17aa0fb2770e0fcd9217901176a273",
+      "header_sha256": "03fbe3c43c4d6238687084f3a38bd83c07caef5c361afa482cd3135a291afd57",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetBound.lean",
+      "pruned_sha256": "9365b686de04a5dc8d4d93e2141a0d9c1d1b11df23fe35e2a1611d25ccfbe14a",
+      "ported_sha256": "fd2eb93d271519aa116fa533abecdca730f6ae7e6d50c008020f7f7d18545ddc",
+      "header_sha256": "ef6c05429b7cef9d8f743fc1b51b0d026b8e62fa9bf8e7bcf1da68c861ca01da",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetConstants.lean",
+      "pruned_sha256": "04be1658070c13a929f44312d4070ab30af86af1496cd1328b27975f689bd7cd",
+      "ported_sha256": "22e16bde1bd58794a7e6f2a5c160899861148cf959037c082163846dfe1c2b81",
+      "header_sha256": "665e4e02e9b5f05c244f916729d3a27ad79f170f58159d62c4db7b361d79df1a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetDegree.lean",
+      "pruned_sha256": "547ae56fac97b1cc1b6387ade959b46cc31ab5c2c8ed7157f2ddf8347d9a8cb2",
+      "ported_sha256": "1393435004e521bd891ab02b7f316394df6f274e4a4fc8c5ced0c2eddd6a29a2",
+      "header_sha256": "c5e15f5a2bf5971eda91fda3f21740e0744292720364dfc2dcb81da3fd58c04b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetFunctional.lean",
+      "pruned_sha256": "5b750c4041bd863b98acfed30e7455fe7758bb986141257e9adc07c715fea3ba",
+      "ported_sha256": "26a9d4eacd1e12d29c736252cf07ff37412571a0f91dec6a2969ef4ef944c3d3",
+      "header_sha256": "0d31c1d99d25ab7ee193bc039dc3ee556caf0a672b135c2c29647a1b9af82dcb",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetJoin.lean",
+      "pruned_sha256": "39b86183a71e2ef91500faf5600c02c6c1cfb08267b357e5fd69d6605815852b",
+      "ported_sha256": "2c6ecbcc5e250ad8e10c4c2a37ed659a0d069c01aa6986288f9312441c5a66b2",
+      "header_sha256": "010f830c845a57ce6554a09b5e9d9929c210e743cf88d3c4f7e7e3b993b925c8",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetLow.lean",
+      "pruned_sha256": "399acf11a0640bc62509a5855ea669c0809d5bad79d640ffc36b52becf5f4a00",
+      "ported_sha256": "6df3ee8398f381d94781f97cfa6ee565d433adc4664a2b37655ea945a1cabcb4",
+      "header_sha256": "4e1fbdb4b1f498e6afb2cb59d7659af7db0953c0c07c6bce56e82f2ef6c1ca61",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetNames.lean",
+      "pruned_sha256": "1b316130e3b2eac5272e2f2251d5f7fdd8398f3a34dba53151c77edc885655ae",
+      "ported_sha256": "869a05f37691fb5c37ffe97f293ea16379bc0a07afd49e5d259a55b03571a575",
+      "header_sha256": "04acdb3e299a51ecd1c09c15a635d0c5186ec3fff7cfbc68774e70627c2597b2",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetPHP.lean",
+      "pruned_sha256": "7e165764e92745b6ea088fb8a56c041f1bdfc9adf310b3428627152baac0051a",
+      "ported_sha256": "db8c5e285cb6660db2020cf3484ca7d844b5226d49ee85fae8b7558108136e31",
+      "header_sha256": "3707e6b25f696680522de38c44dbd4e15fe4e436a4c696775a31e2f5e9163340",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetPad.lean",
+      "pruned_sha256": "7e95891332b0a2e167c2d6ce12525b76f63166365c10d5e6e3f53485a0e4f535",
+      "ported_sha256": "e9fc2fcb32f28613e8919f4e717cc9787f380539ec0920854d8c18a5063577cb",
+      "header_sha256": "665e4e02e9b5f05c244f916729d3a27ad79f170f58159d62c4db7b361d79df1a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetRealize.lean",
+      "pruned_sha256": "e17b84f9295a164ba9d467becd3426b8db4358e006700ae315b6ce739dc3d3ba",
+      "ported_sha256": "f89e7733a25acfec07b3d1fe97a6ce8f74e2bc62ce42ee4e2f583d3700fa64c0",
+      "header_sha256": "cb8d890bec3a2ab94b2f89f35b1d2bb71a0127666fcd9fe28e72566f3b47e3f5",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetScript.lean",
+      "pruned_sha256": "b48549ff97b55e44cbb17543a44e807b2e838bfb97b5e5c278e1a632c72ff20d",
+      "ported_sha256": "fb7074327967ac059525ee9bfe9fa72851d9adb32968bdcaf1b4f234be46f8b6",
+      "header_sha256": "d942239c4294a8a6162d552867fd7f971c048770f61b9a6f51d348c5f5fa86f9",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetSigned.lean",
+      "pruned_sha256": "0c566bf18ca8f6f2ec3b07b13b8bca8d946200a09ebd129db44fa401a8e34833",
+      "ported_sha256": "b0757f15bf9daf0f84c4c0f537ca362ff867e4933696be0651f19858120c1e31",
+      "header_sha256": "481ae32b3c3b57b6c106958d771a5c069b6ee31d7ab5313208773d1c8919e8ce",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetSplit.lean",
+      "pruned_sha256": "4d70039041a0eac89473e6c2e966aecbf752498e11c4e0505ccd339af6e81541",
+      "ported_sha256": "0db1149ba05aa15917cd1233a2eef3cc92c47401fa38eec640d9a67ef3a9949b",
+      "header_sha256": "77126e85d4e69f23701b036c4033a975960eac84ea80dd9b8d08323a28dca99f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/NetTiles.lean",
+      "pruned_sha256": "2187d7e9fa7bf234ed5afa44e0bc1e0bb9080f48b37e6ec347d3fdf3b39e4174",
+      "ported_sha256": "7b5e6b531b35eef8fe36803a598243c3c1f551aa0aae9a22597cdb4348a9c460",
+      "header_sha256": "e1cd2ea5cf7b1bb6b8e86cedd7ea38624720cb5e53e8972080f1d7a704396d04",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/OntoEval.lean",
+      "pruned_sha256": "598be62c32cbb2efe7e591ed1c7e1d31012a83a574cc9ebd0ab21d5d4858751b",
+      "ported_sha256": "e86ac04e3f87bcde809ba0c884331e5803d9abc69f96aaaafc8f8406def23e11",
+      "header_sha256": "13847e21477ba75768955a243c09a1040fb0309f01bec67a639725679f6c21d7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PHP.lean",
+      "pruned_sha256": "ee49c73d4d08148c55684fa969a3ab5e429c771e262a0f039dbba3a569df4aed",
+      "ported_sha256": "5009b19fc87b90f51a07bbfad42369259d0fe8a916253703a837102876d02dc8",
+      "header_sha256": "670935c22d756d751dd0c630f2b5887a7ef5793d46eedec2e86cea395f5d9716",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PhpSize.lean",
+      "pruned_sha256": "11063784e1a44e30400bf39ea01c6b82b5e65333c022e2bac59e1917ebb61391",
+      "ported_sha256": "c45eadfd6df57720d4d550b6009f42fda84f373eedd6e93cdda5f24a762474c3",
+      "header_sha256": "195f282b17f5159ad64a16c569340e99f899ad2a1269f4ead34532d990d98d10",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PhpSizeLimit.lean",
+      "pruned_sha256": "e1d5d349971930417e85042828ca1387cb2450ee678801cd4914ba99304ea680",
+      "ported_sha256": "a612466f721f9133cc625159f706c98980e878a7518fda68c1317bf61c8c565c",
+      "header_sha256": "7e6bf7b0781fd5666979362b089b03d202762103fb3b596667f13b1df73aa09b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PhpSizeOne.lean",
+      "pruned_sha256": "84383d3ce75916b28ee12e2a1e4aacb7bea499eed503c3ad35dcd2c8e4dc7da5",
+      "ported_sha256": "5cdc759a0bd098b1b921b46b51beca3f89b0006cd2cbd2d1dfcdfb8867142f5e",
+      "header_sha256": "d2d83c88f72d9a8a384143b5998f534474d91e27da4f77ead129439478b8cb41",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Pigeonhole6d9.lean",
+      "pruned_sha256": "a027d653cefcff26cb3e7fa7d2c8cd05749ed90b17c8b604ef65826c189bce5a",
+      "ported_sha256": "c329f53d125ed377eaec084f7faf5fd3c4abcc5226a306f4d572aad0aa8207b5",
+      "header_sha256": "9243342b80c5c2fe1cffa7d8f9fd8f13c5f18b935e687f1d8aa707281b22c79b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeAbsorption.lean",
+      "pruned_sha256": "8ddc2a2bb9fcf5d9b9de619a7d204cd0bf557483ba3b26e39f64a89d535f097e",
+      "ported_sha256": "d1749b6478e68b1b9df312ebc00e77d49995106224cddeb0b2d0c51cb6bc7dbc",
+      "header_sha256": "3fbc19a53ee64eaf2dafd577a4194bac05dd1f924c0085bf0658f993588d2da4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeBranching.lean",
+      "pruned_sha256": "788ffec8154bc132e92cf0960c7b46602d5e4ceacd99ae94c31d5aaa76e48716",
+      "ported_sha256": "825b094bd72c2d62b750b21ed1a247607219f53e63373406799909c607080ddf",
+      "header_sha256": "f97ae1f67484d1e26f05de3c73f71c5c3570f94339ce7b0b46e4ccf7e24e3bb6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeCorollaries.lean",
+      "pruned_sha256": "9032519df28d1eca9e00d698ca9835a76bc0b2e923fd0c84efb1706d56a6aa49",
+      "ported_sha256": "e59e87056a57994b6fb3dd94d59b33b1cbb3930447e723011a13dff183e5c7ba",
+      "header_sha256": "cd98fdcaa383db7503995617d62cd8d19b2ef04f2d50f4a52ab05da4d6beed7b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeEstimate.lean",
+      "pruned_sha256": "f57a8a1c8386f6fb11c31a4bcf221a19fd76f1dfade36058605cace72b669eb6",
+      "ported_sha256": "7d36bfcb85526c324cc839be53b8c910da36ee6aa212f843b8a8559b9c6a38c1",
+      "header_sha256": "8e021a10ab96dd8cc788d05d3962be71085a61087fff26bc1632e529cf11e893",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeExplicit.lean",
+      "pruned_sha256": "bee37824ba1875afa814d414414fc2185ee7439454fbbb3e5b3be512447028ee",
+      "ported_sha256": "f642344c73ba177c103f67a0c040c8f2e53b735af274b20cb6034a2b6286caa9",
+      "header_sha256": "cb95d956a391df013d0e726365e35b940f52f60b943d67bad437b2204249e5a4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeGap.lean",
+      "pruned_sha256": "9453bf171b678da27aa26069eb4832616a0b36462f79260da36fa2405015bc2d",
+      "ported_sha256": "714ecd7621e9236f5567271963f47b311c98877695cf8e42e7d2132cba27631e",
+      "header_sha256": "6036704d256d1a2201a7c7c048bea1ec8fce054ba368c5f9b6cf47fa53555912",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeGrowth.lean",
+      "pruned_sha256": "e337811fa27170134f1176e9213e9288e34f251898fc7d1e0450d2cc5e20fee4",
+      "ported_sha256": "7e6d2d9aeef2e273b9f7625cbb7288b5144fa4e0529147ee046c71aa1e804717",
+      "header_sha256": "7e6922cbd5029913e1edc65e663fd06cdbad1c2aa95b53fe3dfef8de5df7a0e3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeInterface.lean",
+      "pruned_sha256": "7e7cf8eb1c08c553474e8d8d15e7d8600b42f33d974e7c17fe6c86cf2a5180c5",
+      "ported_sha256": "8f09ea3762b38d5292fbb3e7cd2dde1be367fe41a2087bcb3c26da01fc19e7de",
+      "header_sha256": "488f6abe52a2939dbae03600c9e286e90f2224c28a76fa5bdc38432bc38904a0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeLaguerre.lean",
+      "pruned_sha256": "29af8425cd24b7678cf7b08e3a637e5f991038c6b9940b0205a40c516d76d786",
+      "ported_sha256": "326a4855d1179634d980603bae18c0d68a57e12f0559aaec984dc144218f883c",
+      "header_sha256": "d88e69113f008af7040ea3feddca5977d49990c3771b348f3f69168770f12143",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeLoss.lean",
+      "pruned_sha256": "a15ae7a1c97730f88c21927e3191912a620ac044b2ff84cf086df7fa814c60e1",
+      "ported_sha256": "6c9232d210abd11996ef4838cc12c8b2b4890047047672da0b4655e117348d7a",
+      "header_sha256": "80a09b3d107941078bf6b149d4bda06941ce736580b6c9aeaa17581f7452ed08",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimePairs.lean",
+      "pruned_sha256": "1ff40741931c4baa3dcb7793b3729d725ecab28cf04ed6746e174b931b3a5e90",
+      "ported_sha256": "86073efe6d9ecb63c18a9c86eb2db8c29e78033d982ee879487b837982e915ce",
+      "header_sha256": "608d1ad2be1e421cee09546ba62af84d10ba600a1efbea7a6ff7a6e1bd3460b3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeParameters.lean",
+      "pruned_sha256": "aadb40a87f3e7acd45967826d1854fce8b7c521ff4c590e3502695d539b01e04",
+      "ported_sha256": "d3939a1058ff681caa22864ba7c48f33b2cb08aef1e97811198d521206a42d41",
+      "header_sha256": "9a848f2f6c5dfaff12c195f4fc5ebeac96626d71552100b608a7255e910696ec",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeShift.lean",
+      "pruned_sha256": "718caca0351321371122d74cd0c9fafe2a5149cae86c5dc03df5435f6acb3f4c",
+      "ported_sha256": "44a446218a67f9cf30a79cd72941322fd047510431d0483b7de2641b67f95c7e",
+      "header_sha256": "d8f329d744a00b9b104adff88a9a12122c7a2854667af04b2874e8d29ce5648d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeSimpleFactor.lean",
+      "pruned_sha256": "c2a9014062604d0b8201eb7e805cb5a8102941d1d14b1860c3bc885901fe5fe4",
+      "ported_sha256": "b78ac695b8203445282870f2ab00872eb1ba37bdfbe3ce4b5d98d7dbf946f9dc",
+      "header_sha256": "e99bdb7713051bc78117f56fea48d091c65fe7ea6bdc53bc58f820fcc545af54",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PrimeUnconditional.lean",
+      "pruned_sha256": "583470414fe1f0e84144470991690b1cd2a06d037457ca4841e8412152fb9d08",
+      "ported_sha256": "5e91fe12965a585f9bf40d3b5ddef4c8d4f3cc64a3921b9aa128621b5ab9b650",
+      "header_sha256": "488f6abe52a2939dbae03600c9e286e90f2224c28a76fa5bdc38432bc38904a0",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/PropW.lean",
+      "pruned_sha256": "3e2e1ec3dacc9d65401f7151291d65e6b4698e594b257505a80609f90ad41811",
+      "ported_sha256": "55d228b58d957b711adf0800cc0a4deda4d5153c3e1d2b9e45162c4d57ac6a4a",
+      "header_sha256": "869a7064de5a99b6bf0c28f533ab382a85708e84a6699772fa08be85807f8b4b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/RSK.lean",
+      "pruned_sha256": "4f49a8c9c8cf9514c5302bee292d75a182a77d0bceeb5f872831a3565b6274a4",
+      "ported_sha256": "272afdaa3b4208321fd935d3c43d837ab2fd3a0e5b2676e627db15a578b8be5e",
+      "header_sha256": "08a8dc8a7ad98f118e702b254e823c359722d015269289f09a8248119472c51a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/RankRk.lean",
+      "pruned_sha256": "9ab5d14649c7cb4faf8a78f4d9a751030626e94487dadd540d14eba1ff97e16b",
+      "ported_sha256": "5533fcde82d866970c2f8382bf9f3108a0ce8f8ac8c5121baec16d30292be40a",
+      "header_sha256": "63d7dd26c56168ddc45d00c460b061a60bdf4ba763426a567ca44e3390111bd7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingAll.lean",
+      "pruned_sha256": "07071bd847bf331f7082acfcfc48d1fc806ec81356e12358c8bcc53365c8e3fa",
+      "ported_sha256": "8fd00ba5ed2686011e3af4f6c693df924d7ee53a2bee77f7c3b3fe917ae84533",
+      "header_sha256": "e0d436378ee804dc24ef55a4eececdb369adb6b2926560c7a64a9aa5f56517d4",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingAt.lean",
+      "pruned_sha256": "2f31d33758708c7bbaaed64fb4c4d600b7d18466517e18a3a1f2e189d2c42a9a",
+      "ported_sha256": "35493088bfb571bec22d5305c5a05def174c8074e2047984b697fa4cef87381c",
+      "header_sha256": "7f38ac9cc78d3a818b13196ca1dad4ed1ec29f1ef887d3a0cfac0780eeffecf6",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingClasses.lean",
+      "pruned_sha256": "71db420dc99aabce2fca8dfec7d06e7164a56d24d76366d0981c5166aaeb5250",
+      "ported_sha256": "47074ff12b6c16c15ee3bb3869e7f924afc08d0031fde72a94fe8c66445b3bcf",
+      "header_sha256": "a837267123718521a5d2a7ed1a1e131db5df33053dfecff0fa8cc32c44294f94",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingColumns.lean",
+      "pruned_sha256": "f29334e81ef184e46fed07ebc13053a0997825ac1e856a3d4c93dc79c1867eb3",
+      "ported_sha256": "459a048a4ddd15f050547f230d21da61381f9097c9a8e68048c6e82bf3240a7c",
+      "header_sha256": "89e45959f1f0159e376df7f5b6688b88f55f3f28c13d8df2250d665ee7cfbf48",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingFour.lean",
+      "pruned_sha256": "8fd04c1c7a0ce92ec315d735604f953c9b977e17643b0b812ecd10a2b0b55aa0",
+      "ported_sha256": "776adaa4e0376e9a774b75ace26269d9057aa8094bd65e3464c56eb46618264d",
+      "header_sha256": "d13f8de88bf50612e0fc534414eb6567c202123e2d07eebf6307ef57023d7242",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SamplingTransfer.lean",
+      "pruned_sha256": "a77c7442de5390d6f419207f5d961c06e24f14bc76a726a997464bc40861e237",
+      "ported_sha256": "de63e1eccdb0a242b27980d1521c1402c9300f4a5a960f6214ad6df0e4207684",
+      "header_sha256": "070ff891c7e09f70bee2276d916791bf6c4734670bb9f9137007ec2979a37e3b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/ScoreSC.lean",
+      "pruned_sha256": "b269b223f2fa8a431a4c471e2ea9a9a6180f47d410c1cb7e9d48e246de112804",
+      "ported_sha256": "db4a4adc1ab12f472cc4e8d7daf17e2a4d87c1e760ee7c05a8bba8271b92f97d",
+      "header_sha256": "13fbc2720202a8bf4461da7eb85c52eb773c94cff708b17922e7335ae5ee6aad",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Section.lean",
+      "pruned_sha256": "59d1e7367b30db39d3d84bb0cf9793c8e0332c62c9f3f551d30be9de9c1349c5",
+      "ported_sha256": "b457f8f084ab5bf9a3e4410d1d4b1aba3420e938020b00fb2aefbac5fbb06708",
+      "header_sha256": "37eba4176d82109bf107c56241eb5322a1983270206cc31cb2cdc0e696c2be06",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SignedSum.lean",
+      "pruned_sha256": "3993b6b93e0b3554c3c601ad6888014b49a7e629b9e6bb60f44054fa6c90eea7",
+      "ported_sha256": "4543b895a78be7336d48de0cc00ad6e0c33ce409d0a24184e6a811413cdba560",
+      "header_sha256": "fa6f5edd2fd2f05bc73865531fd12ae5f980f1cba327fb0862303172cbfbbd5b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/StdPairCount.lean",
+      "pruned_sha256": "b4a276478f9db68ffddea477fb0f660711e47a3b20e0bf869d93dafc6fb6c0bb",
+      "ported_sha256": "d17b7ff55ae2cc66f9088afdd5b48ec384908967bb58b6ca3282cbf77a61c3f1",
+      "header_sha256": "b9089de7a3fd66f0c9f3a9e0e97b599af914f0cfe31ce5ea090ad414ed9983bf",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SubsetInversion.lean",
+      "pruned_sha256": "592664214540301aa756ebda9a37a7e53fba56149059358858d74a2ae7ac64a2",
+      "ported_sha256": "2588015b4ab381c9b3e0e54b41b1a7f948361418031364252d6071e8d11e0ade",
+      "header_sha256": "0a90f1798cea6e88709bbf6fda9bc30d1333286360289b0deddd027bc0ec6c7e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Substitution.lean",
+      "pruned_sha256": "aa165aa3e4686309344412184a337bef0ec0ca1fb20750a3f94123aa651b287b",
+      "ported_sha256": "406d6c219b96adbb76577bc6113df652c8194c3fdbfb132378ed2781e532cc52",
+      "header_sha256": "e845b39884b641dba0c38f85b7423cf7109d481ef35bf8a7a6ae824eedb81f4b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchBound.lean",
+      "pruned_sha256": "48ba77ed59d1004a91f08582640934d815a6d1f8e5b546c3609c1aa079a2b054",
+      "ported_sha256": "67740148a6dfb57ce6662c4ef8d0784fd00252215046d96c67e81fbab9187ecb",
+      "header_sha256": "512ded4909c738aee9b8b539e35bb1ed3ba38218965254da7c22afa0e9161499",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchCode.lean",
+      "pruned_sha256": "9a3bb5061f0622a0736b229346ce05cb0b45e7de96666ef5b0e3a4f600112d77",
+      "ported_sha256": "8df76272cedcfe4ee02c159389dafae193aa841bcbe7e9e512358520b2ebccfd",
+      "header_sha256": "6b25e9f78649435278c316ed4a0a5b890592796a9334a7d6eec8abd12f61842e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchCodeCount.lean",
+      "pruned_sha256": "e17ecbf87886db9c63953fa9f94d41c3ed385cece19675b7ce42ba2a50393fb8",
+      "ported_sha256": "d0c562dd572b6a3fced71449efb438baef39ad6ecc31a54343156142db037c8d",
+      "header_sha256": "66f13b397cc4c74f89c57f90ff3307200be7a05ce5ecff39c827190aca3f2c9d",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchCore.lean",
+      "pruned_sha256": "b6d8baa8bb24a5ad743f8ec3139dbc1d252ce89a12802b7e50bebf81f0cf28a3",
+      "ported_sha256": "31cc9ec7c029f97fbb75c51ad1e1dffc35a70e91e614d548eafdf997279d887b",
+      "header_sha256": "502140abbe2189f2c92ec28c81433c6352dec6ca4c53c4287113f00252a0566e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchCount.lean",
+      "pruned_sha256": "209985afde43d439a34e92ffd1b0f610e0cb193158ce0384aa5ca3acaa97de9a",
+      "ported_sha256": "c95d209866dc007989fcc859609079807b3e91058140497ab16fd96e596c9a15",
+      "header_sha256": "1f9d9a969e89ae167b332932e4db0be75af5e22ac8bb3604fbb7acce507d567a",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchMatching.lean",
+      "pruned_sha256": "e83134c1ab3099b17c85e2a1d9e54d537ba343e1509c7cb3a2fce9cda9361473",
+      "ported_sha256": "681b337ac86ac67d2ae91cd0310b2766eb671f339ef956908b4f5b3fa8ebc539",
+      "header_sha256": "c472824d25b90b59610c9d554a448b14389706f426e39a736c7e1cb5e0e65fc3",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/SwitchTrace.lean",
+      "pruned_sha256": "5b08b0da7fc82ebbcdefe0de80676d64f0bcb667ecb193dcba6d38f4fe3fcede",
+      "ported_sha256": "1b965833efcde638a267317d0efe5312763988610171996a02ca7a3182e99d4a",
+      "header_sha256": "57e12b3848867251be464ecb635300951bc79d16ea0b50d7fb7463fca272258b",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Tableau.lean",
+      "pruned_sha256": "6bf0cc9ef4d8f77d3b68d2fc6b7149ac96b4f850f1fa240ffebf5bf9cf66a781",
+      "ported_sha256": "1fa3418280b5f0b2fee69d1141ac20aac7a9ff489310e5ae1797cbbc4cbd6e92",
+      "header_sha256": "17c9ee1bea2b74923170d1f313686a0c764f70da4e5fa4476a87805ee518fa69",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailAverage.lean",
+      "pruned_sha256": "34453e612584bde11d7331940a4d1079046cd0a0749d969f46619e458b90184d",
+      "ported_sha256": "ac66b17314cff5dde9bd0f201c18eb34ab10090897f908e523ff05237e167413",
+      "header_sha256": "bd32c5c4a0b2700e5e5e4c6e5ab7ce3e30b89b575b95fde8b045c2d8ef99813f",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailBoard.lean",
+      "pruned_sha256": "f0e96c52a91bef41f8bb8b9539b22600209b19439d68dd651822731dd2902a54",
+      "ported_sha256": "3840c90b72ac31276b17c87eb33bca7c7c76aa8388358d1d150a9804c34782dd",
+      "header_sha256": "9a92f9b227e6d79f1515952a8c237701a1bcfbc9e20a658f2546b6fb3fc29591",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailCaps.lean",
+      "pruned_sha256": "d726eaf2d8be73cc401fafc1f45216d3162be561d306e9538a604d47b1d31eee",
+      "ported_sha256": "730f8e5a72b65d2c5b4c2fdc3c917cc27d056c2d350c1d8ad25c00602b8cc653",
+      "header_sha256": "4a118da498bfe289b748f902eeba10f3cd464ba7c9ee14d6777942f02222ef3e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailChoice.lean",
+      "pruned_sha256": "f022f9772237e8b39abfdc8301ace97af93e9b2ad496365617e7773f6558502b",
+      "ported_sha256": "12bb05a8ad43abadffb448e59b23375fd6b7f5a9a1949c6f291d176534a2390a",
+      "header_sha256": "875400618d1d516f65df223dd96873a68db03346bf0ba400398e24be4928ed17",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailDirect.lean",
+      "pruned_sha256": "f4c3ebc4c063cc489869d9a9a5bca75ce4ddb95b23eff6515533101ac85c52fa",
+      "ported_sha256": "64ea23e624ad22c710238768ed048dd6d658b5d3ed4d382290d4ef0201c2d8f8",
+      "header_sha256": "4a118da498bfe289b748f902eeba10f3cd464ba7c9ee14d6777942f02222ef3e",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailFinal.lean",
+      "pruned_sha256": "f8b8afb84927a6a7e7ec9828d491cb1e8e3958ea35b0d0166907db04d9bfed83",
+      "ported_sha256": "e271a5c2c4a7ea3c495832942f61b106a5346ed4aa31d03ca5503989251ec691",
+      "header_sha256": "b5fa976524d557a4d916325dd901bdf180585cd2b589c13a174b34afba3a5733",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TailRank.lean",
+      "pruned_sha256": "2297d5fbd0175bc2b4d3ca45b3b1683e5e1a8461a7e9e3c41c4f4833fac4b83b",
+      "ported_sha256": "10fa85844c1b0678d02eea0f43851d5a8c9df5eb5c1b63e1169f9f3d117d9af8",
+      "header_sha256": "82cc8f927d7dbbfe5a1e1fcf6d18e3b7e452525aa49d154621e5ab305275d510",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TheoremBq.lean",
+      "pruned_sha256": "3d3d3c240e7a451ded1eb9d28292aac5dd9b0e5e85a87fafcdb287dbfc7242cc",
+      "ported_sha256": "d17f0ba3c8250fec78ac2337cc5b46b13749d2ebb40b7d83dd23235372640845",
+      "header_sha256": "53dddb0de867696fb839e501d008dcead49a1be46f775885f1dfb2d7b4ea3511",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/TheoremE.lean",
+      "pruned_sha256": "f757c5f800568e77308f18114213eb0c722151e665cf6bd5577c004612b28b85",
+      "ported_sha256": "033fe8750cfa57e86d16571756992685337fb65bb54a68f347e8868888e015cc",
+      "header_sha256": "cb72a99817a7a9b13a404debca53fdfc184944b9870ab9b7910f1d412bdbb691",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Triangular.lean",
+      "pruned_sha256": "339b55cee131f39a299f4da5c363355d2ce096dca90e472ce8fa1c1d6b2acbd1",
+      "ported_sha256": "d9ffe6016dec24babf8f796c8f7b73549512e3c4909a4d2e22abe7b369d419f1",
+      "header_sha256": "3c3020c76a1070afa8ed131fd5e83e15d5315c732b596cf77931dd6cd9e03bc7",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Unconditional.lean",
+      "pruned_sha256": "f6771788c863d7c2873b4afa6b6eb86f0df0c0357247d971a208ec3ce90dbc75",
+      "ported_sha256": "c423b319b629b3466785c7414e271db4aa9f4ab3a8277143277b385a2387a33b",
+      "header_sha256": "87e92e9bb17c908a27b2890c522c64123613d09e29f06f81065b4e7218c275ec",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/WideW.lean",
+      "pruned_sha256": "735ce0009e219b20ff2a5512b4d8e9024cde15c5fbfed85f5cfd9c046a60a166",
+      "ported_sha256": "36f897e7615f6bc5d9d436d030e12edbce395c8c78bad3a73982f2ea4a5deed3",
+      "header_sha256": "81194cf2fadef7fc2970e7477b1e7272672bca432a6822c5a7e5593a4eb9f12c",
+      "body_unchanged": true
+    },
+    {
+      "file": "TheoremP/Words.lean",
+      "pruned_sha256": "e7bac1964f57398d6b87e66cc8f06aa0742387ba789d70ff0d5e37744d6f5492",
+      "ported_sha256": "24b4ac1d8480dcd088dbecf21d8b6b5bdc52a0eb61e1ac77788397a8166f8ebc",
+      "header_sha256": "71edd7c2e3e414ff53ba0f67469b5359b7670b54a4e876dee54f7f0beee3711c",
+      "body_unchanged": true
+    }
+  ]
+}

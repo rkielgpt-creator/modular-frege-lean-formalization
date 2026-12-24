@@ -1,0 +1,453 @@
+{
+  "original_source": "https://doi.org/10.5281/zenodo.25571704",
+  "scope": "Original licensed source omitted only where alternate legacy declaration commands are outside the complete eight-endpoint original proof dependency closure. Original source line numbers and removal span hashes retained for provenance.",
+  "closure": {
+    "licensed_modules_scanned": 383,
+    "unique_original_local_declarations": 13019,
+    "endpoint_local_declarations": 6103,
+    "endpoint_local_modules": 321,
+    "external_interface_names": 119,
+    "missing_local_names": 0,
+    "omitted_or_generated_name_intersections": 0,
+    "source_range_issues": 0,
+    "retained_explicit_uses": 0
+  },
+  "files": [
+    {
+      "file": "Main.lean",
+      "before_sha256": "153e8ab62d9d4c4da5f1efbb9e54b9eee4f94119371bcba0a50b2e4b0090189f",
+      "after_sha256": "3f525f32614a4503da45559d1b72eb03b8f5ee15231ad32a59eef41ab58eacb2",
+      "removed": [
+        {
+          "file": "Main.lean",
+          "start": 28,
+          "end": 44,
+          "decls": [
+            "TheoremP.theoremP"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "06f351b5e650f557801c092136e009f153f9b332d4d61bae83d8a81b24205c08"
+        }
+      ]
+    },
+    {
+      "file": "Unconditional.lean",
+      "before_sha256": "4f89772eda80fc7bcf46afb9f325b6555ee3dc99399013c7933cbc114ebc2f70",
+      "after_sha256": "f6771788c863d7c2873b4afa6b6eb86f0df0c0357247d971a208ec3ce90dbc75",
+      "removed": [
+        {
+          "file": "Unconditional.lean",
+          "start": 26,
+          "end": 34,
+          "decls": [
+            "TheoremP.theoremP_unconditional"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "6742e1cd10d4f7ee50a589c71a11d08878d5a46b38a2a8c9d34134543ffad6fd"
+        }
+      ]
+    },
+    {
+      "file": "PrimeParameters.lean",
+      "before_sha256": "12397b1ff8b67dcc7065af2720cb7f41a1e679917a24961e3a6405179be33b01",
+      "after_sha256": "aadb40a87f3e7acd45967826d1854fce8b7c521ff4c590e3502695d539b01e04",
+      "removed": [
+        {
+          "file": "PrimeParameters.lean",
+          "start": 163,
+          "end": 179,
+          "decls": [
+            "TheoremP.theoremP'_of_plancherelPrime"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "78444791cbdfde35c7624a9b4d1ef669c2f01bc4737f7f305788d3443617a4c7"
+        }
+      ]
+    },
+    {
+      "file": "PrimeAbsorption.lean",
+      "before_sha256": "5d784a27f961afd9f2314c76fa30a3dbbbbde358d15f680eb62b4c70eee7d6d1",
+      "after_sha256": "8ddc2a2bb9fcf5d9b9de619a7d204cd0bf557483ba3b26e39f64a89d535f097e",
+      "removed": [
+        {
+          "file": "PrimeAbsorption.lean",
+          "start": 158,
+          "end": 166,
+          "decls": [
+            "TheoremP.theoremP'_of_plancherelPrimeExplicit"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "5afe95bf02bd109595b9ec359e22ed18706dab857d5b5ae6286c9c81db911540"
+        }
+      ]
+    },
+    {
+      "file": "PrimeUnconditional.lean",
+      "before_sha256": "982dc8181ed7e452a8944c9f8d0ced44e11c60cce5f8dc5e1f6f64b2beec06fc",
+      "after_sha256": "583470414fe1f0e84144470991690b1cd2a06d037457ca4841e8412152fb9d08",
+      "removed": [
+        {
+          "file": "PrimeUnconditional.lean",
+          "start": 26,
+          "end": 26,
+          "decls": [
+            "TheoremP.theoremP'"
+          ],
+          "kind": "legacy print command",
+          "removed_sha256": "ebf1a296cb911b35e63d6b889d24a90dc830eee9b458fc0a7ecfed21d163d58d"
+        },
+        {
+          "file": "PrimeUnconditional.lean",
+          "start": 15,
+          "end": 23,
+          "decls": [
+            "TheoremP.theoremP'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "9abe1ba3450e6de7b8026251af3bfe499f824065ab91ae6f9626b0d7f862e145"
+        }
+      ]
+    },
+    {
+      "file": "Substitution.lean",
+      "before_sha256": "771e7d38d59e0379b9a6ab7418e8d02f87f6322855a03eb07e900bec980a5ebc",
+      "after_sha256": "aa165aa3e4686309344412184a337bef0ec0ca1fb20750a3f94123aa651b287b",
+      "removed": [
+        {
+          "file": "Substitution.lean",
+          "start": 326,
+          "end": 332,
+          "decls": [
+            "TheoremP.WEval.lower"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "630156e6ade42337895d009fc3b792602015bfc93266f1f5cd8ed1f12d66f062"
+        }
+      ]
+    },
+    {
+      "file": "Blocks.lean",
+      "before_sha256": "ff4741b07d04646b1536858fd3fdf3fc04187a46e2fb09e58645af1aa5618b11",
+      "after_sha256": "6540500e126b2097b34077e65dbd84f286510482049f5a01a4c50cebd20945a3",
+      "removed": [
+        {
+          "file": "Blocks.lean",
+          "start": 78,
+          "end": 83,
+          "decls": [
+            "TheoremP.FEval.lower"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "00d4501da5fc46fd970209804dfb83506a3dbc632b4fd330832051bdf22ca525"
+        }
+      ]
+    },
+    {
+      "file": "WideW.lean",
+      "before_sha256": "655da9744ccd3dcb336c2c0fce179d99e954e68c9a2c5739a6b73d9bb9eb2472",
+      "after_sha256": "735ce0009e219b20ff2a5512b4d8e9024cde15c5fbfed85f5cfd9c046a60a166",
+      "removed": [
+        {
+          "file": "WideW.lean",
+          "start": 137,
+          "end": 142,
+          "decls": [
+            "TheoremP.WEvalw.lower"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "7e183499d7906b43dbcadf046cdea05afd7d7dd5cf68109498cd82087a47070c"
+        },
+        {
+          "file": "WideW.lean",
+          "start": 40,
+          "end": 113,
+          "decls": [
+            "TheoremP.Model.inputW",
+            "TheoremP.Model.holdsWw",
+            "TheoremP.Model.soundWw",
+            "TheoremP.lowerWw",
+            "TheoremP.exponentialWw"
+          ],
+          "kind": "provenance-sensitive legacy model",
+          "removed_sha256": "2ffd2ce0e617e19b7873053328341b7bed8fedf1eb1aecaa85add3111f33ce18"
+        },
+        {
+          "kind": "legacy header documentation replacement",
+          "start": 3,
+          "end": 23,
+          "removed_sha256": "c001868be685a4ded232d83da8122d28bad1bb645205498f731ee93404756787"
+        }
+      ]
+    },
+    {
+      "file": "BitPHP.lean",
+      "before_sha256": "805c341e1844c9136b2509992ce4298888f9ab66cbb7b762f45c9d6b929f3eb2",
+      "after_sha256": "9a772fdf2bbe51ec878c5d06aeccc6cce7d76154e655ddea9cb7e4eee6cd1dbb",
+      "removed": [
+        {
+          "file": "BitPHP.lean",
+          "start": 472,
+          "end": 491,
+          "decls": [
+            "TheoremP.theoremPbit"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "f6979b8c0641e9d367b41724d97344393c2ec1a60391704c4248aa21f6f634c2"
+        }
+      ]
+    },
+    {
+      "file": "ExpanderPHP.lean",
+      "before_sha256": "3c2b60d8cb712b41ea3312f8966a752523c6653f057f80c2d36eb3cc63ede571",
+      "after_sha256": "d7e98b9fc7d46513e779e1df27c43a8e7e97335f6adcf5f9c2bcc2cd179556f7",
+      "removed": [
+        {
+          "file": "ExpanderPHP.lean",
+          "start": 312,
+          "end": 334,
+          "decls": [
+            "TheoremP.theoremX"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "3ea69ea36ce23cc58aa9b1d09197e1670c74c92ded08cc841370def6408c9617"
+        }
+      ]
+    },
+    {
+      "file": "GraphPHP.lean",
+      "before_sha256": "b4b8d860448c0e48bce8654c33685a8deacd1c712b224dc2648b4c5d964e9bf0",
+      "after_sha256": "aff9e5b909c834e87bf3b134f980d350f3aec4381c613d04e4d0d27db2328e8d",
+      "removed": [
+        {
+          "file": "GraphPHP.lean",
+          "start": 372,
+          "end": 393,
+          "decls": [
+            "TheoremP.theoremGP"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "eb884be16ab8154b0ad35805e496b58fc82e003308fda616f17f82a0c72a2d07"
+        }
+      ]
+    },
+    {
+      "file": "OntoEval.lean",
+      "before_sha256": "354d49ae2d71749e44a511bd32158916231e1475ddcbc6d1a485dfa98c374c25",
+      "after_sha256": "598be62c32cbb2efe7e591ed1c7e1d31012a83a574cc9ebd0ab21d5d4858751b",
+      "removed": [
+        {
+          "file": "OntoEval.lean",
+          "start": 620,
+          "end": 637,
+          "decls": [
+            "TheoremP.corollarySC_cited"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "a5c890c7e32db50cdb80281533639e8bcc630dfb93a38f00954b9fd31b4c305a"
+        },
+        {
+          "file": "OntoEval.lean",
+          "start": 591,
+          "end": 619,
+          "decls": [
+            "TheoremP.theoremB"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "1bda526493c87e0f19097acfd2690dabc126b5c0d3e6f496564ef99ce15de3d2"
+        }
+      ]
+    },
+    {
+      "file": "RankRk.lean",
+      "before_sha256": "a476386870def9ab64875d14c4d115a7110f46de087371ab31621e8545b63bb5",
+      "after_sha256": "9ab5d14649c7cb4faf8a78f4d9a751030626e94487dadd540d14eba1ff97e16b",
+      "removed": [
+        {
+          "file": "RankRk.lean",
+          "start": 403,
+          "end": 431,
+          "decls": [
+            "TheoremP.corollaryRk"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "b3a6c81773f42c9b76420dc1f1886e62e7d8f5de2364c55ec170dc04dc570e5c"
+        }
+      ]
+    },
+    {
+      "file": "ScoreSC.lean",
+      "before_sha256": "461ba889df19eb680f3be93d95ce8a196deb0f66329133cb233452ad11e842f8",
+      "after_sha256": "b269b223f2fa8a431a4c471e2ea9a9a6180f47d410c1cb7e9d48e246de112804",
+      "removed": [
+        {
+          "file": "ScoreSC.lean",
+          "start": 438,
+          "end": 454,
+          "decls": [
+            "TheoremP.corollarySC"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "b4e5e6edb601f0c90501a49866b46ef62d9f85d36caa2dfdf12bca035165621a"
+        }
+      ]
+    },
+    {
+      "file": "TheoremE.lean",
+      "before_sha256": "d5b36dad37f7146e2b044e55e619eda5a23d54f8d91e68d3735022619f670b3a",
+      "after_sha256": "f757c5f800568e77308f18114213eb0c722151e665cf6bd5577c004612b28b85",
+      "removed": [
+        {
+          "file": "TheoremE.lean",
+          "start": 42,
+          "end": 63,
+          "decls": [
+            "TheoremP.theoremE_blocks"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "f7e5f2aae644a50214e0de86e0a4d121a35c518fd192c28268a6d0609b333a74"
+        }
+      ]
+    },
+    {
+      "file": "TheoremBq.lean",
+      "before_sha256": "ac2f6f96bf0fb81b59304a41210fa028a28c932a43bde08704b79325936975f6",
+      "after_sha256": "3d3d3c240e7a451ded1eb9d28292aac5dd9b0e5e85a87fafcdb287dbfc7242cc",
+      "removed": [
+        {
+          "file": "TheoremBq.lean",
+          "start": 124,
+          "end": 147,
+          "decls": [
+            "TheoremP.theoremBplus_unconditional"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "3e01adcc6292522b1074de6edc26b26eaeac1246113c08c3348221d8660fb3ba"
+        },
+        {
+          "file": "TheoremBq.lean",
+          "start": 107,
+          "end": 123,
+          "decls": [
+            "TheoremP.theoremBplus"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "a34ef92d4bea9555e081443f5c1625f6b10ddc651d0aae611d1f0ebf1296672a"
+        },
+        {
+          "file": "TheoremBq.lean",
+          "start": 83,
+          "end": 106,
+          "decls": [
+            "TheoremP.lower_of_block"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "85189f0ac3ef03861d9fb0b990042f718df079a815ca2460ff3d617e623d4902"
+        }
+      ]
+    },
+    {
+      "file": "PrimeCorollaries.lean",
+      "before_sha256": "3c2640c5361b771ff44dc3aa9681487d37e2a65648e8ab005c4ccc707b24c368",
+      "after_sha256": "9032519df28d1eca9e00d698ca9835a76bc0b2e923fd0c84efb1706d56a6aa49",
+      "removed": [
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 238,
+          "end": 258,
+          "decls": [
+            "TheoremP.theoremBplus'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "9363c0640df3a71936eea999e6fec606b2f09ce35d1c06561856a19d28fa4a53"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 223,
+          "end": 237,
+          "decls": [
+            "TheoremP.corollarySC'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "5da3181a4ffb3019243a9c6441e35d9a7be492da8d841aab367e4ca4a1a580ba"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 199,
+          "end": 222,
+          "decls": [
+            "TheoremP.theoremB'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "06313035a7fd06b8d27053d4925c324577243ca8c72fabf065e7b0bfd49a856d"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 95,
+          "end": 118,
+          "decls": [
+            "TheoremP.corollaryRk'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "a3f1ab349001fee534149c10de55d0db9e662e76c683efb2aee8e2f57a1814e9"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 73,
+          "end": 94,
+          "decls": [
+            "TheoremP.theoremE'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "1ea1d8251b3097344f2bf3185bb6b81b1ca35cd094ed98e90ddee8101e878f49"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 53,
+          "end": 72,
+          "decls": [
+            "TheoremP.theoremX'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "4ef7553a419f47bbbf72f3766877a1dfc63c04c78451eed58993d8ac8ff57409"
+        },
+        {
+          "file": "PrimeCorollaries.lean",
+          "start": 34,
+          "end": 52,
+          "decls": [
+            "TheoremP.theoremGP'"
+          ],
+          "kind": "legacy wrapper",
+          "removed_sha256": "b07637a1bebb04aa3ecc856e987c0aded2cd8e6e8e3679dd1db6b4bfe4ac91c1"
+        }
+      ]
+    },
+    {
+      "file": "PropW.lean",
+      "before_sha256": "a4be22ad0424b8e8ad8360f6a7a61509b072254e2a60c4a85cb7ff56a097e460",
+      "after_sha256": "3e2e1ec3dacc9d65401f7151291d65e6b4698e594b257505a80609f90ad41811",
+      "removed": [
+        {
+          "file": "PropW.lean",
+          "start": 38,
+          "end": 117,
+          "decls": [
+            "TheoremP.Model.inputWide",
+            "TheoremP.Model.holdsW",
+            "TheoremP.Model.soundW",
+            "TheoremP.lowerW",
+            "TheoremP.exponentialW"
+          ],
+          "kind": "provenance-sensitive legacy model",
+          "removed_sha256": "ddff95eefaa51e34756e78bad60de8bcdff31fb4483f56072fc52a419c5ea6ff"
+        },
+        {
+          "kind": "legacy header documentation replacement",
+          "start": 3,
+          "end": 20,
+          "removed_sha256": "a9cc914532fce15d6ea22789d61c21953eaed4f87ccc9ab4e5570489b733a4bc"
+        }
+      ]
+    }
+  ]
+}

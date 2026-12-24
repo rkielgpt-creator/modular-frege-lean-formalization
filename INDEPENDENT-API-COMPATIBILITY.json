@@ -1,0 +1,13 @@
+{
+  "scope": "Exact historical declaration type notation for independently proved Nat bound; the two propositions are definitionally equal. Original independent proof term and all licensed TheoremP source statements/proof bodies remain unchanged.",
+  "changes": [
+    {
+      "file": "ModFrege/Arithmetic.lean",
+      "old_exact": "lemma primePred (p : \u2115) [Fact p.Prime] : 0 < p-1 :=",
+      "new_exact": "lemma primePred (p : \u2115) [Fact p.Prime] : 1 \u2264 p-1 :=",
+      "before_sha256": "9ff7d32e6ca41872865704656c3421fd2c309b808382c0026c99400984b5d46d",
+      "after_sha256": "a603640126c2b918c92b45706f4c23477789e45bbae04974ae81ba1b31600d79",
+      "reason": "Historical permitted type-only API receipt records primePred : 1 \u2264 p-1. The independent equivalent 0 < p-1 notation made Lean dot notation select LT.trans at NetDegree, instead of historical LE.trans."
+    }
+  ]
+}
