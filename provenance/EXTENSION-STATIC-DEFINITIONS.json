@@ -1,0 +1,695 @@
+{
+  "status": "STATIC SOURCE TEXT DEFINITION MATCHING ONLY. NOT A SEMANTIC COMPARATOR OR LEAN KERNEL RESULT.",
+  "definition_count": 86,
+  "matches": 86,
+  "definitions": [
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "rate",
+      "matching_solution_files": [
+        "ModFrege/Arithmetic.lean"
+      ],
+      "normalized_definition_sha256": "51ddcc35ddf742fd81e9c656826e50d8169deffd4e78b9767325b107390eb195"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "LC",
+      "matching_solution_files": [
+        "TheoremP/D9Assembly.lean"
+      ],
+      "normalized_definition_sha256": "ade9355ef6e668874aae05ee2d83ed0680550a841ea5c8c6cae428c62e1b911e"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "d9\u03b7",
+      "matching_solution_files": [
+        "TheoremP/D9Net.lean"
+      ],
+      "normalized_definition_sha256": "5ffde472df8ee8b56f03eaded1450ef5e751beabb35c2440ec70a143d9a69d11"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "d9\u0394",
+      "matching_solution_files": [
+        "TheoremP/D9Net.lean"
+      ],
+      "normalized_definition_sha256": "ff85f412f858c341206adb4ec7efb68ce18b557d07a89489101dfec856c178ca"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "d9b",
+      "matching_solution_files": [
+        "TheoremP/D9Net.lean"
+      ],
+      "normalized_definition_sha256": "e408e8cd9ea90a3d5b4672498bc4fc8aef1c7301c5f1aa2b1b346fc9186873ab"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "d9n",
+      "matching_solution_files": [
+        "TheoremP/D9Net.lean"
+      ],
+      "normalized_definition_sha256": "e677c62518808773b324d9413c21c7a63e45fa8d05ed72654718b5587edf712f"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "d9m",
+      "matching_solution_files": [
+        "TheoremP/D9Net.lean"
+      ],
+      "normalized_definition_sha256": "5f17a060c502b916d931eedecc3d7fc2b140c84870c78c49f66f613490e89ac0"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "copies9",
+      "matching_solution_files": [
+        "TheoremP/D9Script.lean"
+      ],
+      "normalized_definition_sha256": "78ef52aef95150d5f9cb5fec1663b606420400d6e0bb60d8a93dabf70743c130"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "cutoff9",
+      "matching_solution_files": [
+        "TheoremP/D9Script.lean"
+      ],
+      "normalized_definition_sha256": "e517653695f704b07ecc45f88613f1f5d8de96ee93f09606f844c903f4e4bd0b"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "PTree",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "8c40d394323493d722f4a683a69a29dec15a824bd60c9abf98ee642c5ce56ecd"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "Cedent",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "1a4e0bb0df1d0973892903543ef88ab08212d64158155e970d8f294ebc825a85"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "PScript",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "151a6a58bf885db431344b27e590fb183e7edefe8fc8667f3cc77de08020b7d0"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "residue",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "258a7bff9ff2908105bb9ef04d3da61995ee1db9c8d2b3c839e37036fcab9b3e"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "tr",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "0a415b426a2cf5daeed0adb3f44d058432801a5c3b5c1a0d1ce1554b633a17be"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "PTree.size",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "9b5aea99c681dc3a611e33472c85da153ca1d042a87cc2684c79c7615451558b"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "PTree.depth",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "c2079d2abdadf628297c058018512e05308aa114e7d7576d91cb5fd3863276be"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "cSize",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "44caa329adb46ce309a21482489bc151ebbf78b51ed465f13995766da23ea019"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "cDepth",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "c76a9c74d44fae5d194f88d91b1d504b387e51e7f8bff93dbadf07185ba37466"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "pSize",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "472ff4d9dde885566c0656c3577b54c7ba5e0368f9c568e99218664a88fa7a1f"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "pDepth",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "f1057d57b93e5a2a63e01957733ebfdba74aba2375da5378d12f5b1daeee630c"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "trC",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "f5e0579d9e79cedd1ca83a82abcc9b70a691f1301c13e12147994587c1991d53"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "trS",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "b59b2edf0443b7859a245cc1860a5dea60ea428d40ce9ecd412a09140f716e63"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "Same",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "d796d37d90d21776da0f3a9d536002df41e2080d04a3bd6470a88f91ec64839d"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "seen",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "1d03f1105b7d677be8a005d208d6591d35d02e361d0a32dd738df48bfa979332"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "plit",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "9fefdcddc51eeeb9c35c5cb49351c369716349977f9ad118562908459157d864"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "pmismatch",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "6663fa1554c1f90fcddfd0664eac067cda540833e8d0575bff224d25fc6824e3"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "Step",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "33e69ef6368f2f1e5a5194f5dd1d222ff7a7fffe9474ea30a152656fab13a79c"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "Valid",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "3d0a35b94ad64139e8fab21984a13dd1baca2f7d41634ec79dd5bb334ff4c582"
+    },
+    {
+      "challenge_file": "FregeChallengeCoreV2.lean",
+      "declaration": "Refutes",
+      "matching_solution_files": [
+        "FregeParityComparisonV2.lean"
+      ],
+      "normalized_definition_sha256": "816578091a3881312a868d89369664c0e97200cea85010483f94b6d656e8c663"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "E",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "f13add90c32ee64571d0649f90f8ec77b4d82b41fe266e34218172ae8ae167df"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Vtx",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "ff184205592304724ecb705947e55a8470aabf36562d392c2fea2fd71a36a50b"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "At",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "a70558076506eb784c5d2eaf3933b9d5020e512e6b7995fb8ea88ebd5f67d7ec"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "IsMatching",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "64c2cf6389be59fb2a4a25e9f54c3bbc0c85ac11d3b8bda50761f1d0137dde29"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Free",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "14f306f78e9995ee63ed82a465a90fc82c6fbdfb11b8dd3664ae01d554b45c10"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "edgesAt",
+      "matching_solution_files": [
+        "TheoremP/Matching.lean"
+      ],
+      "normalized_definition_sha256": "9c71c6d3d2d6971460003156d54cecfd8c4bae6f8e5abd0cefbe355eaeb27e4e"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Restriction",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "c2b15e8ed46fdf88ca6b5c30a9dd6e6c3e6675d6afe58230540a999205ef7ab5"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "edge",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "5b397d0abb0d32a5fa952a9383168de4fa6335b4367ac044419af528949bf394"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "vertex",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "4957669d20dca7ca015ead7adce9eb8f636349609cc0f26856dedbae80bd342c"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "extend",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "2865f542f26f3e131622d4e803d336231115329552a539660c06561eba9b665b"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "residual",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "dc77e3e0346bdf3d51690715f286ed298a76c6b51b6b702461c09644b0fd807a"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "heavy",
+      "matching_solution_files": [
+        "TheoremP/MobiusRestriction.lean"
+      ],
+      "normalized_definition_sha256": "b8d7e6c2374dac3ff6f0c4d0072df9af491f0529d2fbcf214c088a1b56acf4b8"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "nbr",
+      "matching_solution_files": [
+        "TheoremP/SamplingFour.lean"
+      ],
+      "normalized_definition_sha256": "1421837b3f62f8e926815bde479c0d30f7d27930d1cd6cd90459aa5f6c7595b5"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "nbc",
+      "matching_solution_files": [
+        "TheoremP/SamplingFour.lean"
+      ],
+      "normalized_definition_sha256": "65698b8ea5724bd0086ce326918aa4673c94ea7deb41a9b6fb8ffa6c6bb9f97b"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "heavy",
+      "matching_solution_files": [
+        "TheoremP/SamplingClasses.lean"
+      ],
+      "normalized_definition_sha256": "1ec2773a6b92181938d0e2d788a73ab352f73b6ccbf868a5f0f65e65dfbf8d1d"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "tr",
+      "matching_solution_files": [
+        "TheoremP/SamplingColumns.lean"
+      ],
+      "normalized_definition_sha256": "9242006b77b0d7b7f95289e0ca52b04f2161cbc68c4d90a089129a3f14b6e55c"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "heavyCol",
+      "matching_solution_files": [
+        "TheoremP/SamplingColumns.lean"
+      ],
+      "normalized_definition_sha256": "a6359f6bee59dfdaa62d70a06d9199fd0f4d689646707252204e8309523b03cc"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Term",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "6b1764bb8765f7388a761b8bc8eb158a34cdcbfa53a604321f9076f9780805fa"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Step",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "4145311c9f1f96236116574f4d2b694ebdeaff45fc5c3826c071d9e16eb48dc6"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "State",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "b580b42f702c72ec3a9a5f42cab3c681efa0b43c62cd06b909f9487b61147a31"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Conflicts",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "e385d0c982695d11c4e3d45f4923d5b80b83f27999b56e84a849307e17a3bced"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "FreeV",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "d2f326cc77dc2fb5710b36cb16f7bd05eb09940334bf3d236e222e345f367b2a"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "bitZero",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "906bc370c966ca67ddf872bcff21e526dafe4068c56031699379a909c9341f9c"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "covering",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "9189e330e4a094f3c00bc437e73390f5d78618cbd31d5dfafa2eba0ca7e8b12e"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Eligible",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "9c477428a6531c1f2b106c4f1068a14ce7028edb81dc6d4ac2150cd2eb93ce50"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "candidate",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "9097775b7811ff18e1eff80fd7cb7b35a9cb846699f4e61ab9c3d3419c05428b"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Decided",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "2a8e790f20624e6f3f430f05031ef04b659e6fd9a98dd9278d346449451cdef6"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "allSupports",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "a63cee692cc878cdba0e575cf0f1789d12dcf9f988cd9f65be97254037712e85"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "CutList",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "f91e915b5c5a02d7eb64cb86c440eaf099d8cae5d7e6b83ed4a4250ba29d2763"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "commitS",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "09127b3affd1155cb97b9e64a9e251af09bd0305c13e5af5898cfa24134a45c3"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "starBlockS",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "d852ee9e348370ae2aff364f79bca8ed8836da3c30dd4206c50d95d2beb3fdfe"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "testBlockS",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "b0de4ea02f2745d3a79f394bacef52cc68dc88f5f034555afc6a55408525cf79"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "endBlockS",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "a5783da06837a5054decee3d23c9184bb5ecf3a12250eb3c18af60f571ba7938"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "treeS",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "7706e3da257e5077a42f934f6a2aba8571041abe3c4a52070b21c4096e18d625"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "globalFamily",
+      "matching_solution_files": [
+        "TheoremP/D9Stage.lean"
+      ],
+      "normalized_definition_sha256": "60066328b8bb44d82fb36ebd1a4cb81e95612b4a884170a76c54eb37b57d6544"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "smallIdx",
+      "matching_solution_files": [
+        "TheoremP/D9Item2.lean"
+      ],
+      "normalized_definition_sha256": "0df4e7b09fe0f069c88c5847511d2994758b0b6d9c6bc2d573aea1dabd697808"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "supportFamily",
+      "matching_solution_files": [
+        "TheoremP/D9SupportFam.lean"
+      ],
+      "normalized_definition_sha256": "1addd15e6c63a5eeb5d66444f8ca6bd6c8e57aaacc598ce54634e6c14223d13a"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "denseV",
+      "matching_solution_files": [
+        "TheoremP/D9PHP.lean"
+      ],
+      "normalized_definition_sha256": "70a7b124d5d9b2aef42ef2286d7995cf8c736b2702cf72de38abd2c1784bb928"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "termOf",
+      "matching_solution_files": [
+        "TheoremP/D9H2TopLit.lean"
+      ],
+      "normalized_definition_sha256": "ac3c176b87a206ddfffa2bb0676e4c9b0fe7e2566b155ac91f0796cb8e3b8e3e"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Term.pull",
+      "matching_solution_files": [
+        "TheoremP/D9Agree.lean"
+      ],
+      "normalized_definition_sha256": "16d07d4804f95e792013ab82a40f5a1e1a3ad4d77d2eb5206b353e94d772a6e9"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Alive",
+      "matching_solution_files": [
+        "TheoremP/D9Agree.lean"
+      ],
+      "normalized_definition_sha256": "8cdb3493e31567d9405b0e34fb747ac4119d7cbc8ac8d8f41edec9df6d5eaeb3"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "aliveFamily",
+      "matching_solution_files": [
+        "TheoremP/D9Agree.lean"
+      ],
+      "normalized_definition_sha256": "12782bd0115e95e4e8cfd8432984ff848d73f33914443cb5f06b11bd4257df22"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "weightSum",
+      "matching_solution_files": [
+        "TheoremP/TailChoice.lean"
+      ],
+      "normalized_definition_sha256": "83490c6c228a221d501aff769bc8aab1c43701ed3615e2ae9eeececfec99de98"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "SizedSet",
+      "matching_solution_files": [
+        "FregeAppendixCTermCounts.lean"
+      ],
+      "normalized_definition_sha256": "56617399e735d7dd8ed02838e3393aa11267c34e275b9bb0226f0f909cc48452"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "Half",
+      "matching_solution_files": [
+        "FregeAppendixCTermCounts.lean"
+      ],
+      "normalized_definition_sha256": "ed47f3d0984f0a592fa66abe00ff60201b02711429a3e5131d3235706cd7062c"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "contains",
+      "matching_solution_files": [
+        "FregeAppendixCTermCounts.lean"
+      ],
+      "normalized_definition_sha256": "55b455a29cb701ff03356a8634215f2ae526ea3e76524c123a67a10b6a6a0820"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "RandomTerm",
+      "matching_solution_files": [
+        "FregeAppendixCTermCounts.lean"
+      ],
+      "normalized_definition_sha256": "1f1797421dbaf3f9c9a5d0e65fed7c1a28a5a063f8605a920d77d4d785461e22"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "OriginalTerm",
+      "matching_solution_files": [
+        "FregeAppendixCGeometry.lean"
+      ],
+      "normalized_definition_sha256": "1d54920ef2465e2c5ffc39875d4486cc93da0c7a9de3054925f75b8124613e6d"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "FirstR",
+      "matching_solution_files": [
+        "FregeAppendixCGeometry.lean"
+      ],
+      "normalized_definition_sha256": "1215cb4af07d02943caefefb8e3a377f38c1c6ae2cd7e67e761b31fb1c41ae66"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "SecondR",
+      "matching_solution_files": [
+        "FregeAppendixCGeometry.lean"
+      ],
+      "normalized_definition_sha256": "f30e3c52ef50aa6069746127c0738af22244ca116a2f1349fcf39794dcd29701"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "appendixForbidden",
+      "matching_solution_files": [
+        "FregeAppendixCGeometry.lean"
+      ],
+      "normalized_definition_sha256": "7f58e3fda21f10b0490fa6446cae95736274b279d9786bdac6509f2fdb9b3f7e"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "appendixFirstTerm",
+      "matching_solution_files": [
+        "FregeAppendixCGeometry.lean"
+      ],
+      "normalized_definition_sha256": "a43ebd9793de2711afd086a90b28864837701958987a99a31663f8ebd376ffa3"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "appendixFamily",
+      "matching_solution_files": [
+        "FregeAppendixCGeoLinkTerms.lean"
+      ],
+      "normalized_definition_sha256": "d1348fc3c46732326d44e46dc7deb0f7f6f6acb081184a643ba3a38b7ced615e"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "appendixTreeTerm",
+      "matching_solution_files": [
+        "FregeAppendixCFormula.lean"
+      ],
+      "normalized_definition_sha256": "084c017814f6bc0578c0a015d94fc734284668d9af51da68f64b3d186a591bf1"
+    },
+    {
+      "challenge_file": "FregeChallengeAppendixC.lean",
+      "declaration": "appendixTreeList",
+      "matching_solution_files": [
+        "FregeAppendixCFormula.lean"
+      ],
+      "normalized_definition_sha256": "cefb028b7b88c97927ec7b411dfb323788144770dc1ffe778c88d809f447083f"
+    },
+    {
+      "challenge_file": "FregeChallengeFullV2.lean",
+      "declaration": "codeCoeff",
+      "matching_solution_files": [
+        "FregePaperDeductions.lean"
+      ],
+      "normalized_definition_sha256": "52fd041224218335f41bca8127f63d6d1978f280a9fd2d3cfb4e91e19104b089"
+    },
+    {
+      "challenge_file": "FregeChallengeFullV2.lean",
+      "declaration": "ontoExampleB",
+      "matching_solution_files": [
+        "FregePaperDeductions.lean"
+      ],
+      "normalized_definition_sha256": "8c054eb9aa0c5aa3c8f053111415e9445429de39ca02d83a588a7afab315acd7"
+    }
+  ]
+}

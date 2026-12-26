@@ -1,0 +1,905 @@
+{
+  "status": "Historical direct-source proof receipts, superseded for integrated verification by EXTENSION-INTEGRATED-VERIFICATION.json. Direct exact source checks remain unchanged.",
+  "original_source_pin": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+  "records": [
+    {
+      "module": "FregePaperArithmetic",
+      "direct_source_sha256": "33b1fe0ee2617b0562d3dcc9b8ffd1766b6071b8ae8c8da2e49d750b5f34f559",
+      "candidate_module_sha256": "3cf856dbb2138aec23176c6b0322cdff8411c78cf4e3520e20597709aa5d9e6c",
+      "archive_source_blob": "ec0787ed077c2c8961ec1c7857ef696a2f0724a9",
+      "direct_stdout_sha256": "9d4fbc5e777d4f0f7d88fd49a7f28da0806006df558154b3495680807808b61f",
+      "direct_stdout_bytes": 1708,
+      "archive_log_blob": "b7790de152badce38e151a84df65ec283e9c4ecf",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeOntoUpper",
+      "direct_source_sha256": "d5417dc128b341c5d9d4ce940700bd1b794807b058190eaf1972287e8e29b4ca",
+      "candidate_module_sha256": "df92c7640f010b1bd2f81af4d1c0d8e0dea8972bf418c6b7536a61a460655cab",
+      "archive_source_blob": "9cfd79d110c4786e5e41067ed6017f46ed110fa3",
+      "direct_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "direct_stdout_bytes": 0,
+      "archive_log_blob": null,
+      "printed_axiom_closures": [],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": "Empty stdout from successful direct check; endpoint axiom closure covers its used dependency"
+    },
+    {
+      "module": "FregePaperAsymptotic",
+      "direct_source_sha256": "3289cd873018f2001cd0edeb5519484829b56b502319b0811c3f8e8a80215ace",
+      "candidate_module_sha256": "f559189aff11800129ea909565c751c4fe58362a252404051a568eb5646bd1ce",
+      "archive_source_blob": "076749d06a64e331fb128755c71e024345692883",
+      "direct_stdout_sha256": "0a1f79b1b26f50555801c8cb4635f186cdeee2fc3c1fd040d125baa93bec1477",
+      "direct_stdout_bytes": 1996,
+      "archive_log_blob": "1f83d0c1029fd0582c28c2fe68aba8bbd08b68c6",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregePaperAsymptoticMore",
+      "direct_source_sha256": "f49a1a6ae39a94da0f9eeb06eee30089d8d326544da8b394eea6f3a2952ccf59",
+      "candidate_module_sha256": "402addde54a1b00409c741f7bc73ed851bb40870119119b474241d3a088cf18c",
+      "archive_source_blob": "8995cc51123a277675363171bd8acfad2d1d8939",
+      "direct_stdout_sha256": "0a3d9cc2aa780273e0f015c240de726f90ea7036d57ebea56d9fe53a18a9b339",
+      "direct_stdout_bytes": 2837,
+      "archive_log_blob": "d3eb5b8c188fb6dea127cda81a40fa83f6df9774",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregePaperDeductions",
+      "direct_source_sha256": "3bd7d2ef57084787e284d9575b92b201b43fb26bd900f1bd7633179e62a70332",
+      "candidate_module_sha256": "08ed7f59f1af30416516669b91658a7099cd0941e1ee34341881b2ba06e66cec",
+      "archive_source_blob": "7ac03da5dca8b65b13d6b98a5f5d4e27f873c1f1",
+      "direct_stdout_sha256": "e0ba7497407d3ae44cacde962f827597ca9627dae492f3aa4524c97929e90c38",
+      "direct_stdout_bytes": 5110,
+      "archive_log_blob": "74729f1eee61cbbdaade515ec2c01948dde36744",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeParityComparisonV2",
+      "direct_source_sha256": "efa071b59b69c00b4ebdd2a88b8238e4c11db1c12039ae14764e7210141b4c5b",
+      "candidate_module_sha256": "4a59ee072def3f6672b72e4a37d7b1608f3a03907ca5bd4fdb9f738a13e219a9",
+      "archive_source_blob": "5b7a75ae9162e0c2ab26916145f35df370fe9c02",
+      "direct_stdout_sha256": "c1a2651604b20b27fa512cdc063a54e28fccd1757b75311fb4a8b4f07836dad3",
+      "direct_stdout_bytes": 1849,
+      "archive_log_blob": "9fc6af59714fd9490983e4e1511ec377f2201743",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCCount",
+      "direct_source_sha256": "4559efd57a7931e6854405c4d314afcf2b9f3969f68d734f5d926258c5fba1b3",
+      "candidate_module_sha256": "f6d77842d6b27f9c1fe32c85c9ffc09879f6343a379fbdf21b9f7257e6c08464",
+      "archive_source_blob": "ebee9e6a3a3018932783ef0b4bbe00f35ff04e1c",
+      "direct_stdout_sha256": "bd28312ecdf03ba9c1349915193c93adb16e2fe7c421b16906f788881526e5bb",
+      "direct_stdout_bytes": 82,
+      "archive_log_blob": "93e8f7aee8f4e0228937a41523b1ae337bc22e01",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCHalfSet",
+      "direct_source_sha256": "ef75553b5f153c4bc676beb321c42323dd4671cd9bf749adce178e447a513ac3",
+      "candidate_module_sha256": "ffcd417847d3b7b903ce76449cd7c1992b3ff2a7852382e302863752ca6b95ed",
+      "archive_source_blob": "b81844072b0320c0f7f3f75019216906d52d328f",
+      "direct_stdout_sha256": "03e183d5635646691e866eb115257ee3507ff5cabea840e795c9495a0fb5a387",
+      "direct_stdout_bytes": 519,
+      "archive_log_blob": "904d29025619bddfb92ced83c4fddadb986a8bf5",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCCover",
+      "direct_source_sha256": "31af2300d1304dad4a44ad4c907c95fc71b257e935f1cb36335782eb510f3ef8",
+      "candidate_module_sha256": "5ed8b277b7942a135627c63db46f1515607efd2c0ea3150449f471030e9510aa",
+      "archive_source_blob": "53d7346073e93bec4fa2acbe4feb41bd0fa73b04",
+      "direct_stdout_sha256": "6470a6861c629f16edfb1d45b07559dd1b816ade5f856b9e124999d011df0494",
+      "direct_stdout_bytes": 494,
+      "archive_log_blob": "d368c3f8996d036235560c5c45e52b4d3907c9af",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCBinomial",
+      "direct_source_sha256": "481c6f2efa4c380c1e24a23a4edcbcf94f97b8ecf76495f19e4c6494a77f5ba4",
+      "candidate_module_sha256": "0ed470daa5d444def404865a474a3cf68d8b7cd4540d2acfb6f3b9a51b9d2728",
+      "archive_source_blob": "ad4c3a189f3f7f36111693edeb18e2e070252de1",
+      "direct_stdout_sha256": "edbf516a057a9d1dc68281f5ab20fef7ce8b150a3c3a636d436c1825b7f4394d",
+      "direct_stdout_bytes": 1116,
+      "archive_log_blob": "f609429332fbeeba79d481e45b09208c519efa7c",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCTermCounts",
+      "direct_source_sha256": "1d750c00b4c850f733bed323fcec9c2088c3462da8f4178eac17129cee721a39",
+      "candidate_module_sha256": "8beae8129dc6c8d72a611820f4034f6e1ae9f3ad4413c35c42cac1e09f382c86",
+      "archive_source_blob": "f081227df446f93aeb2ef5b42026ce2add60bbcb",
+      "direct_stdout_sha256": "d31650afa783bd870e5bd626d02c84b223b10c417352b4c1fa9a778b60b476ad",
+      "direct_stdout_bytes": 1627,
+      "archive_log_blob": "5cfeeec305a7130cd2ebae7d26f7750d1a0f0311",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCConstants",
+      "direct_source_sha256": "0a9a8b74c53bd75ff0dbde050ca04e5c2ed2898363f08c562b9e6857a7bef55f",
+      "candidate_module_sha256": "f90cdce158d1cb52e5d918ef377bd1e46238fc94e4e795790bd1f16dcb73d6ed",
+      "archive_source_blob": "0c9af59f8b5e409c78a5ddfa145da6951451e956",
+      "direct_stdout_sha256": "f33424ea422a0a772fd4314b22c1f77d08385989c01a55b1ceadc3d00ab9ec03",
+      "direct_stdout_bytes": 2607,
+      "archive_log_blob": "5400f8284487840a9b667ec9970b4855b6ccfc5a",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCProbTools",
+      "direct_source_sha256": "814912d896a56691685824d6976887f5693e7349f1265da84016bd0e0f97d4d6",
+      "candidate_module_sha256": "54890980e6739f65d2c114d31c11d127cae182a008aa726b3b164c89560cb9e9",
+      "archive_source_blob": "cd4aee535f005d60ff16a57c5695e9b5e8d445e2",
+      "direct_stdout_sha256": "44911b8e71a00e06b65edf508679ce59828f3ed6ab7f0cfe7012f8422c390247",
+      "direct_stdout_bytes": 173,
+      "archive_log_blob": "7a1ceb4a3af4d605c7b15b0bf5f2c0e61bec3650",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCTermProb",
+      "direct_source_sha256": "c5d8e00d504739a724d7587daab872cf75e09c394ead0aa1a8e64956bef0195e",
+      "candidate_module_sha256": "fca10c14ade3864395a5e9e4c7153ac4e37a46042095904946072e55a89687bc",
+      "archive_source_blob": "2cc1b6e718453a0b129f40c2d1bf96143e7e9d03",
+      "direct_stdout_sha256": "0d659d815d96ee5c318e8fea3367e7893716262867fdbe12d715aebf22980464",
+      "direct_stdout_bytes": 1250,
+      "archive_log_blob": "4b3c983bfffed3690cb829a7abba8744d7bca1f8",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCCondition",
+      "direct_source_sha256": "4534efb02b5a4b1cd4a1a0e2397318bd9b97f08778b29494931ebeaa39a1e2b3",
+      "candidate_module_sha256": "28823b08c0d6b978c1091b9a92613169990c4cb70ce91c7e1a706fa00bd6aa42",
+      "archive_source_blob": "da6ee0ea200ef20ef9bb521a18195dbefe43e5e5",
+      "direct_stdout_sha256": "73215eb15ff11a5551a4943281504f937f4028169f761986406f573945c8486e",
+      "direct_stdout_bytes": 1888,
+      "archive_log_blob": "e583e2dada4d57a6abda4d6da637d04cb51582c4",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCShapeProb",
+      "direct_source_sha256": "4ace25e08fff4ebc7bf31f80faabfb7b542b01032a7209ec8309b421a85c705b",
+      "candidate_module_sha256": "eea01ee44888812faf598b160d7f2d19ba9170c0675eebb18e0601896e44eb47",
+      "archive_source_blob": "5f60010ab31c88c4b71e6ae5f372aa7e3e7cc60c",
+      "direct_stdout_sha256": "7b862b43b3cde8d71b1861e2b9d5e2298666c302ab08e414a4997cb83b7b2fd1",
+      "direct_stdout_bytes": 1719,
+      "archive_log_blob": "502b859f9d7ec2d7fea052450ef82bedd1090044",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCListShapeBudget",
+      "direct_source_sha256": "1b8b75205435bef962f96648ebf5e9d2ec5d3d43e835414afb3fbfc4e425b319",
+      "candidate_module_sha256": "ce000e1d974d23374c142e8fcbc71965ae756c9e45d33eb249325261721bfd37",
+      "archive_source_blob": "0ebf381dd676e6dd6b35c9112129b0a9a431003b",
+      "direct_stdout_sha256": "293a980506a6e3dc51837445577a714da15e1f26a06623b8d213f49307e28aaf",
+      "direct_stdout_bytes": 2412,
+      "archive_log_blob": "7c9c5b8202f11c1249b18945716eaf305490e325",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGoodListDefs",
+      "direct_source_sha256": "230c1dccad51be31314b72624554366a059bec3e95e1b9fcb92fe82d1a936495",
+      "candidate_module_sha256": "4819e1e0c9f43286f845276e3da3b63f3b84849736911e7b27dbee60e0d883bf",
+      "archive_source_blob": "61e95d728b368c27ce4ed4dbb979c1c8a70da987",
+      "direct_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "direct_stdout_bytes": 0,
+      "archive_log_blob": null,
+      "printed_axiom_closures": [],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": "Empty stdout from successful direct check; endpoint axiom closure covers its used dependency"
+    },
+    {
+      "module": "FregeAppendixCGoodListFinish",
+      "direct_source_sha256": "1313e165213c5cc5311d871860babc151bef830a04a0f2f2c4a3b91f2cfbfef3",
+      "candidate_module_sha256": "f898dcfc43221f0a0365aacbc9ee3fe81d01b9c08dc71d2030d9f147da844326",
+      "archive_source_blob": "321d10d5f18b419b77cf5cbadbc5cf8e3a068abc",
+      "direct_stdout_sha256": "700edc27897feefe929da4402918784e894ec0eca0a8d99c088e06a7d7c3ab4b",
+      "direct_stdout_bytes": 86,
+      "archive_log_blob": "4ec35ebb5b3e5992032782ae99a91e872cd269a9",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCConditionedPair",
+      "direct_source_sha256": "5832a88853985338b1cfccea226af5273c9b061115fcb463d97c3cd2139f14fd",
+      "candidate_module_sha256": "df357e040c71734e5c4068a23a5f2269a8e0fd808203f4ba26607051fac0e0f8",
+      "archive_source_blob": "d0ef922a694e484e99ef88a4f74efaa8d66fb235",
+      "direct_stdout_sha256": "905071783cd94239c079ea331245531e8723167d5a9cbaae41909f6f957763a1",
+      "direct_stdout_bytes": 1726,
+      "archive_log_blob": "5205420bb2a136181d2cafd3130baf58ee5a86c1",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGoodListGeneric",
+      "direct_source_sha256": "9a4395aa0910e907bfddf0f96cfce5fd14d1afc8311acee6daae6f2585fd5db2",
+      "candidate_module_sha256": "b6130e239bf76cd01d8db17581fb24ccd35b2eaad363a51caa4d159c0b68dc24",
+      "archive_source_blob": "ddf6a593d95a37c330bfab10a1ccbdec733f2041",
+      "direct_stdout_sha256": "25628cffb0a445e3bdd5f064dba7b4dc67097ed1cb9027b9dde01bfc4159933a",
+      "direct_stdout_bytes": 4429,
+      "archive_log_blob": "9b95186e98d4b6c74ff01d93b042edcb33ac4262",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGoodListCore",
+      "direct_source_sha256": "548af369caef0403afb934f294cccb41668b459f87d9da1c300f7a26e42a93be",
+      "candidate_module_sha256": "5834cf7486711665433cc8a78b5465a9d97a7e05546556ef820e16a7714931b5",
+      "archive_source_blob": "a21842ff175b0d5d1bca79a5655b2e6505d5abd7",
+      "direct_stdout_sha256": "a18bfb05c1d54049669575257383d6733d82fedefa3acd3b9d8118387294993e",
+      "direct_stdout_bytes": 85,
+      "archive_log_blob": "e51d5e52243e7d4d7874be79b448fcdf612b3d44",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGoodList",
+      "direct_source_sha256": "4ef5b7a5eb1715ac9d99bc72dc00ec218a4709c44dd30591743b25059f76fc18",
+      "candidate_module_sha256": "a10ef1cfe1ba6c62e302c281e895537c143568a0fa03a216250412cde2142e39",
+      "archive_source_blob": "3c0b605fc406b45e532a5fe7187f0b68600d58d6",
+      "direct_stdout_sha256": "76d5fa1acd1f30205d60aabc4354889a9de266a703a968066cd5a996201632be",
+      "direct_stdout_bytes": 86,
+      "archive_log_blob": "a292fcf5b67d30fbf2a561e3e3cf72e25a7fe8db",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCDeterministic",
+      "direct_source_sha256": "c1a24400d5fceec4066af470eb7abf8738a60b156632e2a112318a30b5ad57b2",
+      "candidate_module_sha256": "ceb6c1257b042f6dd6959399356d6e740aef40d172f4ba390db8903cb6722874",
+      "archive_source_blob": "2755a3e55b8dd7741885616729e446afe19d2b85",
+      "direct_stdout_sha256": "7cefa0676b7994427a7d424c9a331dc60ec80696910576beb3f2f71c240296cc",
+      "direct_stdout_bytes": 2047,
+      "archive_log_blob": "016affd9c62c168fb3de17f18ad4b9ff693156a0",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCSupportCount",
+      "direct_source_sha256": "dccf031e36cad80f79d9fdf4495eb542506a771594f8b5938e88643b6f28ebfc",
+      "candidate_module_sha256": "f39c3e9e990f36df2e1e8455049e1f7666f8480ae08acd58cedef09a76163b68",
+      "archive_source_blob": "9a0f71e1ea49b9535b7e2cf889ff3514b0c3111d",
+      "direct_stdout_sha256": "7faa1d5aebaf60db9c5e8767e4b7577d7d5a9ff792ffbc3529db8338a56433eb",
+      "direct_stdout_bytes": 94,
+      "archive_log_blob": "60cf8b44c79a2bd40534a46fb3d36aa517dd1ddc",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGeometry",
+      "direct_source_sha256": "8744fabcb13ed3f60e71c290abb6b7decc969fedc2de45bfd46ea5bb8abd6479",
+      "candidate_module_sha256": "e72f38f7a5997832dd4e3fb6da297cc4a3f95e523cb776d71ce9741f2bc94cb1",
+      "archive_source_blob": "de5f8d6104ed467c710ade9ff35c68201eb6cc0c",
+      "direct_stdout_sha256": "0e1529dac8a5011f91fd83b3bcd2feda8d40a78cc0a453202ba3ad84e9f8797e",
+      "direct_stdout_bytes": 846,
+      "archive_log_blob": "d2b4e17f778ec64b34ec56d29e5b2abbbe3f1dd7",
+      "printed_axiom_closures": [],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCPair",
+      "direct_source_sha256": "18ffdb790591cc4dbf125fecabe1418eb6a07e336329b8c3ceca0f9d9695bb11",
+      "candidate_module_sha256": "a7bcab113ee6efc45aac48dd9808d1bd324daa245b5d7fa63d4738579f68d6b8",
+      "archive_source_blob": "7005053edd7d1a1e0ed0578b725bc8718ef2c3a4",
+      "direct_stdout_sha256": "cdbadfbffc7fea7c6337ecf6384a7f35919e95ba68edfe8d18dcdfb3d6e22f00",
+      "direct_stdout_bytes": 193,
+      "archive_log_blob": "f7fb86f8b30acc25691eb0edede93ae0406332c9",
+      "printed_axiom_closures": [],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCBudgets",
+      "direct_source_sha256": "e68a88427544e05d57a5ac73c9334d555e6194b7856d27f6759cda1d5f0a2933",
+      "candidate_module_sha256": "4f2ec708aff1dc35d7b9713c21eabe497231f26816878bf92ee43be99e799f1c",
+      "archive_source_blob": "4c38019f46786781dc468ee90c958d932eb50111",
+      "direct_stdout_sha256": "480b02f2a9fa0c61e1547b89d46396bb2ff9b6faa465f44034edbc2ae6e21773",
+      "direct_stdout_bytes": 2164,
+      "archive_log_blob": "9fd0e01ca0ad14180d3670373a7cea96f86a7680",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGeoLinkPair",
+      "direct_source_sha256": "7897152841e2d18690e7a2bb9647d3ccb7ebd5aa972f990ad630a5f90d5de1c6",
+      "candidate_module_sha256": "50d3fd283f084c2d379422565ad369c112ab805852801d73ac87438e9f55cf0c",
+      "archive_source_blob": "2cc8808f7ff88ac558ec539b9ffec7a6b6dd09fd",
+      "direct_stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "direct_stdout_bytes": 0,
+      "archive_log_blob": null,
+      "printed_axiom_closures": [],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": "Empty stdout from successful direct check; endpoint axiom closure covers its used dependency"
+    },
+    {
+      "module": "FregeAppendixCGeoLinkTerms",
+      "direct_source_sha256": "ef43008b5f50123e128842d0cadc647d99790cd2a431132540aac891cf0d041e",
+      "candidate_module_sha256": "197c45a3082f9791fa1e2e0bfccea3d3d60a3c4cf35fe580d2a07a71479950f7",
+      "archive_source_blob": "f662a7a7fd04f386b3c6f9fcf73e435b781eba39",
+      "direct_stdout_sha256": "44d28cc92962c61b952e283cb39ac8ccf580d1102fdd113d06faa756f7d30bb8",
+      "direct_stdout_bytes": 275,
+      "archive_log_blob": "b76332fa177795ee88778c3e41ea9cd8c6327fe9",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGeoLink",
+      "direct_source_sha256": "69431eacf710f6fc78e4b5c3e66c967eeff020227e25c69e6ef1a42e1b1e9118",
+      "candidate_module_sha256": "d9977152752ef9b80d1bca3bd0a18a471b8ae6ab0f6e53c737720a54c5f54e65",
+      "archive_source_blob": "35119992ba3a4c70f20d807d47683c03afce9c7d",
+      "direct_stdout_sha256": "ea2013ff4e921fae69a6faacc70902c2a64955602bc195ae917fde13bdc604b6",
+      "direct_stdout_bytes": 94,
+      "archive_log_blob": "5c9f4fc94a745b1e83295f88af85ce7cb217ca58",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCPolicy",
+      "direct_source_sha256": "534a578f2cdd74b7cfa95a37be5d3d2f97abe76bc18b0444ea7602fad43f92d9",
+      "candidate_module_sha256": "902422bbedf6c9becb196ea9f9085100a7efc7fa2a8c547e6428890bc98e8bb5",
+      "archive_source_blob": "25cd4f0b54621ce11730a5ac214ccb6a1220b4b3",
+      "direct_stdout_sha256": "4d9fe0a747ca1b31148f0dbde3c1d45c7d48c0014fbd8d6442df52b1df9c0c74",
+      "direct_stdout_bytes": 637,
+      "archive_log_blob": "8d19082b2fb57fa2408a78980a3aaa3a6ec29448",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCFormula",
+      "direct_source_sha256": "750c42def630f8562f0d235ed5d50c659d39f882d29fc9a34d28e2cae3ea1980",
+      "candidate_module_sha256": "554f617a0bc13b18e131992aaa39be3b9ac6d21f452f3cf3964317d8b30c1a3b",
+      "archive_source_blob": "3274a31678310dde5d8507d652c41c505065ab00",
+      "direct_stdout_sha256": "73f7f1076ec233ecf102da49641d32b2cfc9b151fda15d2c7eaefc8f5eb10115",
+      "direct_stdout_bytes": 2334,
+      "archive_log_blob": "56610fbaebb311d2ee21091f5c1894e4d2d0f022",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCForOrder",
+      "direct_source_sha256": "555df66d8e5f460873aec33eb0dd4e2fa224cc6ed30bd684faa898d22a93ed66",
+      "candidate_module_sha256": "ed1b868643fa8aea73809dd42f37ec5698aa2e88175e4adfad91f66e7737ab00",
+      "archive_source_blob": "2d4c2588eedaa78af50c6bd0118f1fce096c1ef4",
+      "direct_stdout_sha256": "62dce044dc853c34c3228acb67a11f1f777485209de69c37e8122903f982fda9",
+      "direct_stdout_bytes": 199,
+      "archive_log_blob": "65eaeb23b6dbd3591489aaf3a3be1b84e57d2d7f",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ],
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCGoodListUniverse",
+      "direct_source_sha256": "e43bf5c0ca31162b950f253e2c9d9e1fcea42894969003f7225e3c42f623253e",
+      "candidate_module_sha256": "526e9b3248bdf0d6b2b86b124e565b81b2a777b0cd37ff9cd2d585d7a176c7ce",
+      "archive_source_blob": "ee2454e2c21158046aecf829ef6a24961f1a7ca2",
+      "direct_stdout_sha256": "d7c89d04207fbc2f8f82ada2e043e71b1be4cb3b623e19eb991661d8a59de886",
+      "direct_stdout_bytes": 283,
+      "archive_log_blob": "f188d41b2cbd8a976fd3077f04bf719e5a9bddbb",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCPairProb",
+      "direct_source_sha256": "4204c77655df5613270f6298a245c74d9171da20548540251859963868eee289",
+      "candidate_module_sha256": "da73ffaf45cd93d7f840f6ebd34e6a7a237587bdd5525e77f8f7ee6530aa5cb1",
+      "archive_source_blob": "6176c071371b6ad164fc25aa49441d7d7f42a9d5",
+      "direct_stdout_sha256": "7c7cf86d99fa086cf4db61d075de749df7a0fa22150036f3cb1caa1d22516c92",
+      "direct_stdout_bytes": 101,
+      "archive_log_blob": "7c1022852aebf2e9518f20d71044f7d7a0c7753b",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCCollectionCover",
+      "direct_source_sha256": "548b551570717eb278a1d24c74823af1740e3d2f00b51d24cd390610c4354cfc",
+      "candidate_module_sha256": "bf3007a8d4db42a61bc048f92416c6317386034b2f27ad3befeb4bedf2f3605f",
+      "archive_source_blob": "61bc2f61b97a139d6b776c250cc5f3d767a27349",
+      "direct_stdout_sha256": "a2a1590980cf31c442e505b9e11ef9fee9190ee07bb6042111f309a4be21f48c",
+      "direct_stdout_bytes": 97,
+      "archive_log_blob": "12e43de448ec008e205732215c771ecccbe2d515",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCActual",
+      "direct_source_sha256": "648dae55b815cb09e5aab05bfa0d44c48cff8d4218430215e966b576d0570fa3",
+      "candidate_module_sha256": "653c9dd29e563fd83c2c96f0059a21053c9d6b22ace482f2f9d241c40e591f1c",
+      "archive_source_blob": "d164fc03c38f1e2a837ac0fd92796bbf96cb79d7",
+      "direct_stdout_sha256": "4ca28c51d1982c7ffd526656634876d4ccc3db5ec2ed7158bbcb9fe6c958b39f",
+      "direct_stdout_bytes": 83,
+      "archive_log_blob": "a37e96b7ae7ea5886558cb7ee311c5a03d46edec",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    },
+    {
+      "module": "FregeAppendixCFull",
+      "direct_source_sha256": "0e4f828965b03fbf05fdf6fdfed83ee3d9093fa3218597c74bde890e6fbef25a",
+      "candidate_module_sha256": "875a8e314f9472aa9f2e6e1f8e5ccb038060b33fcb6e2b974ea9de64233fd531",
+      "archive_source_blob": "be0e435d39d21be3fd52d213081c2213119bbba3",
+      "direct_stdout_sha256": "bb5597e28c24a83cbe5ed3ac77f5a0f4a327975b9c79bbc3cfb655fb875b4d4e",
+      "direct_stdout_bytes": 1779,
+      "archive_log_blob": "e01890391567b7f779b73038a03dd64cdbd3db4c",
+      "printed_axiom_closures": [
+        [
+          "propext",
+          "choice",
+          "Quot.sound"
+        ]
+      ],
+      "receipt_scope": "direct exact source kernel check; assembled module port remains unverified",
+      "note": ""
+    }
+  ],
+  "allowed_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "actual_appendix_exit_utc": "2026-12-26T05:22:52Z",
+  "equivalent_appendix_exit_utc": "2026-12-26T05:23:57Z"
+}

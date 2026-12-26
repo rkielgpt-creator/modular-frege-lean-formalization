@@ -1,0 +1,2335 @@
+{
+  "status": "Published-paper formalization candidate for official isolated Palomar preflight; complete local proof and semantic/axiom checks, no new registry acceptance.",
+  "files": [
+    {
+      "path": ".github/workflows/palomar-preflight.yml",
+      "sha256": "2e7e385fb13ebb61ec4c85029e857f5e6addfe05e7939cf3cb7568a78c67d93d",
+      "bytes": 644
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "0379a68534da44d19ce643665b2ad391d2377ec666ae9d87d30fc1d8348e054b",
+      "bytes": 68
+    },
+    {
+      "path": "FregeAppendixCActual.lean",
+      "sha256": "653c9dd29e563fd83c2c96f0059a21053c9d6b22ace482f2f9d241c40e591f1c",
+      "bytes": 3505
+    },
+    {
+      "path": "FregeAppendixCBinomial.lean",
+      "sha256": "0ed470daa5d444def404865a474a3cf68d8b7cd4540d2acfb6f3b9a51b9d2728",
+      "bytes": 4619
+    },
+    {
+      "path": "FregeAppendixCBudgets.lean",
+      "sha256": "4f2ec708aff1dc35d7b9713c21eabe497231f26816878bf92ee43be99e799f1c",
+      "bytes": 9558
+    },
+    {
+      "path": "FregeAppendixCCollectionCover.lean",
+      "sha256": "bf3007a8d4db42a61bc048f92416c6317386034b2f27ad3befeb4bedf2f3605f",
+      "bytes": 3315
+    },
+    {
+      "path": "FregeAppendixCCondition.lean",
+      "sha256": "28823b08c0d6b978c1091b9a92613169990c4cb70ce91c7e1a706fa00bd6aa42",
+      "bytes": 7190
+    },
+    {
+      "path": "FregeAppendixCConditionedPair.lean",
+      "sha256": "df357e040c71734e5c4068a23a5f2269a8e0fd808203f4ba26607051fac0e0f8",
+      "bytes": 3838
+    },
+    {
+      "path": "FregeAppendixCConstants.lean",
+      "sha256": "f90cdce158d1cb52e5d918ef377bd1e46238fc94e4e795790bd1f16dcb73d6ed",
+      "bytes": 9758
+    },
+    {
+      "path": "FregeAppendixCCount.lean",
+      "sha256": "f6d77842d6b27f9c1fe32c85c9ffc09879f6343a379fbdf21b9f7257e6c08464",
+      "bytes": 4006
+    },
+    {
+      "path": "FregeAppendixCCover.lean",
+      "sha256": "5ed8b277b7942a135627c63db46f1515607efd2c0ea3150449f471030e9510aa",
+      "bytes": 4960
+    },
+    {
+      "path": "FregeAppendixCDeterministic.lean",
+      "sha256": "ceb6c1257b042f6dd6959399356d6e740aef40d172f4ba390db8903cb6722874",
+      "bytes": 10673
+    },
+    {
+      "path": "FregeAppendixCForOrder.lean",
+      "sha256": "ed1b868643fa8aea73809dd42f37ec5698aa2e88175e4adfad91f66e7737ab00",
+      "bytes": 2907
+    },
+    {
+      "path": "FregeAppendixCFormula.lean",
+      "sha256": "554f617a0bc13b18e131992aaa39be3b9ac6d21f452f3cf3964317d8b30c1a3b",
+      "bytes": 2562
+    },
+    {
+      "path": "FregeAppendixCFull.lean",
+      "sha256": "875a8e314f9472aa9f2e6e1f8e5ccb038060b33fcb6e2b974ea9de64233fd531",
+      "bytes": 2555
+    },
+    {
+      "path": "FregeAppendixCGeoLink.lean",
+      "sha256": "d9977152752ef9b80d1bca3bd0a18a471b8ae6ab0f6e53c737720a54c5f54e65",
+      "bytes": 4101
+    },
+    {
+      "path": "FregeAppendixCGeoLinkPair.lean",
+      "sha256": "50d3fd283f084c2d379422565ad369c112ab805852801d73ac87438e9f55cf0c",
+      "bytes": 2876
+    },
+    {
+      "path": "FregeAppendixCGeoLinkTerms.lean",
+      "sha256": "197c45a3082f9791fa1e2e0bfccea3d3d60a3c4cf35fe580d2a07a71479950f7",
+      "bytes": 5213
+    },
+    {
+      "path": "FregeAppendixCGeometry.lean",
+      "sha256": "e72f38f7a5997832dd4e3fb6da297cc4a3f95e523cb776d71ce9741f2bc94cb1",
+      "bytes": 11125
+    },
+    {
+      "path": "FregeAppendixCGoodList.lean",
+      "sha256": "a10ef1cfe1ba6c62e302c281e895537c143568a0fa03a216250412cde2142e39",
+      "bytes": 5625
+    },
+    {
+      "path": "FregeAppendixCGoodListCore.lean",
+      "sha256": "5834cf7486711665433cc8a78b5465a9d97a7e05546556ef820e16a7714931b5",
+      "bytes": 2048
+    },
+    {
+      "path": "FregeAppendixCGoodListDefs.lean",
+      "sha256": "4819e1e0c9f43286f845276e3da3b63f3b84849736911e7b27dbee60e0d883bf",
+      "bytes": 946
+    },
+    {
+      "path": "FregeAppendixCGoodListFinish.lean",
+      "sha256": "f898dcfc43221f0a0365aacbc9ee3fe81d01b9c08dc71d2030d9f147da844326",
+      "bytes": 826
+    },
+    {
+      "path": "FregeAppendixCGoodListGeneric.lean",
+      "sha256": "b6130e239bf76cd01d8db17581fb24ccd35b2eaad363a51caa4d159c0b68dc24",
+      "bytes": 4642
+    },
+    {
+      "path": "FregeAppendixCGoodListUniverse.lean",
+      "sha256": "526e9b3248bdf0d6b2b86b124e565b81b2a777b0cd37ff9cd2d585d7a176c7ce",
+      "bytes": 1668
+    },
+    {
+      "path": "FregeAppendixCHalfSet.lean",
+      "sha256": "ffcd417847d3b7b903ce76449cd7c1992b3ff2a7852382e302863752ca6b95ed",
+      "bytes": 3564
+    },
+    {
+      "path": "FregeAppendixCListShapeBudget.lean",
+      "sha256": "ce000e1d974d23374c142e8fcbc71965ae756c9e45d33eb249325261721bfd37",
+      "bytes": 4285
+    },
+    {
+      "path": "FregeAppendixCPair.lean",
+      "sha256": "a7bcab113ee6efc45aac48dd9808d1bd324daa245b5d7fa63d4738579f68d6b8",
+      "bytes": 4542
+    },
+    {
+      "path": "FregeAppendixCPairProb.lean",
+      "sha256": "da73ffaf45cd93d7f840f6ebd34e6a7a237587bdd5525e77f8f7ee6530aa5cb1",
+      "bytes": 2212
+    },
+    {
+      "path": "FregeAppendixCPolicy.lean",
+      "sha256": "902422bbedf6c9becb196ea9f9085100a7efc7fa2a8c547e6428890bc98e8bb5",
+      "bytes": 3439
+    },
+    {
+      "path": "FregeAppendixCProbTools.lean",
+      "sha256": "54890980e6739f65d2c114d31c11d127cae182a008aa726b3b164c89560cb9e9",
+      "bytes": 6338
+    },
+    {
+      "path": "FregeAppendixCShapeProb.lean",
+      "sha256": "eea01ee44888812faf598b160d7f2d19ba9170c0675eebb18e0601896e44eb47",
+      "bytes": 7558
+    },
+    {
+      "path": "FregeAppendixCSupportCount.lean",
+      "sha256": "f39c3e9e990f36df2e1e8455049e1f7666f8480ae08acd58cedef09a76163b68",
+      "bytes": 5060
+    },
+    {
+      "path": "FregeAppendixCTermCounts.lean",
+      "sha256": "8beae8129dc6c8d72a611820f4034f6e1ae9f3ad4413c35c42cac1e09f382c86",
+      "bytes": 12959
+    },
+    {
+      "path": "FregeAppendixCTermProb.lean",
+      "sha256": "fca10c14ade3864395a5e9e4c7153ac4e37a46042095904946072e55a89687bc",
+      "bytes": 5241
+    },
+    {
+      "path": "FregeChallenge.lean",
+      "sha256": "fd7bb4360a20a1229636464753aa0885173367c03d1dc4f629acecc4eeab54ff",
+      "bytes": 13114
+    },
+    {
+      "path": "FregeChallengeAppendixC.lean",
+      "sha256": "db3f4d4a2b1f86031e6602c355a64d1973aea9df93a0629e7b7c14d616992502",
+      "bytes": 17862
+    },
+    {
+      "path": "FregeChallengeCoreV2.lean",
+      "sha256": "d859cafe4420d33a2c9d12a252a3e62da1fd989d3bd4bf82397550a76cbbfda5",
+      "bytes": 8048
+    },
+    {
+      "path": "FregeChallengeFullV2.lean",
+      "sha256": "60ec54a809ec2b2b9f873fd13be3668ccbcc60b94c80144c0a219af8ccf1af2f",
+      "bytes": 4962
+    },
+    {
+      "path": "FregeOntoUpper.lean",
+      "sha256": "df92c7640f010b1bd2f81af4d1c0d8e0dea8972bf418c6b7536a61a460655cab",
+      "bytes": 29260
+    },
+    {
+      "path": "FregePaperArithmetic.lean",
+      "sha256": "3cf856dbb2138aec23176c6b0322cdff8411c78cf4e3520e20597709aa5d9e6c",
+      "bytes": 10868
+    },
+    {
+      "path": "FregePaperAsymptotic.lean",
+      "sha256": "f559189aff11800129ea909565c751c4fe58362a252404051a568eb5646bd1ce",
+      "bytes": 6698
+    },
+    {
+      "path": "FregePaperAsymptoticMore.lean",
+      "sha256": "402addde54a1b00409c741f7bc73ed851bb40870119119b474241d3a088cf18c",
+      "bytes": 9006
+    },
+    {
+      "path": "FregePaperDeductions.lean",
+      "sha256": "08ed7f59f1af30416516669b91658a7099cd0941e1ee34341881b2ba06e66cec",
+      "bytes": 22097
+    },
+    {
+      "path": "FregeParityComparisonV2.lean",
+      "sha256": "4a59ee072def3f6672b72e4a37d7b1608f3a03907ca5bd4fdb9f738a13e219a9",
+      "bytes": 13012
+    },
+    {
+      "path": "FregeSolution.lean",
+      "sha256": "e28d0ea94b48c50023c7cc8e574056714cfce37d484a1af3325d1446b0e7433f",
+      "bytes": 5543
+    },
+    {
+      "path": "FregeSolutionFullV2.lean",
+      "sha256": "cd375f2e2a80de6e9b9d8c3a316d4de4b9af32df7a5aef3f447564b03874335f",
+      "bytes": 330
+    },
+    {
+      "path": "INDEPENDENT-API-COMPATIBILITY.json",
+      "sha256": "812a9d7a69ac715a8c26f7abfef10b6fe0cebd9439bbd7107a3b1641c51a26ea",
+      "bytes": 892
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "7f38c38147b1b5e3fc5788e34104c965873b60bbf639c52392a85297810ebcbe",
+      "bytes": 17024
+    },
+    {
+      "path": "MODULE-PORT-LEDGER.json",
+      "sha256": "cdaa1caf58878d99a79a970987ca7a418a3ef93dee22e50e06ed7037fdaa30a0",
+      "bytes": 140169
+    },
+    {
+      "path": "ModFrege/Arithmetic.lean",
+      "sha256": "a603640126c2b918c92b45706f4c23477789e45bbae04974ae81ba1b31600d79",
+      "bytes": 2091
+    },
+    {
+      "path": "ModFrege/Connectives.lean",
+      "sha256": "caa99568faa939fa52b8c6957aa2b91a0dd818eb22f4cd74d3ea55a1b37ea97c",
+      "bytes": 621
+    },
+    {
+      "path": "ModFrege/Lower.lean",
+      "sha256": "9e603228ff48d2ac019e041631ae0ef7e04d3404686f1dd1b9466c4134efaae7",
+      "bytes": 306
+    },
+    {
+      "path": "ModFrege/Modular.lean",
+      "sha256": "5426ceb07ed713b00d159f6139b8325b73fce576ce93cf6134da2eb0901cc4b4",
+      "bytes": 41
+    },
+    {
+      "path": "ModFrege/Polynomial.lean",
+      "sha256": "234b946ad88ad5c080884e612dabcd84252b1d97b0dffc73e0479f28cedc43db",
+      "bytes": 3918
+    },
+    {
+      "path": "ModFrege/State.lean",
+      "sha256": "45aad3d789dd464f7707ecc9782eb56cba33bb8846037350fe6cb419ad24b8b8",
+      "bytes": 3988
+    },
+    {
+      "path": "ModFrege/Syntax.lean",
+      "sha256": "6e36019ec84f1b93a881ea53f14ba5dd070a2c8adf37764bc038afde3498df62",
+      "bytes": 4148
+    },
+    {
+      "path": "ModTree/Compile.lean",
+      "sha256": "959baa7a5aee7ab3967b05f4a4f7eea59455a3f39db5b21250bf4d4e35f02bc5",
+      "bytes": 23153
+    },
+    {
+      "path": "ModTree/Syntax.lean",
+      "sha256": "8ff5b9bfad09be1017ecdebff0c463704fabe9a54e6ddbc25da7a0ebff7dba94",
+      "bytes": 4738
+    },
+    {
+      "path": "README.md",
+      "sha256": "3677a20c4d060759feb2849538eb3f2bce0323d4d99c1285c4e87b88eee8e69b",
+      "bytes": 7027
+    },
+    {
+      "path": "RankApprox/Core.lean",
+      "sha256": "10455617519d25a3bd1325ec38147f3f64aa647fc0a2f6365ef7b638590e3ccf",
+      "bytes": 12258
+    },
+    {
+      "path": "RankApprox/Growth.lean",
+      "sha256": "16d85c17fe7a34a197c174da482a3e2b7ef0068e8d217c57a450a2be7d3014bf",
+      "bytes": 9125
+    },
+    {
+      "path": "RankApprox/Window.lean",
+      "sha256": "3485701cbcef163bb91370487f7e8bb9c10914a78f7c7b0a64d73a5d145905df",
+      "bytes": 11230
+    },
+    {
+      "path": "SOURCE-CHECKSUMS.sha256",
+      "sha256": "e54500438db3c5a0c015289beca54d8afbc9cf1537dc3513a8f056013c01e037",
+      "bytes": 42817
+    },
+    {
+      "path": "TheoremP/BitPHP.lean",
+      "sha256": "f8b2153a7d720a69f964386c02d1caa3a8f61b21391e17e0a8b63f467432a42c",
+      "bytes": 22255
+    },
+    {
+      "path": "TheoremP/Blocks.lean",
+      "sha256": "591287b1a5cddacc9ec19aa4d51e5622027201fc9236b52e883a3fa05f00e7aa",
+      "bytes": 8896
+    },
+    {
+      "path": "TheoremP/CapsProof.lean",
+      "sha256": "2c34eda950037ee0ecbd3a097e225a9ec65ba764ed04a99d0e82400742d5712d",
+      "bytes": 20341
+    },
+    {
+      "path": "TheoremP/Causal/SizeConversion.lean",
+      "sha256": "eeb3e7335ebe9b7b01de1d70e7e12c311b95f909f974909132b45f295f3d54fb",
+      "bytes": 1569
+    },
+    {
+      "path": "TheoremP/Cited.lean",
+      "sha256": "6f4dcb9225c331b15ed7faa13066e83f1bdc20c347208ed5eeb280ecc43214e9",
+      "bytes": 9296
+    },
+    {
+      "path": "TheoremP/CitedOrdering.lean",
+      "sha256": "68d9381becee031da5b29f74e8e461a6a996e1171f3e25f88a72cc4391ed238c",
+      "bytes": 17981
+    },
+    {
+      "path": "TheoremP/CitedPlancherel.lean",
+      "sha256": "a6b5c0b98d9011dca1c3435cc0477be51e2dc8f759994ed7d5e9334254889651",
+      "bytes": 73595
+    },
+    {
+      "path": "TheoremP/CitedRiis.lean",
+      "sha256": "da46f0313eed96070754534d1d28b9ff4b187b5b58973eb81bd85cc855f016fd",
+      "bytes": 44378
+    },
+    {
+      "path": "TheoremP/CitedStraightening.lean",
+      "sha256": "2c0facf396a74ef8a5e5b79bd177c6acea3047f1f128a6e2007d997a9cb10423",
+      "bytes": 53571
+    },
+    {
+      "path": "TheoremP/CommonEndpoints.lean",
+      "sha256": "98014216488fca7b47c4aea11b3ff155e178fe06e9743039f05dd4fcc26220c5",
+      "bytes": 8218
+    },
+    {
+      "path": "TheoremP/CommonFamily.lean",
+      "sha256": "9a972014d6d144651e962e117f28ac04c0737f346a7e8175d05d2ffb6f37a601",
+      "bytes": 6704
+    },
+    {
+      "path": "TheoremP/CommonLight.lean",
+      "sha256": "871dbdeed1acd3c164e9766a550b93e231192ddbb913a544aee5cf88cf060a10",
+      "bytes": 9228
+    },
+    {
+      "path": "TheoremP/CommonPacking.lean",
+      "sha256": "f376bff934c41a29ddf696d09f7ea245615c2b55c12a96dc18251b4a177322dd",
+      "bytes": 4504
+    },
+    {
+      "path": "TheoremP/CommonShared.lean",
+      "sha256": "07134d45ec762d513a6af1e032160e2256330da98f47e583b6d6952c0178599c",
+      "bytes": 4194
+    },
+    {
+      "path": "TheoremP/CommonWeight.lean",
+      "sha256": "e5150f7f39eecbe6185d5d28e93e01f4988fde0921d65f5900900523fe98e7be",
+      "bytes": 9447
+    },
+    {
+      "path": "TheoremP/Count.lean",
+      "sha256": "5e742485ff1cb3d643232aa6aa5aa4c85eff345195304fda49112b92042ab4d8",
+      "bytes": 19765
+    },
+    {
+      "path": "TheoremP/D9Agree.lean",
+      "sha256": "52d8847f71c630340e5fa27fa46670b72558caa960aaa6d3e33ce2da9452d66c",
+      "bytes": 15450
+    },
+    {
+      "path": "TheoremP/D9Assembly.lean",
+      "sha256": "616d7bcdba460ae7ff4453aeca883f6d0698d4ac843cc201bdd44615c445461d",
+      "bytes": 18966
+    },
+    {
+      "path": "TheoremP/D9BlockCode.lean",
+      "sha256": "0ebf0f351f98a88910382b1fbd0f65d96588e4cab25b920b1a90e7e34a8551c8",
+      "bytes": 12371
+    },
+    {
+      "path": "TheoremP/D9BlockCollision.lean",
+      "sha256": "35ac93c20f8d4df462818fa42d6674b7a98520ca879c8364c5d6e3306c05729f",
+      "bytes": 3888
+    },
+    {
+      "path": "TheoremP/D9BlockEnc.lean",
+      "sha256": "88e332a553e4f88149fd8053db0d0a91a6c7caf2d3838a909cbe52e0ff99ed10",
+      "bytes": 9724
+    },
+    {
+      "path": "TheoremP/D9BlockHeight.lean",
+      "sha256": "f3cf55024eef9b93c47669c57d420909497399203ea9bd54e4f126bc684f2256",
+      "bytes": 8800
+    },
+    {
+      "path": "TheoremP/D9Bottom.lean",
+      "sha256": "f2d854d8d2899a23e2b12b16238d90fb981a40338710c65232eebb07c492961b",
+      "bytes": 8951
+    },
+    {
+      "path": "TheoremP/D9Causal.lean",
+      "sha256": "227fb9301a99f8cb2076bbf8e171339638544d73da5e4aa66fa39819b0ec8fe2",
+      "bytes": 206975
+    },
+    {
+      "path": "TheoremP/D9Centers.lean",
+      "sha256": "67c0204e3d9839909632f634891ccc0a3daea7cdb7bf2344ae780e55911c44f6",
+      "bytes": 8998
+    },
+    {
+      "path": "TheoremP/D9ChildLit.lean",
+      "sha256": "59466ae17d0953648ffec86403c63c8d51b621e64e51c84101b43f68e32d8674",
+      "bytes": 21038
+    },
+    {
+      "path": "TheoremP/D9ChronoCut.lean",
+      "sha256": "22d81e0de39d893e551f44ef1e38fb4e623eba8d376e453e071fe9ede9811d8e",
+      "bytes": 4760
+    },
+    {
+      "path": "TheoremP/D9ChronoLane.lean",
+      "sha256": "cfae1850204f59d813f22f07b74f859358ad92433a9739e2fe9308950663aa22",
+      "bytes": 6236
+    },
+    {
+      "path": "TheoremP/D9ChronoMeta.lean",
+      "sha256": "3c5b366504036aff37bc3667673cdf8aa873c3161469050afdd6d30f3364f84b",
+      "bytes": 4553
+    },
+    {
+      "path": "TheoremP/D9ChronoRoles.lean",
+      "sha256": "9d650e54918b25086b8679eaa25425da0aaf11d216f49958f9947c626fe4ff03",
+      "bytes": 3657
+    },
+    {
+      "path": "TheoremP/D9ChronoWitness.lean",
+      "sha256": "4d87a29daec643e9a778a24553b21aea9a2711a3a61ae3f33ca6144d20f02a66",
+      "bytes": 3798
+    },
+    {
+      "path": "TheoremP/D9ClassActual.lean",
+      "sha256": "28ce5aaa6d2921f3302fd10b4ffe31c4ce3fd0239010817c623d734411a76696",
+      "bytes": 8590
+    },
+    {
+      "path": "TheoremP/D9ClassCodec.lean",
+      "sha256": "892d5df283e7d46e262972f8a8832162e1504ab0885c65b155963bff434393dd",
+      "bytes": 6954
+    },
+    {
+      "path": "TheoremP/D9ClassCover.lean",
+      "sha256": "4c74a1a839d1333274d837617979d829878d6bb8ea50872a36c62418f2f7533a",
+      "bytes": 5137
+    },
+    {
+      "path": "TheoremP/D9ClassFlags.lean",
+      "sha256": "81a7cbe68ddc3e1d8c46da6d5598373b7de34ad99baa2bf876993a14d5a21830",
+      "bytes": 3836
+    },
+    {
+      "path": "TheoremP/D9ClassLanes.lean",
+      "sha256": "56a2073e789bed989f1553c3c8a8eafa17ee72b1d91ae786537abfa7941cf657",
+      "bytes": 5289
+    },
+    {
+      "path": "TheoremP/D9ClassOverlay.lean",
+      "sha256": "01ae88e0c08baddf9c8a0a5c3af408d42feae1fae88de7fe759ac2c5c10da481",
+      "bytes": 5065
+    },
+    {
+      "path": "TheoremP/D9ClassPartner.lean",
+      "sha256": "4689ad7fa0aad81df26b0374c0fcdff13e0d1fda944ee8f25b7d7f3367c5360b",
+      "bytes": 3472
+    },
+    {
+      "path": "TheoremP/D9ClassQuery.lean",
+      "sha256": "aeabbf86de71ee85d0b5c9d50407657bd4f6a350be6c34b453ce599d642fb696",
+      "bytes": 8526
+    },
+    {
+      "path": "TheoremP/D9ClassRead.lean",
+      "sha256": "5b3003e26ca463b1077f9800e521fbf842b0d8580c52aeb7b5dd4d74486b3226",
+      "bytes": 6615
+    },
+    {
+      "path": "TheoremP/D9ClassRemainder.lean",
+      "sha256": "0e46e9318e6395760ca765cefca3a2009a8ce58bceb8b4bbd7fe4be76f4654d6",
+      "bytes": 4081
+    },
+    {
+      "path": "TheoremP/D9ClassSample.lean",
+      "sha256": "e5fc8a0d00e428889fa40ebef7ba9a06ce8012ded0a52dc3cae2f0f390f0fbf9",
+      "bytes": 11453
+    },
+    {
+      "path": "TheoremP/D9ClassTape.lean",
+      "sha256": "fb704007030a8a13ebf59758aba0dece90b4a7c0456f9851574c4d0fb799e30c",
+      "bytes": 8699
+    },
+    {
+      "path": "TheoremP/D9ClassTrace.lean",
+      "sha256": "58034f0af88135c99f1b98959dbf951bbc948109cc6aebaa62a20201ab1a0c13",
+      "bytes": 10273
+    },
+    {
+      "path": "TheoremP/D9Classes.lean",
+      "sha256": "d7aa3a33ba9994e1fa1404f263d1b2161042b1bb746f97c1bb3f236f3892c5ab",
+      "bytes": 8398
+    },
+    {
+      "path": "TheoremP/D9CommitBridge.lean",
+      "sha256": "884dc49e701d959bf397c69c0df0c6804773c824526f3682506a26aff6992dbb",
+      "bytes": 10101
+    },
+    {
+      "path": "TheoremP/D9CommitTag.lean",
+      "sha256": "10d3202352a97f8d314483dd2641e42044ea0b2c4384b4599dbee30f5a8fce52",
+      "bytes": 3596
+    },
+    {
+      "path": "TheoremP/D9Count.lean",
+      "sha256": "053aac59a0ac23b70116dffcfca4622562d9679c0332c041eea65284aa82d5e0",
+      "bytes": 14569
+    },
+    {
+      "path": "TheoremP/D9CutCenters.lean",
+      "sha256": "938865e4c405cf083225a9644a5f3986b51f0efc0160bb616e8ff6655c159a25",
+      "bytes": 7046
+    },
+    {
+      "path": "TheoremP/D9CutFamily.lean",
+      "sha256": "a16eb52d204e6f7017588ae88b39479224155525c4d20f63327faa71ecfc78c6",
+      "bytes": 16919
+    },
+    {
+      "path": "TheoremP/D9DecodeStage.lean",
+      "sha256": "8d968e6af0721a9bfbf47eeb41a8d2aa999051eb4561f295ba60cf02e8761ead",
+      "bytes": 11087
+    },
+    {
+      "path": "TheoremP/D9Decoder.lean",
+      "sha256": "e95925945b9059ecce65d4b9f3f864fdf798fc2afdfff064597a4494e36a8bb7",
+      "bytes": 14916
+    },
+    {
+      "path": "TheoremP/D9DecoderState.lean",
+      "sha256": "ad074e0155418f1ae1fce5bc96e3753b11cf3804df45eb4ef6bc5a43fb6c3e4e",
+      "bytes": 10723
+    },
+    {
+      "path": "TheoremP/D9Delayed.lean",
+      "sha256": "35ab120ec4a0bc814c0dc7772fd043f109527b1520dc2a04f928d582da55c46c",
+      "bytes": 5353
+    },
+    {
+      "path": "TheoremP/D9DelayedTree.lean",
+      "sha256": "1326f3ea3e65661f1f596ed356795d58d434b4956a2e2ab6e958ecc42f118212",
+      "bytes": 11921
+    },
+    {
+      "path": "TheoremP/D9DelayedWords.lean",
+      "sha256": "706d9df88127d613cf3b31283ce4c5f942849eaf3333e39283f18dd67ed04977",
+      "bytes": 6910
+    },
+    {
+      "path": "TheoremP/D9Dense.lean",
+      "sha256": "9a91dff6bd6f41bd664ccafac2e3772df8c0a8227ac1b113a90869d1d989f00b",
+      "bytes": 1966
+    },
+    {
+      "path": "TheoremP/D9EdgeNet.lean",
+      "sha256": "c711958f1f83b02d831a81edbcbcd997554737c3ad766f491f1b609a9c9869a3",
+      "bytes": 5785
+    },
+    {
+      "path": "TheoremP/D9EdgeRead.lean",
+      "sha256": "3c0fac13a7a43df57cd4b31e8f908463462e39b71def21b063200779992cff1b",
+      "bytes": 5453
+    },
+    {
+      "path": "TheoremP/D9Enc.lean",
+      "sha256": "bdc9f444f8d698f353d12c5fa006fc18bba8788abe09bb7fae01fda02e7137ef",
+      "bytes": 9838
+    },
+    {
+      "path": "TheoremP/D9EncLayer.lean",
+      "sha256": "6c2ccb24983d947db52476fb3eac177374b958d99afd9d8d37d80117da443afa",
+      "bytes": 5135
+    },
+    {
+      "path": "TheoremP/D9ExtendDet.lean",
+      "sha256": "3128c3cda086cc0cc1e3a8d88c5b9ba91d95c85f4d476c7b6515e249fff17679",
+      "bytes": 3166
+    },
+    {
+      "path": "TheoremP/D9Extras.lean",
+      "sha256": "d81dbb24ffec86c225871486f75dce2967d59265afc82ae277a75c7657a2a1cd",
+      "bytes": 9115
+    },
+    {
+      "path": "TheoremP/D9FailLeaves.lean",
+      "sha256": "dd76b4e7d4a11efb4ae283989f39c5997e468908ebbf7c0a9a44a1d4cb3d8ffb",
+      "bytes": 7850
+    },
+    {
+      "path": "TheoremP/D9Fb.lean",
+      "sha256": "3b97bdd5a555aa4aef86abd21f86626ffb1110238162f39323bd4e1efcc1b53c",
+      "bytes": 4640
+    },
+    {
+      "path": "TheoremP/D9Fict.lean",
+      "sha256": "195e00a148f88241cdc2264a83c47f43f8daa22330e37e48b258f3e5f4fad654",
+      "bytes": 4529
+    },
+    {
+      "path": "TheoremP/D9FictDec.lean",
+      "sha256": "f94dbbd4ceb31b81326604b6bc2b2d848dd32e38d05b3251f9943284cc5ee500",
+      "bytes": 7726
+    },
+    {
+      "path": "TheoremP/D9FictDisj.lean",
+      "sha256": "e56f62ab1cacea2882663e42fa26adfc98a2c3e66c965a1a0224b80a75892e03",
+      "bytes": 5828
+    },
+    {
+      "path": "TheoremP/D9FictFull.lean",
+      "sha256": "f73b78843866757e2adb8b3af5e3a166ac2da9f33a6767a96c0fd763380c4f9a",
+      "bytes": 7543
+    },
+    {
+      "path": "TheoremP/D9FictState.lean",
+      "sha256": "f923686f72a527b972335dd53d1e99a173e41638d670bdee13a5ca111411c0d1",
+      "bytes": 5583
+    },
+    {
+      "path": "TheoremP/D9FirstFin.lean",
+      "sha256": "759d8b51c9c54fbb67c61609a859dcb2b0caf4bc2d0d26855c53a96947c5724e",
+      "bytes": 4302
+    },
+    {
+      "path": "TheoremP/D9Fresh.lean",
+      "sha256": "60c0980ca848451953c6242b93ac1e733a5db9fedabc2dae2d9937fab5cf65a6",
+      "bytes": 5082
+    },
+    {
+      "path": "TheoremP/D9FreshWit.lean",
+      "sha256": "eba7f55aaa253b132df8dba9d7b7faf825a3e9bf545d18f9d3c42621645ee498",
+      "bytes": 9919
+    },
+    {
+      "path": "TheoremP/D9GateMid.lean",
+      "sha256": "439638a906b0cabab19b398bbc8748c7a88e2e633f5532b585d4b7f7604ab8d5",
+      "bytes": 16879
+    },
+    {
+      "path": "TheoremP/D9GateP.lean",
+      "sha256": "3878ff032b762c0bae32826780d6d280efa73e425e44c16c1986f2e66dafc79a",
+      "bytes": 25964
+    },
+    {
+      "path": "TheoremP/D9GateUnion.lean",
+      "sha256": "1932da5fc7873cc7d98fa420e48d08698ec8e403bbccdfa35dcf61ff7becd221",
+      "bytes": 16716
+    },
+    {
+      "path": "TheoremP/D9Global.lean",
+      "sha256": "1ca44040eb09dd440e79f9c99d0838bf2cf91d0efef8edfbdc5f438e0f655a97",
+      "bytes": 4154
+    },
+    {
+      "path": "TheoremP/D9GlobalSweep.lean",
+      "sha256": "e627c72340ce7d048c0fbd959770a4c5e35cf253e04f6eb28d900cf99f92089e",
+      "bytes": 16058
+    },
+    {
+      "path": "TheoremP/D9GoodLayer.lean",
+      "sha256": "b01ddb612c96c86edd9e61d96985353b3ab1535106dcc2de0f692a8c04b98195",
+      "bytes": 14958
+    },
+    {
+      "path": "TheoremP/D9GoodSample.lean",
+      "sha256": "ab161da607eb82f9093e09eabdc3dd57e957db2b798e7bfe2d4a942fd68d89be",
+      "bytes": 4253
+    },
+    {
+      "path": "TheoremP/D9H2Regime.lean",
+      "sha256": "7b8d964def7e01621f8157845dff1535ae68c9bfd8c6a766bb1ed47af026c21a",
+      "bytes": 9423
+    },
+    {
+      "path": "TheoremP/D9H2RegimeX.lean",
+      "sha256": "8f60448651c70486d5ad4f888066e2b2f26084ff69cfa51ce6ec4d7b4f9d7eb5",
+      "bytes": 11917
+    },
+    {
+      "path": "TheoremP/D9H2Top.lean",
+      "sha256": "3885c7e7723bb9d579ba789536e3185075a2e4a4d23065c7ad32b21e68100280",
+      "bytes": 14597
+    },
+    {
+      "path": "TheoremP/D9H2TopLit.lean",
+      "sha256": "d2bb24a353e2a2e0c12bf28e085454ed07352c5389e3ff972c4f561e7b576180",
+      "bytes": 11803
+    },
+    {
+      "path": "TheoremP/D9H2TopX.lean",
+      "sha256": "ccdfaf8f773c494cd80f52884f43cd0bc3000c8e55413861abbbdc073d429f8c",
+      "bytes": 12538
+    },
+    {
+      "path": "TheoremP/D9H2Window.lean",
+      "sha256": "8a87a56129c68d79ce4fe4ba7a3e45bbe169b3ad458d5ae144c9ba6bc65c8e13",
+      "bytes": 18221
+    },
+    {
+      "path": "TheoremP/D9Half.lean",
+      "sha256": "ed802614441cd4d1b5083971ef1fbb657f438f4b761f33b288a66c06e94716e7",
+      "bytes": 13324
+    },
+    {
+      "path": "TheoremP/D9HinjSplit.lean",
+      "sha256": "6ffeb8e051c5d6b35fca9759d8b0d162cd82fb599617507988e36381e4776b75",
+      "bytes": 14271
+    },
+    {
+      "path": "TheoremP/D9HsatGood.lean",
+      "sha256": "1f78739e733866ad1ce939a5413e42cb3b85385011a94c1b7c5ef648717d9698",
+      "bytes": 19641
+    },
+    {
+      "path": "TheoremP/D9HwordsSD.lean",
+      "sha256": "a34f50888592a05be9035fc339ffee11f8dc26c1187cfd2c4db22f03cca8949a",
+      "bytes": 8262
+    },
+    {
+      "path": "TheoremP/D9Idem.lean",
+      "sha256": "b51d22f767fb88430353be32474d86dbc9deedb1cfe240ae5cf778b47524d49b",
+      "bytes": 6184
+    },
+    {
+      "path": "TheoremP/D9Identify.lean",
+      "sha256": "26ae54733be76880e9367e686a5d42f83835c53b85eec6b1b70d34b63074cf42",
+      "bytes": 5753
+    },
+    {
+      "path": "TheoremP/D9ImageEndpoint.lean",
+      "sha256": "8e840226c3f38f9ef0128fd9a1215618623bebcabfbb81d0a8197bff0c6f9949",
+      "bytes": 5222
+    },
+    {
+      "path": "TheoremP/D9Incidence.lean",
+      "sha256": "0b4398f30fa42ab61f845e0682c86f5a17ddd53276d8fd74b65ddde43f35204a",
+      "bytes": 5158
+    },
+    {
+      "path": "TheoremP/D9Inj.lean",
+      "sha256": "fb4d2d956f99c8b5e3d8411b8ce348ed7c190939bcb6ccc1075d29bf0dab8bce",
+      "bytes": 8673
+    },
+    {
+      "path": "TheoremP/D9Item2.lean",
+      "sha256": "ef0dd517b44f5194ddea547337d83b46878af5f08ce2e35e500f2b5bb503bc34",
+      "bytes": 6727
+    },
+    {
+      "path": "TheoremP/D9Join.lean",
+      "sha256": "d2a0de5f32ee8b0edf280fcd3a1ca770298af70e73166a6a800654cf64311b9d",
+      "bytes": 8443
+    },
+    {
+      "path": "TheoremP/D9JointWord.lean",
+      "sha256": "03446bf08b8188b8df56bcbeb2d21c94b56ab8440e58273ae0d5b596a24bd917",
+      "bytes": 5742
+    },
+    {
+      "path": "TheoremP/D9Kill.lean",
+      "sha256": "f9a225fa214dc065eebe59e3d9c5fb9ef3b17b3fdd79bc70bbe2b6bec30d40ae",
+      "bytes": 17351
+    },
+    {
+      "path": "TheoremP/D9Labels.lean",
+      "sha256": "a947e6aa805c280e9cbc611bbde238b450408d1dc40da354912910c811aeabae",
+      "bytes": 35278
+    },
+    {
+      "path": "TheoremP/D9LastCount.lean",
+      "sha256": "b70af03c7fa229facfaa27b065188fff2ef213818df197ec4a3898fd5a58ee4a",
+      "bytes": 2669
+    },
+    {
+      "path": "TheoremP/D9LaterMarks.lean",
+      "sha256": "e35676331eae2196395787cfe9945f42aee3d4348723f5398524837ff093b455",
+      "bytes": 4025
+    },
+    {
+      "path": "TheoremP/D9Layer.lean",
+      "sha256": "6c6a33c7207b1c1e1ba6a6ba35c6e66819b57463baefe75c512a128e8ec5e358",
+      "bytes": 4133
+    },
+    {
+      "path": "TheoremP/D9LeafInv.lean",
+      "sha256": "1d11b727704c6798c7e69b37269ea6e107c3c0842b91d66279cec9aff2849c2f",
+      "bytes": 7463
+    },
+    {
+      "path": "TheoremP/D9Leaves.lean",
+      "sha256": "ce02096ac8b04124c5cb261a08268b4480c8ca3ca74dfdc9fe2d92dfb140c5f3",
+      "bytes": 30962
+    },
+    {
+      "path": "TheoremP/D9Lift.lean",
+      "sha256": "eb4e459c6f11dfae7a59a84ee34c001df0118f0b52e57351eb1facb7d0ec8e49",
+      "bytes": 2435
+    },
+    {
+      "path": "TheoremP/D9Link.lean",
+      "sha256": "6b7c9ade14d598e9301bf64d65a38467c227e8504a45d5e289a43445cd1a5896",
+      "bytes": 10613
+    },
+    {
+      "path": "TheoremP/D9Main.lean",
+      "sha256": "bed7707f8739b841694ba67e2dcc169ffac36602922d0519b1316924393e5b7a",
+      "bytes": 19496
+    },
+    {
+      "path": "TheoremP/D9MainS.lean",
+      "sha256": "a9b8ebfbe2effab2ac437073a1b329b6322d2fd2e670def58fe6ca65cea7b7d5",
+      "bytes": 23851
+    },
+    {
+      "path": "TheoremP/D9MarkBudget.lean",
+      "sha256": "03c7f58fe507c793c705a1a7cf90627365c9c690c9b6509d8be8e50580b66709",
+      "bytes": 3715
+    },
+    {
+      "path": "TheoremP/D9MarkBudgetFeed.lean",
+      "sha256": "e3bbcc26808c92896efb9f20039d1117257673fb0ba186cb1e74cdbadbdf440a",
+      "bytes": 3794
+    },
+    {
+      "path": "TheoremP/D9MarkBudgetOrient.lean",
+      "sha256": "459f1051300e1a11ba8b43fb78d9a529593f590b72d7cb44d46c73aaab0fbe8f",
+      "bytes": 4834
+    },
+    {
+      "path": "TheoremP/D9MarkBudgetTiming.lean",
+      "sha256": "a9b48dfe1c229318362b4531fdb4555e1e1a5b89eaa3cb06e5d5ac3d38727afa",
+      "bytes": 3522
+    },
+    {
+      "path": "TheoremP/D9MarkExtra.lean",
+      "sha256": "dae4b6575500f342b0d0b39940d08018579ee71e18fff4f7cf5b3fc6ce573023",
+      "bytes": 12899
+    },
+    {
+      "path": "TheoremP/D9MarkIdentify.lean",
+      "sha256": "f49cd3ae8c46ccec5d4f76c69354605afe7798095707fc4a9b4126ecf3ac2b4b",
+      "bytes": 14831
+    },
+    {
+      "path": "TheoremP/D9MarkPassE.lean",
+      "sha256": "4f92980a0453d19bd95d98531099e214ea78c053d4c049d5f31799e88aef8961",
+      "bytes": 2296
+    },
+    {
+      "path": "TheoremP/D9MarkRun.lean",
+      "sha256": "6ad8f6513174a0ab593c1ea08bff7189d63427f76823557ab199064a64221fca",
+      "bytes": 3809
+    },
+    {
+      "path": "TheoremP/D9MarkStages.lean",
+      "sha256": "792b1f51199ba46979d861149de4abcd37d11c144cfca26e15dc8d198fde24c6",
+      "bytes": 1310
+    },
+    {
+      "path": "TheoremP/D9MaskFixed.lean",
+      "sha256": "b7902fc832852577eaa84ad73870165fd71ae24688400f51638990deaea97c5d",
+      "bytes": 5865
+    },
+    {
+      "path": "TheoremP/D9MaskNet.lean",
+      "sha256": "b26d71de9914caa06c49a8f9a6a7126564975ebe07213704d173c461350930a2",
+      "bytes": 21246
+    },
+    {
+      "path": "TheoremP/D9MaskPHP.lean",
+      "sha256": "e6a0b41f100e678499fe7d6eba254107ea1a21e1dbbec59f67b79c4e2de24ae1",
+      "bytes": 16329
+    },
+    {
+      "path": "TheoremP/D9MaskQuery.lean",
+      "sha256": "730f5eaa36d584d5cc21680c71f39d8375df1b2cbf44b634286ff6c4d5dc0dd3",
+      "bytes": 7103
+    },
+    {
+      "path": "TheoremP/D9MaskTrace.lean",
+      "sha256": "2379fde61860e61b43b7ea1b12967577dbb7f0655192fe2c3e1567cf923ecc28",
+      "bytes": 4129
+    },
+    {
+      "path": "TheoremP/D9Mid.lean",
+      "sha256": "7afaf25a022c5d7d5f723fed26a05a423b1f789592c9a8cb7af8804991f72152",
+      "bytes": 7288
+    },
+    {
+      "path": "TheoremP/D9Net.lean",
+      "sha256": "7cda0a3781c588bf89a1eff03f1c61560d0ebfc804132285142a3383d02ec6da",
+      "bytes": 32592
+    },
+    {
+      "path": "TheoremP/D9NetS.lean",
+      "sha256": "a8fb1fd8b9d8259df514f19e9e84d2081829a5d706b5dcfcdc4e87c04563e1b0",
+      "bytes": 60049
+    },
+    {
+      "path": "TheoremP/D9NextPrefix.lean",
+      "sha256": "b5ff93ca9c074bd7fa4ebccbe7106f401625c326a58c70f96bd49773f7191d8d",
+      "bytes": 7238
+    },
+    {
+      "path": "TheoremP/D9NextViews.lean",
+      "sha256": "a4f21e92cc48906df015de49e0618bf229c3ec4f6cb185a8e68090f0578c403f",
+      "bytes": 4642
+    },
+    {
+      "path": "TheoremP/D9OddGate.lean",
+      "sha256": "f486cd4eecac3908863f0fd455604dc9a66d8e0cc7e4cad0cc4258972d52d7a1",
+      "bytes": 20581
+    },
+    {
+      "path": "TheoremP/D9OnlyInj.lean",
+      "sha256": "3a63b56a67b5b4082c6e78e23e05982716d01d1d514e592934fb6f3ec320193f",
+      "bytes": 6897
+    },
+    {
+      "path": "TheoremP/D9OrderLen.lean",
+      "sha256": "5be756c511401f40c5cae9c19171490c86934b79e5c960524679933fca9b30cd",
+      "bytes": 4858
+    },
+    {
+      "path": "TheoremP/D9OrdinaryAll.lean",
+      "sha256": "617dbe33c344ecf8f869417e5d56661f071c6b203283f2d58f0e98f1d736286f",
+      "bytes": 7501
+    },
+    {
+      "path": "TheoremP/D9OrdinaryLit.lean",
+      "sha256": "b6ff4d81f8b12bed9b9e554b7f637cc0234b062dbfc9600aa1b014ab22468772",
+      "bytes": 10184
+    },
+    {
+      "path": "TheoremP/D9OrdinaryMarks.lean",
+      "sha256": "3d297c3126f0d9748a41fba5efa4d3eb5e7ff1eec727146be2e750abd608b436",
+      "bytes": 3896
+    },
+    {
+      "path": "TheoremP/D9OrdinaryReplay.lean",
+      "sha256": "889c4200fc14fd68a18d5fde1606f85b6df2484a0219ce7269cecc6bd28f694c",
+      "bytes": 5716
+    },
+    {
+      "path": "TheoremP/D9OrdinaryScan.lean",
+      "sha256": "554deb1aaac790fdc596213dd48173dcd291223d55b0273aa64d0e88e834b47e",
+      "bytes": 5175
+    },
+    {
+      "path": "TheoremP/D9OrdinaryStage.lean",
+      "sha256": "7fcbf0fd48e137ab25d7469cc5e0e7383046331083ae4a6e5273c33ceb5b8b47",
+      "bytes": 4502
+    },
+    {
+      "path": "TheoremP/D9OrdinaryTiming.lean",
+      "sha256": "a63bcc6245b71f81d533b32e4e15d0f1ec3f8ccb7210c11b6c0bdb0675877074",
+      "bytes": 5234
+    },
+    {
+      "path": "TheoremP/D9OrdinaryWitness.lean",
+      "sha256": "6f06733f6df8d8868ad62c740089177d592c65960e27647eb4e8f1c51d81b206",
+      "bytes": 4312
+    },
+    {
+      "path": "TheoremP/D9Orient.lean",
+      "sha256": "41d05c608dd71189f89db6b8ec879ec176d311249966939057db995c0cf9640a",
+      "bytes": 3205
+    },
+    {
+      "path": "TheoremP/D9Orig.lean",
+      "sha256": "400b92e4ca778ef4664bf3ed973461954f3c4d4ad664df4946de05c65e6c3422",
+      "bytes": 18328
+    },
+    {
+      "path": "TheoremP/D9Out.lean",
+      "sha256": "00f4bcf77829b913f5777c16fdcbc5346b17d252189184492f480059946721db",
+      "bytes": 1445
+    },
+    {
+      "path": "TheoremP/D9PHP.lean",
+      "sha256": "818b924c61d152c8744c6d7ae66ebd0cb025884ee1977d8f344a2c60564b949c",
+      "bytes": 16282
+    },
+    {
+      "path": "TheoremP/D9PackedAnswers.lean",
+      "sha256": "8682e9432a8e3b926f4bd296ec9c648aca383ac5e0b011bb36c0ef0b99791d1d",
+      "bytes": 4584
+    },
+    {
+      "path": "TheoremP/D9PaidImage.lean",
+      "sha256": "132743c9aea2785278bc9cd1e35dc8ff966af1eba47cb130977ddf3cafc6e21d",
+      "bytes": 6599
+    },
+    {
+      "path": "TheoremP/D9PaidPrefix.lean",
+      "sha256": "6054361f4ba170e874d7c90ae75b0d2d13b6371b901d46ca64be16b5f6b6b8cc",
+      "bytes": 3817
+    },
+    {
+      "path": "TheoremP/D9PaidRun.lean",
+      "sha256": "b0d20c47d7f9a1a6ad80e3ebd4bc749bbd27c50d50a7c232e4148979eba62797",
+      "bytes": 5250
+    },
+    {
+      "path": "TheoremP/D9PaidWord.lean",
+      "sha256": "bac939b3b35123b762668a271b0c7d57615f622ccccf3e9fe09fa7a86e8c8552",
+      "bytes": 5190
+    },
+    {
+      "path": "TheoremP/D9PairReplay.lean",
+      "sha256": "4133696520f55f5e37e44bed1f04f0b6c364d529fe3e42f2df01ed117f165878",
+      "bytes": 9592
+    },
+    {
+      "path": "TheoremP/D9PartnerTape.lean",
+      "sha256": "552bc92525f57bedb05c75c758481461cb61cebc287a2244c757d295ca528052",
+      "bytes": 6528
+    },
+    {
+      "path": "TheoremP/D9Partners.lean",
+      "sha256": "5b85312cbaf2f4202c3397eecd1fde0cb6e82c63997e9c0481ba7bb52e82c395",
+      "bytes": 6897
+    },
+    {
+      "path": "TheoremP/D9Peel.lean",
+      "sha256": "5f6331a5727748b7bee6ad89155c0e3d849fa96430772c3d51b89d1c87a75b61",
+      "bytes": 6952
+    },
+    {
+      "path": "TheoremP/D9PendingCenters.lean",
+      "sha256": "fb3a09f0b8cd6f6e9fb4be87a7f9d41de9ce0391b166de64601471b5c59b0657",
+      "bytes": 4018
+    },
+    {
+      "path": "TheoremP/D9PendingPaid.lean",
+      "sha256": "91ba2cfc8233ab9644db551c18afdd18570677357afa228ea1979d284c45c368",
+      "bytes": 5110
+    },
+    {
+      "path": "TheoremP/D9PerEdge.lean",
+      "sha256": "4524d876666890673063e801cfd416ef6e64f9dd9a7573dc0a540cc710b381ac",
+      "bytes": 26283
+    },
+    {
+      "path": "TheoremP/D9Policy.lean",
+      "sha256": "7d710caa58d93fe8b192b453f4fbd7d70f88ce87a8759e84de35b260fa89c51a",
+      "bytes": 5091
+    },
+    {
+      "path": "TheoremP/D9Potential.lean",
+      "sha256": "a969650d39fe8e380ca153adf6ba74f57c7c608a5bd52ee4104b6581d05bb678",
+      "bytes": 5853
+    },
+    {
+      "path": "TheoremP/D9PrefixIdem.lean",
+      "sha256": "7c690b902c75b4246374d3d6b208cf55b563a2c5427aeeea4c5ec53c3819c3eb",
+      "bytes": 6373
+    },
+    {
+      "path": "TheoremP/D9QueryLen.lean",
+      "sha256": "a44bf8843c2361d2b02db97cf421ebfd327a46ee94425b5b9bc56e13d41f26f1",
+      "bytes": 7487
+    },
+    {
+      "path": "TheoremP/D9ReadMarks.lean",
+      "sha256": "169404630ad783bd4fa41695c3d0307215c5a87c675bbdec4c3c97873d2ae81c",
+      "bytes": 4547
+    },
+    {
+      "path": "TheoremP/D9ReadResidual.lean",
+      "sha256": "9fb7e1d68364ea25beed963ecd188fc7e35a2f8a9799b9093391fdb2bdc115b7",
+      "bytes": 3643
+    },
+    {
+      "path": "TheoremP/D9Realize.lean",
+      "sha256": "9caecb817dffeb3707752a67d61f94e853400b7c90618d0092b04278a0f306db",
+      "bytes": 59226
+    },
+    {
+      "path": "TheoremP/D9Replay.lean",
+      "sha256": "874dd2e17c0346498cd8c685a38acc25272c9e20116c9dd25cdaf2deb7cdaac7",
+      "bytes": 7520
+    },
+    {
+      "path": "TheoremP/D9ResidualAnswer.lean",
+      "sha256": "26b1a975dbabf01ded7595269518c23feb2ebef430b71f488fb37df490efe93b",
+      "bytes": 3300
+    },
+    {
+      "path": "TheoremP/D9ResidualRoles.lean",
+      "sha256": "e20e3050215bcd4425c925a85540a83d8a11f6ccef7cb11385094e0d8b8f043c",
+      "bytes": 9833
+    },
+    {
+      "path": "TheoremP/D9Restrict.lean",
+      "sha256": "730bf8d133ef24eec2c6f1a24a0a9dfe1679dab16ddfeebe133a41260c287f0a",
+      "bytes": 4599
+    },
+    {
+      "path": "TheoremP/D9RestrictLayer.lean",
+      "sha256": "f40b39a5975b352e220e33e0a819fa029d99b0952924afa6d20206cbca78c5e6",
+      "bytes": 3038
+    },
+    {
+      "path": "TheoremP/D9RoleWord.lean",
+      "sha256": "13a3d301a258f506368a0286c8ee57c990972b6df27a43e54ef5aa269927eda1",
+      "bytes": 5974
+    },
+    {
+      "path": "TheoremP/D9RoleWordCollision.lean",
+      "sha256": "d7285040e4ced4c211ef10ee6cc716dfc7b14566ba23fd7b2503b1715ce71b01",
+      "bytes": 7776
+    },
+    {
+      "path": "TheoremP/D9RootValid.lean",
+      "sha256": "e25ed23fec339f093f4e22f2d86470d6eb12d9d4071b2d45c6d9da60231f275a",
+      "bytes": 7874
+    },
+    {
+      "path": "TheoremP/D9RunFeed.lean",
+      "sha256": "a84323de21bf0ffabbd4a338bca8a255ad89be7bd7d8558cea8c936bd72bb658",
+      "bytes": 4063
+    },
+    {
+      "path": "TheoremP/D9SampleSharp.lean",
+      "sha256": "f278cc4e69fcad4de9d302f490bc47f0976f2fb51f2d2e80897f13b9cadcc5a7",
+      "bytes": 20010
+    },
+    {
+      "path": "TheoremP/D9SatAnswer.lean",
+      "sha256": "4942bf5c05feff47dacb51acba916e110bd5a54a9e14236dcd96b79fb3c1b56b",
+      "bytes": 4961
+    },
+    {
+      "path": "TheoremP/D9SatOrig.lean",
+      "sha256": "5c145059f39f3f92cb371b3a317cbb1632cb1240411d4e3c1a8dec6c574e6b3f",
+      "bytes": 23629
+    },
+    {
+      "path": "TheoremP/D9SatPhi.lean",
+      "sha256": "8a94f1a7867c0011f019e5c73ece4d7e492d6b128650e9bbba55dcf0edec000d",
+      "bytes": 25721
+    },
+    {
+      "path": "TheoremP/D9SatSweep.lean",
+      "sha256": "6f309a34d3f33e1b9fef32a763a245b51a0c4d28793e98784c2ac4fc3d0def34",
+      "bytes": 23578
+    },
+    {
+      "path": "TheoremP/D9SaturationDegree.lean",
+      "sha256": "81c678e566f38362957bc200f9930b5134828531d2db1250dfad239819d55f2d",
+      "bytes": 3717
+    },
+    {
+      "path": "TheoremP/D9ScanOrder.lean",
+      "sha256": "5c5d4a10f6a1296eb9bef36ecc87cafdb0416048e2474b8dc7338d5169b3b160",
+      "bytes": 1939
+    },
+    {
+      "path": "TheoremP/D9Schedule.lean",
+      "sha256": "4ee11ff180340317c0c826291a3a157e92d25de2c18ca98a6ae2c3ee251b7b3f",
+      "bytes": 3582
+    },
+    {
+      "path": "TheoremP/D9ScheduleBits.lean",
+      "sha256": "839ae3adcca426f6226b5ed5998d92aa9c9844f5ca8b1e828163c8250d328746",
+      "bytes": 3155
+    },
+    {
+      "path": "TheoremP/D9ScheduleLift.lean",
+      "sha256": "1fdc11dc7ec80920068ce5287187d52d23818553bbb4e34c75dd0bbb7caa1881",
+      "bytes": 7541
+    },
+    {
+      "path": "TheoremP/D9Script.lean",
+      "sha256": "a8fe4056b17293f58c4a0dfb41c1d003b1903d76f6f8fb18253cd37eec1fd8e7",
+      "bytes": 7889
+    },
+    {
+      "path": "TheoremP/D9Seed.lean",
+      "sha256": "5abd0ffe7418e8e54adbc6b47eb8906801e94f1f5d8cdb67fc25a4c3a3f48138",
+      "bytes": 11811
+    },
+    {
+      "path": "TheoremP/D9SeedChange.lean",
+      "sha256": "a90b850ce7404e627e1c2c9ac495340d3e36a0b08f515be67037d9d3221b2f4e",
+      "bytes": 8662
+    },
+    {
+      "path": "TheoremP/D9SeedGate.lean",
+      "sha256": "7fea3b163fa1d29bc4d559ecb8b5ad1368f1a828acfe74fcb1c1ff4d4f7ffac3",
+      "bytes": 8740
+    },
+    {
+      "path": "TheoremP/D9SignedCut.lean",
+      "sha256": "8fe0e6e9ab499cd972fb4760f461635c8b992e75408938e66a0f93706980b6d7",
+      "bytes": 22615
+    },
+    {
+      "path": "TheoremP/D9Single.lean",
+      "sha256": "aa1173c4660201259172cf331dc9b6a578ebd3495c54e8cfa53b653f318b9580",
+      "bytes": 17716
+    },
+    {
+      "path": "TheoremP/D9Size.lean",
+      "sha256": "252a1a8bb108bf9927ceaef127618b03029f02fbaf99d1ef3fd6e4ff6afa5440",
+      "bytes": 4934
+    },
+    {
+      "path": "TheoremP/D9SlotBound.lean",
+      "sha256": "98f27a3a19b7548513eee40ca8f3f540ea31c8ec0203a157cdcfe0cb4ee28cf4",
+      "bytes": 11347
+    },
+    {
+      "path": "TheoremP/D9SlotPull.lean",
+      "sha256": "37d021a7cc2089fed9617015c95dc5c6bc13282cb586c44c42430b87782e2c6b",
+      "bytes": 20021
+    },
+    {
+      "path": "TheoremP/D9Snap.lean",
+      "sha256": "ccbfd8c1a4c9e711950fea48ea4aecb72e0689dd08e916ff60292facae1ac8fd",
+      "bytes": 8208
+    },
+    {
+      "path": "TheoremP/D9Snapshots.lean",
+      "sha256": "4c8f4543a9b19c4fcf15e19754e5208e7e88c69335ee06cb39f80df26a43d672",
+      "bytes": 13438
+    },
+    {
+      "path": "TheoremP/D9SourceTrace.lean",
+      "sha256": "d3e74de7246d3f1fa8becda0ba9a717f0eefe7ea3488cbea4e3bc6870ae90f8b",
+      "bytes": 13056
+    },
+    {
+      "path": "TheoremP/D9SourceTraceMask.lean",
+      "sha256": "2f5f443814484b6f786921af675b38638650987e7a4f60d15d0f6731482db65a",
+      "bytes": 3098
+    },
+    {
+      "path": "TheoremP/D9SourceTracePending.lean",
+      "sha256": "80ec68e20e34b0ef8f6ce666a6da6161d516ea1d7822c7dbd96f5a92a4dbfe11",
+      "bytes": 4337
+    },
+    {
+      "path": "TheoremP/D9SourceTracePos.lean",
+      "sha256": "dec7667ef199f81e4adea175b2a21fd091831fb30c0f58fdd677e17ac75950fe",
+      "bytes": 5919
+    },
+    {
+      "path": "TheoremP/D9SourceTraceTiming.lean",
+      "sha256": "13df38d3a47202e889857a704571ecea4bd692d0e2f829df92b85407ad786916",
+      "bytes": 3367
+    },
+    {
+      "path": "TheoremP/D9SplitReplay.lean",
+      "sha256": "4f58eb6246a95475870aad0a3bc1d112cf2a57f3d23ff729d987adce4f80fff9",
+      "bytes": 7601
+    },
+    {
+      "path": "TheoremP/D9SplitSlot.lean",
+      "sha256": "d28b1b1bb63f977977cc978df277cebf130078998da16a0999b1f18d75e062e0",
+      "bytes": 9001
+    },
+    {
+      "path": "TheoremP/D9SplitStream.lean",
+      "sha256": "1d8a895d8603c13ed653b4e0a0d1ffc766b5f206dbb15b68b3fc3b6edf83949b",
+      "bytes": 5213
+    },
+    {
+      "path": "TheoremP/D9SplitWord.lean",
+      "sha256": "2fbd8b34787fa9d6b541e1755608249fbcac234fad3acc9140141fdcfb5fcddc",
+      "bytes": 4224
+    },
+    {
+      "path": "TheoremP/D9Stage.lean",
+      "sha256": "b604f6ba1fd60eb12ce5eb16a5470ccf29c90e10708c53f5517fe6f57d7b6121",
+      "bytes": 14970
+    },
+    {
+      "path": "TheoremP/D9StageCount.lean",
+      "sha256": "ae317243f4a010f0be05305cc47d34ec7fc19006d4deb4b7696b5a6d50c7264b",
+      "bytes": 13348
+    },
+    {
+      "path": "TheoremP/D9StageInv.lean",
+      "sha256": "300fb3f73ef5792036432382e6a76fb841ac4400d8be41ea4f8b3a38f6c70967",
+      "bytes": 21456
+    },
+    {
+      "path": "TheoremP/D9StageK.lean",
+      "sha256": "44f3ad20869af43b64eecbaa50a9d087db0e0acad4808e6daad5411c3ebb7eba",
+      "bytes": 14057
+    },
+    {
+      "path": "TheoremP/D9StarCut.lean",
+      "sha256": "9839c2c1441578d7bd985d7b39e86d9e48925fddb3cbd5c32cd3175c4c11533c",
+      "bytes": 12868
+    },
+    {
+      "path": "TheoremP/D9StarSegment.lean",
+      "sha256": "d38c99209d1f8575e8c4d7c6dc683ba5ea730675115a750836e87b3c9eba485c",
+      "bytes": 6969
+    },
+    {
+      "path": "TheoremP/D9Steps.lean",
+      "sha256": "1152c8e6ec54b7bef84060354a4b65c57dd7ab96d68d8c21e63b0571e87b4329",
+      "bytes": 9247
+    },
+    {
+      "path": "TheoremP/D9StepsF.lean",
+      "sha256": "9ee711bb986eb93df50f4bcba1f6634779007b775aeefac5d165ef585e76882b",
+      "bytes": 12075
+    },
+    {
+      "path": "TheoremP/D9StepsFict.lean",
+      "sha256": "75fe6a289276f317eb156562fc086713743f6cc2a44135f8c7da0123349b5d1d",
+      "bytes": 4430
+    },
+    {
+      "path": "TheoremP/D9SupportFam.lean",
+      "sha256": "4c85684646d03ea224411253a59d8f58a96b8b3569fa7ff0c216224c550ef06a",
+      "bytes": 9053
+    },
+    {
+      "path": "TheoremP/D9SupportImage.lean",
+      "sha256": "026e693791c82e07aa7755c5a4af704f64c3f315036b26188a91776fcb5d9b1c",
+      "bytes": 4101
+    },
+    {
+      "path": "TheoremP/D9SupportKill.lean",
+      "sha256": "a24b00cc6eaf8b49e153e3ebeb92766c53912f4f63232e3deba7a601c5f517f5",
+      "bytes": 2725
+    },
+    {
+      "path": "TheoremP/D9SupportList.lean",
+      "sha256": "f531d01b2bf369b7bfae5dd5c6d2309cc8e9dcd2e9b592e990d251498d39d411",
+      "bytes": 8131
+    },
+    {
+      "path": "TheoremP/D9SweepSlots.lean",
+      "sha256": "d8d88f1ebfe39c13c4c9302809996fa7779ba5803a87278a0d2f879a1782effb",
+      "bytes": 19227
+    },
+    {
+      "path": "TheoremP/D9SweepWords.lean",
+      "sha256": "4ecec5bf5c437a39dbd1cc97decda4995d261769d4a23fa97e2f537df7377317",
+      "bytes": 4148
+    },
+    {
+      "path": "TheoremP/D9TagZero.lean",
+      "sha256": "62e31316953f856d0709f10ed568b4a0e467728168a9feb5e153ddb7d61eb1b5",
+      "bytes": 4511
+    },
+    {
+      "path": "TheoremP/D9Tails.lean",
+      "sha256": "46ad2c2c2cb2c228658a1c02db4175223a5cbe9793e3a5183ebe3dd195cae78c",
+      "bytes": 11782
+    },
+    {
+      "path": "TheoremP/D9TapeRange.lean",
+      "sha256": "f59e7478576db3d5f54b4e345932533815b242d9add7fcf419ccb8b487ab4c31",
+      "bytes": 3231
+    },
+    {
+      "path": "TheoremP/D9Tot.lean",
+      "sha256": "7b215a3af8719a2dd7a2002fa8a770a69f1aaeb9e3b4dd4c44ba493ae0766da3",
+      "bytes": 6093
+    },
+    {
+      "path": "TheoremP/D9TotSplit.lean",
+      "sha256": "6e4b35569d8385c684ddadcfe32d449f70036b7154c322cada6bc8682a7f70d3",
+      "bytes": 9404
+    },
+    {
+      "path": "TheoremP/D9TreeFact.lean",
+      "sha256": "684ac6c370af9645deb4b6f57c1f3c9a073a6fd56fc889efcd1242dd979acbf0",
+      "bytes": 36541
+    },
+    {
+      "path": "TheoremP/D9TreeMax.lean",
+      "sha256": "8ec0584c33fb21d1624299048804228d0dfaf30a7adaaddaf0109f60d2099d7f",
+      "bytes": 14696
+    },
+    {
+      "path": "TheoremP/D9TreeOrder.lean",
+      "sha256": "0c6759b745b3f2d2050f7af254d5c55a8b862f4450b420f241a652352dbf31db",
+      "bytes": 9707
+    },
+    {
+      "path": "TheoremP/D9TreeSide.lean",
+      "sha256": "659016e06d7cd8582caf8703840a27b1ad7dd65777d054db2328dbe6f9f23c27",
+      "bytes": 5449
+    },
+    {
+      "path": "TheoremP/D9TreeUnion.lean",
+      "sha256": "eef951dc102767f0f65dbf62036f3b768b56b6941756feb49e7eea0c43d1eeac",
+      "bytes": 11916
+    },
+    {
+      "path": "TheoremP/D9Trunc.lean",
+      "sha256": "cd6f80c901c4236ad67ba609c91ad8287d1f740c6b57e815f49c54f0db4ce2f3",
+      "bytes": 24060
+    },
+    {
+      "path": "TheoremP/D9TwoFam.lean",
+      "sha256": "9c1890773e8b73e52129e5e218a2426f9816683f8e6c491b6e3973c919eb3589",
+      "bytes": 16927
+    },
+    {
+      "path": "TheoremP/D9USum.lean",
+      "sha256": "b6feb03a28d919d76be23a9e6adec34668244318be74df8b6a1b57cfff6f68ba",
+      "bytes": 9071
+    },
+    {
+      "path": "TheoremP/D9USumOut.lean",
+      "sha256": "637fe167ea4f748a41d1c10306ada30e51913b6ef090ddeb343519443176a00d",
+      "bytes": 12121
+    },
+    {
+      "path": "TheoremP/D9Unhit.lean",
+      "sha256": "e35fc795435f701a1f7895520cf7260f817ff5b0d746c13b35f8ef198996a7a9",
+      "bytes": 5475
+    },
+    {
+      "path": "TheoremP/D9Uninserted.lean",
+      "sha256": "86c191394b9e6b722b18a3a0814c2c889674195a5e0ef58963327deecb0abdcf",
+      "bytes": 6313
+    },
+    {
+      "path": "TheoremP/D9Union.lean",
+      "sha256": "b908bac91403b745dbd0ae02418111f2cd06a872da8387e9c1f61bd20c4bdf8a",
+      "bytes": 8121
+    },
+    {
+      "path": "TheoremP/D9UnionStage.lean",
+      "sha256": "2dd27c4b435aa93cf2d81f9b89d9e044e1f0ce2ae06b40ab8adaf0c5a1c4da5a",
+      "bytes": 11360
+    },
+    {
+      "path": "TheoremP/D9UnionState.lean",
+      "sha256": "97aaf356700e1f5b5ae8257e6444b291f64b58b325b6014299ba3343cf1533f1",
+      "bytes": 9139
+    },
+    {
+      "path": "TheoremP/D9Up.lean",
+      "sha256": "24fbdeb786ddfff5fcf155c6096f0d11328bc62fb0c096287678a5e224dd47c7",
+      "bytes": 8867
+    },
+    {
+      "path": "TheoremP/D9Valid.lean",
+      "sha256": "5329e7b4147b0fc66192ac83c7099d62fc35569d331752d7114d2b7e3fba69a3",
+      "bytes": 2925
+    },
+    {
+      "path": "TheoremP/D9WitnessPeel.lean",
+      "sha256": "3b05f435ddbbf2d45eb64fadf3ea07ed30ed3197870e3d8cdba741378213ac72",
+      "bytes": 7052
+    },
+    {
+      "path": "TheoremP/D9WordIdx.lean",
+      "sha256": "978b236f48f4b823020235f6fc9351be1ca7048bc4ee7c76b00308e10770435a",
+      "bytes": 13270
+    },
+    {
+      "path": "TheoremP/D9Words.lean",
+      "sha256": "09c2bca17d3cda007acd1b990f57128f2544cd9a0671ff306e3f4ab8839ca96c",
+      "bytes": 7361
+    },
+    {
+      "path": "TheoremP/D9WordsCount.lean",
+      "sha256": "1b863d7fde903e2fa0babc5e2c1bc8e21c52540612bb5401c01206b1524e863c",
+      "bytes": 12054
+    },
+    {
+      "path": "TheoremP/D9WordsX.lean",
+      "sha256": "d154cf1ce8d86d88e7a3672cc1fdc55c591b262981a424b72d1bda46c61cc32b",
+      "bytes": 5362
+    },
+    {
+      "path": "TheoremP/DetBlock.lean",
+      "sha256": "9852a374db94d0a58f62a2f704c6b3a8de97559a70584ccf07394d7a2f969e1c",
+      "bytes": 12459
+    },
+    {
+      "path": "TheoremP/EvalAlgebra.lean",
+      "sha256": "f3d7d9332f640871c2d12f011ecaed1e96eeba43904d26bbf4a76d445786529a",
+      "bytes": 12242
+    },
+    {
+      "path": "TheoremP/EvalNumbers.lean",
+      "sha256": "4c7f7bb6e61e157106e9849ea102e246b44fc6f875fd14475deedeae55686403",
+      "bytes": 9446
+    },
+    {
+      "path": "TheoremP/Evaluation.lean",
+      "sha256": "e8a9c7091e901372e0fdf77e7ac30e5c8ee78e97842c25109e15b4ad0941133e",
+      "bytes": 23964
+    },
+    {
+      "path": "TheoremP/ExpanderPHP.lean",
+      "sha256": "25db7697ff69cbda0ba1012e66c40aec41ffe3ad41277cc1a375bd977dc87633",
+      "bytes": 15275
+    },
+    {
+      "path": "TheoremP/FirstMatching.lean",
+      "sha256": "6a2cc9adb3bac4e3fc3e6a1bff4526097da6f67feb81d0a89cbc698737c88645",
+      "bytes": 3221
+    },
+    {
+      "path": "TheoremP/Functional.lean",
+      "sha256": "d6be7883be26e97a2f66e7f76a32afd8cdedc7d42d0a0475b770b86cba8697c4",
+      "bytes": 29670
+    },
+    {
+      "path": "TheoremP/GradedAssignment.lean",
+      "sha256": "efc4d0059d60bf52790923e6db69b37ac985eeca388b61ef828196a0f3f47f78",
+      "bytes": 1081
+    },
+    {
+      "path": "TheoremP/GradedBit.lean",
+      "sha256": "0f3d2377bd7b561616a3d92e8638e3dc88c5f0ee1cb95a6e23a8d980e6a209f0",
+      "bytes": 6746
+    },
+    {
+      "path": "TheoremP/GradedBoard.lean",
+      "sha256": "bfd888e1f94b13d58728fdbfa749af328398d0e8e0717590bf26abdf9bbf7ece",
+      "bytes": 11614
+    },
+    {
+      "path": "TheoremP/GradedBooleanise.lean",
+      "sha256": "323f5f9804ea62794a526482175e58f2aa784e11338212cdee1a7a560e351b6a",
+      "bytes": 3255
+    },
+    {
+      "path": "TheoremP/GradedCodes.lean",
+      "sha256": "d8a60e4d7e77fd545b1a82e42592c2f55d7ba7993c867b332ef104155744ced4",
+      "bytes": 10462
+    },
+    {
+      "path": "TheoremP/GradedCompress.lean",
+      "sha256": "91778c285ee7ea231c98b1b786056b70a1eb9f83ce341edc359e2f3c748c92ac",
+      "bytes": 3516
+    },
+    {
+      "path": "TheoremP/GradedData.lean",
+      "sha256": "2d66303f128b274d3808d8a552f4f95de289132e160edcb49373f730cd27462e",
+      "bytes": 2483
+    },
+    {
+      "path": "TheoremP/GradedExtensions.lean",
+      "sha256": "29117679b3cc20bb2ccfcc07aceba57a08da1da59245f20512b12d02744a7929",
+      "bytes": 3569
+    },
+    {
+      "path": "TheoremP/GradedFactorLower.lean",
+      "sha256": "7b7200ae00215bcd50e5dd738b2c0403ae63905807f6e9d3232fbe03b389cd51",
+      "bytes": 1080
+    },
+    {
+      "path": "TheoremP/GradedGates.lean",
+      "sha256": "714160be982fee820c85e6fff342093c9f27fedf359cde16f58245280490531e",
+      "bytes": 7442
+    },
+    {
+      "path": "TheoremP/GradedHeadroomCost.lean",
+      "sha256": "7eb0081c354f894c8cc446c8d1b270c363e177913341404e31cec2e02da96a01",
+      "bytes": 1643
+    },
+    {
+      "path": "TheoremP/GradedInversion.lean",
+      "sha256": "fc7b56cf4e1210d784d659b0457ab2994b734d8ee451170f470ce68eb6a020a8",
+      "bytes": 6047
+    },
+    {
+      "path": "TheoremP/GradedLogic.lean",
+      "sha256": "b56f37f223813a5039323818bd1b9ebc7a46fe9f5f4f7ffdfe3bf70af1fca11a",
+      "bytes": 5311
+    },
+    {
+      "path": "TheoremP/GradedMain.lean",
+      "sha256": "f9703f6c96ead3a9ee25305ef460510eb49f680c991f13f3429db4d1b8a46b4d",
+      "bytes": 5170
+    },
+    {
+      "path": "TheoremP/GradedMax.lean",
+      "sha256": "cb8167210d6bcad277a6cc48fc531a6e6a56544b5c090667d52c1dee64d93f40",
+      "bytes": 3785
+    },
+    {
+      "path": "TheoremP/GradedMod.lean",
+      "sha256": "9be87c00f34df1034e4a8e2d5a1864e1a22da9f64b708a551b17716e91495c67",
+      "bytes": 6920
+    },
+    {
+      "path": "TheoremP/GradedParameters.lean",
+      "sha256": "e345e60cd9e71f25063d3918031ae7d1d1a88533a59971a3b68d44da3e23244a",
+      "bytes": 10299
+    },
+    {
+      "path": "TheoremP/GradedPick.lean",
+      "sha256": "7fc3777b3d595ca893ab03afe48a79caad51d6f7a2148dd53d9d07ed78445860",
+      "bytes": 6711
+    },
+    {
+      "path": "TheoremP/GradedResults.lean",
+      "sha256": "b9b7e28c647b417c58dc107e292e5bbe5151fe8d2c61f3c8f4878a968a82acd0",
+      "bytes": 2923
+    },
+    {
+      "path": "TheoremP/GradedScale.lean",
+      "sha256": "3ea51ba42986a5856ae294428f96b1fff1e9ee28cb6e6b6ac572cc21ccd4bf91",
+      "bytes": 5542
+    },
+    {
+      "path": "TheoremP/GradedSelect.lean",
+      "sha256": "ffe1d1fe99b06ba158c8557b35768bb00c21aa821e9838f5fe69316c9f266193",
+      "bytes": 3881
+    },
+    {
+      "path": "TheoremP/GradedShrink.lean",
+      "sha256": "3422bcfe64bd59c3d2d56ca1085ae8a47794ff0b36fb37809c4dcd3075ea638b",
+      "bytes": 4380
+    },
+    {
+      "path": "TheoremP/GradedSignedSum.lean",
+      "sha256": "7955deb97a85005cdc479c5eda9e6c0d5114aee0c63ee678068f9e39e34696a7",
+      "bytes": 3085
+    },
+    {
+      "path": "TheoremP/GradedSurplus.lean",
+      "sha256": "21aabeb97562dfdabf7fb3d1b761fbc12f44aaae3815132c8b1ade67fda0a910",
+      "bytes": 5338
+    },
+    {
+      "path": "TheoremP/GradedSystem.lean",
+      "sha256": "1e04f060f7c004bc177f9281e3a09cb1d5bd365027bd3cc601b873da894a0469",
+      "bytes": 1682
+    },
+    {
+      "path": "TheoremP/GradedTerminal.lean",
+      "sha256": "89ab330505eccfec26d7c7284796d1f3d23e3411406c637f07ee66e016c209ae",
+      "bytes": 3620
+    },
+    {
+      "path": "TheoremP/GradedUnionLaw.lean",
+      "sha256": "b8b559bef9a2c8616cd809b1bfc569394df659da9b31e9190e5bfb42baafa509",
+      "bytes": 10957
+    },
+    {
+      "path": "TheoremP/GradedWindow.lean",
+      "sha256": "2e1191f8228a39e5848f4f16004b0af5368c71f0e10b64a78a200777f9044e9d",
+      "bytes": 1026
+    },
+    {
+      "path": "TheoremP/GradedWitness.lean",
+      "sha256": "ec411f22710f007e534cb5faa20b8a96d67271b5d882ec108cbe82afb02b90ea",
+      "bytes": 3815
+    },
+    {
+      "path": "TheoremP/GradedZero.lean",
+      "sha256": "475084d8124e87b51ea3578c193eef43e7c9c9bd376fef28f83ad8b778d1a18e",
+      "bytes": 3890
+    },
+    {
+      "path": "TheoremP/GraphPHP.lean",
+      "sha256": "ecfd8b9b6681c51390baab1dbd25e9f10e1d109bcd4c030bc0d469f0c6b46d71",
+      "bytes": 18928
+    },
+    {
+      "path": "TheoremP/Layers.lean",
+      "sha256": "1d03083bfe0ec218bf6fb22fe0a06166b36a19ae16212945425c2d431715fb76",
+      "bytes": 5991
+    },
+    {
+      "path": "TheoremP/LightAdditive.lean",
+      "sha256": "2ec2c6b859c8fbd94119ca6b3a630edca9f549f60f17a1bb6e69ba6565bb889a",
+      "bytes": 9096
+    },
+    {
+      "path": "TheoremP/LightBoard.lean",
+      "sha256": "eef87df9df45ee5505a338235187455e36888357b76b125485180de55cec9056",
+      "bytes": 4819
+    },
+    {
+      "path": "TheoremP/LightFirst.lean",
+      "sha256": "70f1d98314f2d6754516ffb8cc5819594ac6989bbf4244e4ba2cc71ed1387cd1",
+      "bytes": 7338
+    },
+    {
+      "path": "TheoremP/LightHeavy.lean",
+      "sha256": "6fa9baf287c9b9eb6e9e1fa921cd24386a23f87be7af0e4b8c2742ff83fad390",
+      "bytes": 4729
+    },
+    {
+      "path": "TheoremP/LightNested.lean",
+      "sha256": "b58c58bf6d63fad189cec6b85f4150a5c8abd71fd6fba29af6807c7b4ca2a79a",
+      "bytes": 6043
+    },
+    {
+      "path": "TheoremP/LightPiece.lean",
+      "sha256": "45bb567c542cf02170902eca8f93ac0372b6fed42742de4ebd3dd38b675225bc",
+      "bytes": 4408
+    },
+    {
+      "path": "TheoremP/LightProb.lean",
+      "sha256": "35293608b8517c3998171483f763a8bfd789356dce2aace627996f4e6067fff2",
+      "bytes": 3423
+    },
+    {
+      "path": "TheoremP/LightSampling.lean",
+      "sha256": "bda3761b71135f29855104ff02def38543229580cece2738f1e04e586f83aa00",
+      "bytes": 10368
+    },
+    {
+      "path": "TheoremP/LightSaving.lean",
+      "sha256": "febf491d645235f05e861fdbb2c855db38a97530bfec155ab573c0d03fac5400",
+      "bytes": 5609
+    },
+    {
+      "path": "TheoremP/LightScale.lean",
+      "sha256": "2249d7432512b167cfe79ad181493185da0564a5ee714b024420bef19644b649",
+      "bytes": 5610
+    },
+    {
+      "path": "TheoremP/LightSelection.lean",
+      "sha256": "dcdc09f1c1e5dde2701381f7aa2384811565a9d9dc0c48ef0884e408c1b9b764",
+      "bytes": 5559
+    },
+    {
+      "path": "TheoremP/LocalBudget.lean",
+      "sha256": "a5a2acbda0c1612cb0fb2d89a964fa67bd71c446ad2da25ca7107f02824ef8a6",
+      "bytes": 4803
+    },
+    {
+      "path": "TheoremP/LocalComplete.lean",
+      "sha256": "253bdcc65e87dffce90717dfe6f29257965ee8944b301e1bd2d090f0c35752d8",
+      "bytes": 8389
+    },
+    {
+      "path": "TheoremP/LocalGate.lean",
+      "sha256": "3b9af43f00eda66dca5790471152a1ad57cc0f5152c55071548cc7e3e415b9b0",
+      "bytes": 15394
+    },
+    {
+      "path": "TheoremP/LocalJoin.lean",
+      "sha256": "b451bc932cef9a17949cb4eb53688742bdd4784c30fe848ae2ce63c9f583daa2",
+      "bytes": 4542
+    },
+    {
+      "path": "TheoremP/LocalScale.lean",
+      "sha256": "5ac1533b61b3cb3b592680283e5125e3ea1aaa6a74ce9e46d5c2f5f37ff9a32b",
+      "bytes": 2380
+    },
+    {
+      "path": "TheoremP/Main.lean",
+      "sha256": "fddb787951196b790dc52a2ed37eb43b260726bc118a593f13b95808f671fa07",
+      "bytes": 1242
+    },
+    {
+      "path": "TheoremP/Matching.lean",
+      "sha256": "c8234dfb8d83228c23c9e191236f14819da297df8b014bce62c36fe42bbb3ae5",
+      "bytes": 8746
+    },
+    {
+      "path": "TheoremP/MobiusBottom.lean",
+      "sha256": "263f0abe6067507ebba94345d4170bfd1c17a34ec859da68d740654dedd85d19",
+      "bytes": 2950
+    },
+    {
+      "path": "TheoremP/MobiusCore.lean",
+      "sha256": "7cabf810328e63d12b3740f7f3ed3462635033def8670d3ed07240b450f45936",
+      "bytes": 4356
+    },
+    {
+      "path": "TheoremP/MobiusDNF.lean",
+      "sha256": "e33c5276d88b97fc1e484f31c0bff6cbca4a9258044cbb12103fac2aad7b19e5",
+      "bytes": 4396
+    },
+    {
+      "path": "TheoremP/MobiusForbidden.lean",
+      "sha256": "61dd351314cc98a8eed06f5829f42bc16c6056630dfc2d11941aea7d53aa8d0b",
+      "bytes": 5483
+    },
+    {
+      "path": "TheoremP/MobiusLiteral.lean",
+      "sha256": "5fffaf46265c5c58da4bcff30a32ed7897a99caf42d13f46bcd8844dac19189f",
+      "bytes": 4195
+    },
+    {
+      "path": "TheoremP/MobiusPrefix.lean",
+      "sha256": "63b7f973006de3a83f705d0ed18bb32862edc7ba19d7d233bf6bdb9bb038192f",
+      "bytes": 5327
+    },
+    {
+      "path": "TheoremP/MobiusRestriction.lean",
+      "sha256": "4d44052e50f64b087469ea175aa9a649fa6afe99aa38155aa29bca8cd5594511",
+      "bytes": 5076
+    },
+    {
+      "path": "TheoremP/MobiusSelectors.lean",
+      "sha256": "21cd24d7db51a43a0d0e7e58bee49568a7d65ba0d4c98a4de7a992111954c7bc",
+      "bytes": 5502
+    },
+    {
+      "path": "TheoremP/MobiusStars.lean",
+      "sha256": "4435b0205a2b9d3515737d1427a8e65c2c1593dfc7539080259f1ad8c04dcab2",
+      "bytes": 4862
+    },
+    {
+      "path": "TheoremP/MobiusSupport.lean",
+      "sha256": "c574b139c30b6ea92739aff7392673290a35e256b71077a40fcf1b6ba3ff798b",
+      "bytes": 4111
+    },
+    {
+      "path": "TheoremP/MobiusTransfer.lean",
+      "sha256": "37ef7ccf68672c9ea4a98b5609459176c71c6d7757d654a9daabff8a55a225d1",
+      "bytes": 4002
+    },
+    {
+      "path": "TheoremP/MobiusTrunc.lean",
+      "sha256": "b758b74056718e6786501b6aff14e0571c059f8f27f1d9d2084e7938274fd456",
+      "bytes": 2855
+    },
+    {
+      "path": "TheoremP/NetBottom.lean",
+      "sha256": "312a1e7c42ee13f3f21a22394f8d72f0ef17aa0fb2770e0fcd9217901176a273",
+      "bytes": 5956
+    },
+    {
+      "path": "TheoremP/NetBound.lean",
+      "sha256": "fd2eb93d271519aa116fa533abecdca730f6ae7e6d50c008020f7f7d18545ddc",
+      "bytes": 3509
+    },
+    {
+      "path": "TheoremP/NetConstants.lean",
+      "sha256": "22e16bde1bd58794a7e6f2a5c160899861148cf959037c082163846dfe1c2b81",
+      "bytes": 6668
+    },
+    {
+      "path": "TheoremP/NetDegree.lean",
+      "sha256": "1393435004e521bd891ab02b7f316394df6f274e4a4fc8c5ced0c2eddd6a29a2",
+      "bytes": 4096
+    },
+    {
+      "path": "TheoremP/NetFunctional.lean",
+      "sha256": "26a9d4eacd1e12d29c736252cf07ff37412571a0f91dec6a2969ef4ef944c3d3",
+      "bytes": 1417
+    },
+    {
+      "path": "TheoremP/NetJoin.lean",
+      "sha256": "2c6ecbcc5e250ad8e10c4c2a37ed659a0d069c01aa6986288f9312441c5a66b2",
+      "bytes": 4653
+    },
+    {
+      "path": "TheoremP/NetLow.lean",
+      "sha256": "6df3ee8398f381d94781f97cfa6ee565d433adc4664a2b37655ea945a1cabcb4",
+      "bytes": 4036
+    },
+    {
+      "path": "TheoremP/NetNames.lean",
+      "sha256": "869a05f37691fb5c37ffe97f293ea16379bc0a07afd49e5d259a55b03571a575",
+      "bytes": 4671
+    },
+    {
+      "path": "TheoremP/NetPHP.lean",
+      "sha256": "db8c5e285cb6660db2020cf3484ca7d844b5226d49ee85fae8b7558108136e31",
+      "bytes": 3320
+    },
+    {
+      "path": "TheoremP/NetPad.lean",
+      "sha256": "e9fc2fcb32f28613e8919f4e717cc9787f380539ec0920854d8c18a5063577cb",
+      "bytes": 4852
+    },
+    {
+      "path": "TheoremP/NetRealize.lean",
+      "sha256": "f89e7733a25acfec07b3d1fe97a6ce8f74e2bc62ce42ee4e2f583d3700fa64c0",
+      "bytes": 2181
+    },
+    {
+      "path": "TheoremP/NetScript.lean",
+      "sha256": "fb7074327967ac059525ee9bfe9fa72851d9adb32968bdcaf1b4f234be46f8b6",
+      "bytes": 3557
+    },
+    {
+      "path": "TheoremP/NetSigned.lean",
+      "sha256": "b0757f15bf9daf0f84c4c0f537ca362ff867e4933696be0651f19858120c1e31",
+      "bytes": 4393
+    },
+    {
+      "path": "TheoremP/NetSplit.lean",
+      "sha256": "0db1149ba05aa15917cd1233a2eef3cc92c47401fa38eec640d9a67ef3a9949b",
+      "bytes": 4218
+    },
+    {
+      "path": "TheoremP/NetTiles.lean",
+      "sha256": "7b5e6b531b35eef8fe36803a598243c3c1f551aa0aae9a22597cdb4348a9c460",
+      "bytes": 4817
+    },
+    {
+      "path": "TheoremP/OntoEval.lean",
+      "sha256": "e86ac04e3f87bcde809ba0c884331e5803d9abc69f96aaaafc8f8406def23e11",
+      "bytes": 28942
+    },
+    {
+      "path": "TheoremP/PHP.lean",
+      "sha256": "5009b19fc87b90f51a07bbfad42369259d0fe8a916253703a837102876d02dc8",
+      "bytes": 1639
+    },
+    {
+      "path": "TheoremP/PhpSize.lean",
+      "sha256": "c45eadfd6df57720d4d550b6009f42fda84f373eedd6e93cdda5f24a762474c3",
+      "bytes": 4724
+    },
+    {
+      "path": "TheoremP/PhpSizeLimit.lean",
+      "sha256": "a612466f721f9133cc625159f706c98980e878a7518fda68c1317bf61c8c565c",
+      "bytes": 11045
+    },
+    {
+      "path": "TheoremP/PhpSizeOne.lean",
+      "sha256": "5cdc759a0bd098b1b921b46b51beca3f89b0006cd2cbd2d1dfcdfb8867142f5e",
+      "bytes": 2932
+    },
+    {
+      "path": "TheoremP/Pigeonhole6d9.lean",
+      "sha256": "c329f53d125ed377eaec084f7faf5fd3c4abcc5226a306f4d572aad0aa8207b5",
+      "bytes": 3409
+    },
+    {
+      "path": "TheoremP/PrimeAbsorption.lean",
+      "sha256": "d1749b6478e68b1b9df312ebc00e77d49995106224cddeb0b2d0c51cb6bc7dbc",
+      "bytes": 7135
+    },
+    {
+      "path": "TheoremP/PrimeBranching.lean",
+      "sha256": "825b094bd72c2d62b750b21ed1a247607219f53e63373406799909c607080ddf",
+      "bytes": 5372
+    },
+    {
+      "path": "TheoremP/PrimeCorollaries.lean",
+      "sha256": "e59e87056a57994b6fb3dd94d59b33b1cbb3930447e723011a13dff183e5c7ba",
+      "bytes": 6941
+    },
+    {
+      "path": "TheoremP/PrimeEstimate.lean",
+      "sha256": "7d36bfcb85526c324cc839be53b8c910da36ee6aa212f843b8a8559b9c6a38c1",
+      "bytes": 1660
+    },
+    {
+      "path": "TheoremP/PrimeExplicit.lean",
+      "sha256": "f642344c73ba177c103f67a0c040c8f2e53b735af274b20cb6034a2b6286caa9",
+      "bytes": 4926
+    },
+    {
+      "path": "TheoremP/PrimeGap.lean",
+      "sha256": "714ecd7621e9236f5567271963f47b311c98877695cf8e42e7d2132cba27631e",
+      "bytes": 5513
+    },
+    {
+      "path": "TheoremP/PrimeGrowth.lean",
+      "sha256": "7e6d2d9aeef2e273b9f7625cbb7288b5144fa4e0529147ee046c71aa1e804717",
+      "bytes": 3608
+    },
+    {
+      "path": "TheoremP/PrimeInterface.lean",
+      "sha256": "8f09ea3762b38d5292fbb3e7cd2dde1be367fe41a2087bcb3c26da01fc19e7de",
+      "bytes": 711
+    },
+    {
+      "path": "TheoremP/PrimeLaguerre.lean",
+      "sha256": "326a4855d1179634d980603bae18c0d68a57e12f0559aaec984dc144218f883c",
+      "bytes": 10868
+    },
+    {
+      "path": "TheoremP/PrimeLoss.lean",
+      "sha256": "6c9232d210abd11996ef4838cc12c8b2b4890047047672da0b4655e117348d7a",
+      "bytes": 8415
+    },
+    {
+      "path": "TheoremP/PrimePairs.lean",
+      "sha256": "86073efe6d9ecb63c18a9c86eb2db8c29e78033d982ee879487b837982e915ce",
+      "bytes": 7129
+    },
+    {
+      "path": "TheoremP/PrimeParameters.lean",
+      "sha256": "d3939a1058ff681caa22864ba7c48f33b2cb08aef1e97811198d521206a42d41",
+      "bytes": 8339
+    },
+    {
+      "path": "TheoremP/PrimeShift.lean",
+      "sha256": "44a446218a67f9cf30a79cd72941322fd047510431d0483b7de2641b67f95c7e",
+      "bytes": 5659
+    },
+    {
+      "path": "TheoremP/PrimeSimpleFactor.lean",
+      "sha256": "b78ac695b8203445282870f2ab00872eb1ba37bdfbe3ce4b5d98d7dbf946f9dc",
+      "bytes": 2226
+    },
+    {
+      "path": "TheoremP/PrimeUnconditional.lean",
+      "sha256": "5e91fe12965a585f9bf40d3b5ddef4c8d4f3cc64a3921b9aa128621b5ab9b650",
+      "bytes": 573
+    },
+    {
+      "path": "TheoremP/PropW.lean",
+      "sha256": "55d228b58d957b711adf0800cc0a4deda4d5153c3e1d2b9e45162c4d57ac6a4a",
+      "bytes": 1112
+    },
+    {
+      "path": "TheoremP/RSK.lean",
+      "sha256": "272afdaa3b4208321fd935d3c43d837ab2fd3a0e5b2676e627db15a578b8be5e",
+      "bytes": 37995
+    },
+    {
+      "path": "TheoremP/RankRk.lean",
+      "sha256": "5533fcde82d866970c2f8382bf9f3108a0ce8f8ac8c5121baec16d30292be40a",
+      "bytes": 18359
+    },
+    {
+      "path": "TheoremP/SamplingAll.lean",
+      "sha256": "8fd00ba5ed2686011e3af4f6c693df924d7ee53a2bee77f7c3b3fe917ae84533",
+      "bytes": 7284
+    },
+    {
+      "path": "TheoremP/SamplingAt.lean",
+      "sha256": "35493088bfb571bec22d5305c5a05def174c8074e2047984b697fa4cef87381c",
+      "bytes": 15495
+    },
+    {
+      "path": "TheoremP/SamplingClasses.lean",
+      "sha256": "47074ff12b6c16c15ee3bb3869e7f924afc08d0031fde72a94fe8c66445b3bcf",
+      "bytes": 18490
+    },
+    {
+      "path": "TheoremP/SamplingColumns.lean",
+      "sha256": "459a048a4ddd15f050547f230d21da61381f9097c9a8e68048c6e82bf3240a7c",
+      "bytes": 5650
+    },
+    {
+      "path": "TheoremP/SamplingFour.lean",
+      "sha256": "776adaa4e0376e9a774b75ace26269d9057aa8094bd65e3464c56eb46618264d",
+      "bytes": 9248
+    },
+    {
+      "path": "TheoremP/SamplingTransfer.lean",
+      "sha256": "de63e1eccdb0a242b27980d1521c1402c9300f4a5a960f6214ad6df0e4207684",
+      "bytes": 7635
+    },
+    {
+      "path": "TheoremP/ScoreSC.lean",
+      "sha256": "db4a4adc1ab12f472cc4e8d7daf17e2a4d87c1e760ee7c05a8bba8271b92f97d",
+      "bytes": 21254
+    },
+    {
+      "path": "TheoremP/Section.lean",
+      "sha256": "b457f8f084ab5bf9a3e4410d1d4b1aba3420e938020b00fb2aefbac5fbb06708",
+      "bytes": 7715
+    },
+    {
+      "path": "TheoremP/SignedSum.lean",
+      "sha256": "4543b895a78be7336d48de0cc00ad6e0c33ce409d0a24184e6a811413cdba560",
+      "bytes": 3909
+    },
+    {
+      "path": "TheoremP/StdPairCount.lean",
+      "sha256": "d17b7ff55ae2cc66f9088afdd5b48ec384908967bb58b6ca3282cbf77a61c3f1",
+      "bytes": 6647
+    },
+    {
+      "path": "TheoremP/SubsetInversion.lean",
+      "sha256": "2588015b4ab381c9b3e0e54b41b1a7f948361418031364252d6071e8d11e0ade",
+      "bytes": 10546
+    },
+    {
+      "path": "TheoremP/Substitution.lean",
+      "sha256": "406d6c219b96adbb76577bc6113df652c8194c3fdbfb132378ed2781e532cc52",
+      "bytes": 19462
+    },
+    {
+      "path": "TheoremP/SwitchBound.lean",
+      "sha256": "67740148a6dfb57ce6662c4ef8d0784fd00252215046d96c67e81fbab9187ecb",
+      "bytes": 4335
+    },
+    {
+      "path": "TheoremP/SwitchCode.lean",
+      "sha256": "8df76272cedcfe4ee02c159389dafae193aa841bcbe7e9e512358520b2ebccfd",
+      "bytes": 8160
+    },
+    {
+      "path": "TheoremP/SwitchCodeCount.lean",
+      "sha256": "d0c562dd572b6a3fced71449efb438baef39ad6ecc31a54343156142db037c8d",
+      "bytes": 2588
+    },
+    {
+      "path": "TheoremP/SwitchCore.lean",
+      "sha256": "31cc9ec7c029f97fbb75c51ad1e1dffc35a70e91e614d548eafdf997279d887b",
+      "bytes": 5923
+    },
+    {
+      "path": "TheoremP/SwitchCount.lean",
+      "sha256": "c95d209866dc007989fcc859609079807b3e91058140497ab16fd96e596c9a15",
+      "bytes": 7190
+    },
+    {
+      "path": "TheoremP/SwitchMatching.lean",
+      "sha256": "681b337ac86ac67d2ae91cd0310b2766eb671f339ef956908b4f5b3fa8ebc539",
+      "bytes": 7279
+    },
+    {
+      "path": "TheoremP/SwitchTrace.lean",
+      "sha256": "1b965833efcde638a267317d0efe5312763988610171996a02ca7a3182e99d4a",
+      "bytes": 9686
+    },
+    {
+      "path": "TheoremP/Tableau.lean",
+      "sha256": "1fa3418280b5f0b2fee69d1141ac20aac7a9ff489310e5ae1797cbbc4cbd6e92",
+      "bytes": 28615
+    },
+    {
+      "path": "TheoremP/TailAverage.lean",
+      "sha256": "ac66b17314cff5dde9bd0f201c18eb34ab10090897f908e523ff05237e167413",
+      "bytes": 2092
+    },
+    {
+      "path": "TheoremP/TailBoard.lean",
+      "sha256": "3840c90b72ac31276b17c87eb33bca7c7c76aa8388358d1d150a9804c34782dd",
+      "bytes": 6069
+    },
+    {
+      "path": "TheoremP/TailCaps.lean",
+      "sha256": "730f8e5a72b65d2c5b4c2fdc3c917cc27d056c2d350c1d8ad25c00602b8cc653",
+      "bytes": 11106
+    },
+    {
+      "path": "TheoremP/TailChoice.lean",
+      "sha256": "12bb05a8ad43abadffb448e59b23375fd6b7f5a9a1949c6f291d176534a2390a",
+      "bytes": 3802
+    },
+    {
+      "path": "TheoremP/TailDirect.lean",
+      "sha256": "64ea23e624ad22c710238768ed048dd6d658b5d3ed4d382290d4ef0201c2d8f8",
+      "bytes": 7859
+    },
+    {
+      "path": "TheoremP/TailFinal.lean",
+      "sha256": "e271a5c2c4a7ea3c495832942f61b106a5346ed4aa31d03ca5503989251ec691",
+      "bytes": 2132
+    },
+    {
+      "path": "TheoremP/TailRank.lean",
+      "sha256": "10fa85844c1b0678d02eea0f43851d5a8c9df5eb5c1b63e1169f9f3d117d9af8",
+      "bytes": 2546
+    },
+    {
+      "path": "TheoremP/TheoremBq.lean",
+      "sha256": "d17f0ba3c8250fec78ac2337cc5b46b13749d2ebb40b7d83dd23235372640845",
+      "bytes": 4721
+    },
+    {
+      "path": "TheoremP/TheoremE.lean",
+      "sha256": "033fe8750cfa57e86d16571756992685337fb65bb54a68f347e8868888e015cc",
+      "bytes": 1844
+    },
+    {
+      "path": "TheoremP/Triangular.lean",
+      "sha256": "d9ffe6016dec24babf8f796c8f7b73549512e3c4909a4d2e22abe7b369d419f1",
+      "bytes": 4640
+    },
+    {
+      "path": "TheoremP/Unconditional.lean",
+      "sha256": "c423b319b629b3466785c7414e271db4aa9f4ab3a8277143277b385a2387a33b",
+      "bytes": 1148
+    },
+    {
+      "path": "TheoremP/WideW.lean",
+      "sha256": "36f897e7615f6bc5d9d436d030e12edbce395c8c78bad3a73982f2ea4a5deed3",
+      "bytes": 2702
+    },
+    {
+      "path": "TheoremP/Words.lean",
+      "sha256": "24b4ac1d8480dcd088dbecf21d8b6b5bdc52a0eb61e1ac77788397a8166f8ebc",
+      "bytes": 5252
+    },
+    {
+      "path": "audit/SolutionAudit.lean.txt",
+      "sha256": "4dc397914d5d568a34dce5fcffd7c9b4380f5e62d7b0c164edd48206bef58510",
+      "bytes": 5687
+    },
+    {
+      "path": "comparator.json",
+      "sha256": "a3470be02612147566e416fa49553894e96f125bde2a3067f6cfd36bcc5c676e",
+      "bytes": 1164
+    },
+    {
+      "path": "formalization.yaml",
+      "sha256": "d3d0ff39cd17422cdf1f86409e2924c12a4e104beb3719f3a5735327a8e9cef6",
+      "bytes": 10504
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha256": "dbc4fe7a7ee19c62b0fe52185bea6a9fa01773ffb04a5ff7cac587bcfa856f21",
+      "bytes": 3546
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "c62f547af2ff40e8a9e9db19d467781398b2bbdf15356a1c0ff627acda45b131",
+      "bytes": 2672
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+      "bytes": 29
+    },
+    {
+      "path": "provenance/EXTENSION-DIRECT-RECEIPTS.json",
+      "sha256": "de9e7d8d98e4c828fee6986a12b0b4d6fbaef499f7a21e38c68b1de52af6d960",
+      "bytes": 34274
+    },
+    {
+      "path": "provenance/EXTENSION-INTEGRATED-VERIFICATION.json",
+      "sha256": "3297c2417fb7926d5e88ddf2f364ce3aa4789b09135461740a4cb26ab3e54be2",
+      "bytes": 4665
+    },
+    {
+      "path": "provenance/EXTENSION-MODULE-PORT-MANIFEST.json",
+      "sha256": "61eb81494a8dd113a47f9004a8261398cdf60384901ca98ded633de37fbda205",
+      "bytes": 11494
+    },
+    {
+      "path": "provenance/EXTENSION-PAPER-CROSSWALK.md",
+      "sha256": "dfede6245743ef09bda39999edd1b0e9988d2c9fe4290451ffb46fe699be032f",
+      "bytes": 9018
+    },
+    {
+      "path": "provenance/EXTENSION-SOURCE-PROVENANCE.json",
+      "sha256": "f95131b21c229f6f755f61c3358c5af1b342d22cfa9885a92ed006d27fb0892f",
+      "bytes": 889
+    },
+    {
+      "path": "provenance/EXTENSION-STATIC-DEFINITIONS.json",
+      "sha256": "614647071520389f2aac38d8b543f7884a9120b266a945c57e68c20bf368dff9",
+      "bytes": 24678
+    },
+    {
+      "path": "provenance/EXTENSION-STATIC-STATEMENTS.json",
+      "sha256": "96134012dc351f536a0ce4ad24a7cb6edb851e8f43d163bd479d5726e94026d4",
+      "bytes": 9741
+    },
+    {
+      "path": "provenance/LEGACY-OMISSIONS.json",
+      "sha256": "9cd03dfedadf6767d57a692aad2d85bdb21ef2d896cf486a0fe0922cafaa823d",
+      "bytes": 14903
+    },
+    {
+      "path": "provenance/ORIGINAL-COMPARATOR.json",
+      "sha256": "adea97346eccf8549aca5652b30dfb304b4a2b91e14777c75d81c29d93d576ab",
+      "bytes": 482
+    },
+    {
+      "path": "provenance/ORIGINAL-LAKEFILE.toml",
+      "sha256": "ca7358a5d6c6419d7a00a6f7d9939cba345672a3677e08a620a7216e410c4aaa",
+      "bytes": 654
+    },
+    {
+      "path": "provenance/ORIGINAL-README.md",
+      "sha256": "b8bfcf504a60f4aaec880d1d2bff49efb4fc1a7645fdb996bd9f8053efd505f5",
+      "bytes": 4546
+    },
+    {
+      "path": "provenance/PORT.md",
+      "sha256": "a18210014a9f1b6f26417eabfa98ebaea8fb9cb41995bb3f10f00afcfa056e1a",
+      "bytes": 2342
+    },
+    {
+      "path": "provenance/VERIFICATION.md",
+      "sha256": "b3a7cef902cdcb4dd971a32e808ea49fed25e3a477a00275d10b235216571eca",
+      "bytes": 1550
+    }
+  ]
+}

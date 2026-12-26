@@ -1,0 +1,19 @@
+{
+  "challenge_module": "FregeChallenge",
+  "solution_module": "FregeSolution",
+  "theorem_names": [
+    "PublishedFrege.functionalLog",
+    "PublishedFrege.functionalUniform",
+    "PublishedFrege.writtenSurplus",
+    "PublishedFrege.forestSurplus",
+    "PublishedFrege.functionalExplicit",
+    "PublishedFrege.directUnary",
+    "PublishedFrege.directCodes",
+    "PublishedFrege.directOnto"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

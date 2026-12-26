@@ -1,6 +1,6 @@
 {
-  "challenge_module": "FregeChallenge",
-  "solution_module": "FregeSolution",
+  "challenge_module": "FregeChallengeFullV2",
+  "solution_module": "FregeSolutionFullV2",
   "theorem_names": [
     "PublishedFrege.functionalLog",
     "PublishedFrege.functionalUniform",
@@ -9,7 +9,24 @@
     "PublishedFrege.functionalExplicit",
     "PublishedFrege.directUnary",
     "PublishedFrege.directCodes",
-    "PublishedFrege.directOnto"
+    "PublishedFrege.directOnto",
+    "PublishedFrege.functionalGrowingDepth",
+    "PublishedFrege.ontoLogLower",
+    "PublishedFrege.forestLog",
+    "PublishedFrege.ontoUpper",
+    "PublishedFrege.boardBound",
+    "PublishedFrege.ontoUpperOne",
+    "PublishedFrege.codesLog",
+    "PublishedFrege.codesUniform",
+    "PublishedFrege.surplusLogMin",
+    "PublishedFrege.surplusPersistent",
+    "PublishedFrege.surplusSuperpolynomial",
+    "PublishedFrege.varyingPrimeLog",
+    "PublishedFrege.ontoSuperpolynomial",
+    "PublishedFrege.ontoPowerExample",
+    "PublishedParityComparison.parityTransfer",
+    "TheoremP.Mobius.Stage.appendixCEmptyPolicies",
+    "FregePaperArithmetic.linearSurplusRootBound"
   ],
   "permitted_axioms": [
     "propext",
@@ -17,3 +34,4 @@
     "Classical.choice"
   ]
 }
+

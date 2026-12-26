@@ -1,0 +1,138 @@
+import FregeSolutionFullV2
+import Lean.Util.CollectAxioms
+import Lean.Util.Sorry
+import Lean.Meta.Constructions.CtorIdx
+import Lean.Compiler.ImplementedByAttr
+import Lean.Util.FoldConsts
+
+open Lean Elab Command
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+/-! Solution-only declaration and transitive axiom audit. This is a proposed
+local verification runner. It is not part of the independent Challenge. -/
+
+def fregeAuditLocal (n : Name) : Bool :=
+  let s := n.toString
+  s.startsWith "TheoremP." || s == "TheoremP" || s.startsWith "ModTree." ||
+  s == "ModTree" || s.startsWith "ModFrege." || s == "ModFrege" ||
+  s.startsWith "RankApprox." || s == "RankApprox" || s.startsWith "Frege"
+
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let allowed : Array Name := #[``propext, ``Classical.choice, ``Quot.sound]
+  let mut modules : Array Name := #[]
+  let mut decls : Nat := 0
+  let mut theorems : Nat := 0
+  let mut axiomClosures : Nat := 0
+  let mut failures : Array String := #[]
+  let mut generated : Array Name := #[]
+  let mut safeLocals : Array Name := #[]
+  for m in env.allImportedModuleNames do
+    if m.toString.startsWith "FregeChallenge" then
+      failures := failures.push s!"UNEXPECTED challenge import {m}"
+  for (n, c) in env.constants do
+    if let some idx := env.getModuleIdxFor? n then
+      let m := env.allImportedModuleNames[idx.toNat]!
+      if fregeAuditLocal m then
+        if !modules.contains m then modules := modules.push m
+        decls := decls + 1
+        if c.type.hasSorry || (c.value? true).any Expr.hasSorry then
+          failures := failures.push s!"PLACEHOLDER {m} {n}"
+        match c with
+        | .axiomInfo _ => failures := failures.push s!"LOCAL AXIOM {m} {n}"
+        | .thmInfo _ => theorems := theorems + 1
+        | _ => pure ()
+        if c.isUnsafe then
+          match n with
+          | .str parent "_impl" =>
+            if (Lean.isCtorIdxCore? env parent).isSome &&
+                Lean.Compiler.getImplementedBy? env parent == some n &&
+                (env.find? parent).any (fun p => !p.isUnsafe && p.type == c.type) then
+              generated := generated.push n
+            else failures := failures.push s!"UNEXPECTED UNSAFE DECLARATION {m} {n}"
+          | _ => failures := failures.push s!"UNEXPECTED UNSAFE DECLARATION {m} {n}"
+        else safeLocals := safeLocals.push n
+        let axs ← collectAxioms n
+        axiomClosures := axiomClosures + 1
+        for ax in axs do
+          if !allowed.contains ax then
+            failures := failures.push s!"NONSTANDARD AXIOM {m} {n}: {ax}"
+  -- Every reachable proof dependency is safe. Check the direct incoming edges
+  -- to each runtime metadata stub from *all* safe local constants. Mathlib and
+  -- base Lean modules precede local modules and cannot refer to these stubs.
+  let mut checkedEdges : Nat := 0
+  for n in safeLocals do
+    let some c := env.find? n | throwError m!"Missing local declaration {n}"
+    let mut refs := c.type.getUsedConstants
+    if let some v := c.value? true then refs := refs ++ v.getUsedConstants
+    match c with
+    | .inductInfo v => refs := refs ++ v.ctors.toArray ++ v.all.toArray
+    | .ctorInfo v => refs := refs.push v.induct
+    | .recInfo v =>
+      refs := refs ++ v.all.toArray
+      for rule in v.rules do refs := (refs.push rule.ctor) ++ rule.rhs.getUsedConstants
+    | _ => pure ()
+    for dep in refs do
+      checkedEdges := checkedEdges + 1
+      if generated.contains dep then
+        failures := failures.push s!"LOGICAL DEPENDENCY ON UNSAFE IMPLEMENTATION {n}: {dep}"
+  for helper in generated do logInfo m!"Compiler-generated ctorIdx executable helper, implementedBy metadata only: {helper}"
+  logInfo m!"Checked {safeLocals.size} safe local declarations and {checkedEdges} direct logical dependency edges; {generated.size} generated runtime-only helper names."
+  logInfo m!"Solution-only audit: {modules.size} local imported modules; {decls} local declarations; {theorems} theorems; {axiomClosures} transitive axiom checks."
+  if decls == 0 || theorems == 0 then
+    throwError "No local proof declarations audited"
+  if !failures.isEmpty then
+    for failure in failures do logError m!"{failure}"
+    throwError m!"Solution-only audit failed with {failures.size} entries"
+  logInfo "PASS: all local declaration axiom closures are standard-only; no local axioms, unsafe logical dependencies, placeholders, or Challenge imports; the generated runtime-only helpers are explicitly identified and excluded from the logical graph."
+
+#print axioms PublishedFrege.functionalLog
+
+#print axioms PublishedFrege.functionalUniform
+
+#print axioms PublishedFrege.writtenSurplus
+
+#print axioms PublishedFrege.forestSurplus
+
+#print axioms PublishedFrege.functionalExplicit
+
+#print axioms PublishedFrege.directUnary
+
+#print axioms PublishedFrege.directCodes
+
+#print axioms PublishedFrege.directOnto
+
+#print axioms PublishedFrege.functionalGrowingDepth
+
+#print axioms PublishedFrege.ontoLogLower
+
+#print axioms PublishedFrege.forestLog
+
+#print axioms PublishedFrege.ontoUpper
+
+#print axioms PublishedFrege.boardBound
+
+#print axioms PublishedFrege.ontoUpperOne
+
+#print axioms PublishedFrege.codesLog
+
+#print axioms PublishedFrege.codesUniform
+
+#print axioms PublishedFrege.surplusLogMin
+
+#print axioms PublishedFrege.surplusPersistent
+
+#print axioms PublishedFrege.surplusSuperpolynomial
+
+#print axioms PublishedFrege.varyingPrimeLog
+
+#print axioms PublishedFrege.ontoSuperpolynomial
+
+#print axioms PublishedFrege.ontoPowerExample
+
+#print axioms PublishedParityComparison.parityTransfer
+
+#print axioms TheoremP.Mobius.Stage.appendixCEmptyPolicies
+
+#print axioms FregePaperArithmetic.linearSurplusRootBound

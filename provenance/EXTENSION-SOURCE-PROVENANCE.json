@@ -1,0 +1,16 @@
+{
+  "original_exact_git_pin": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+  "original_pdf_sha256": "1e95fe880afe96f5f0300375d9df11db231c16e5ec2e4f4dc442670f2ecdb063",
+  "original_supplement_sha256": "4790e2644018e05ad6c5ecff2f1875765f0658714401606d3bba065ce2cd8d12",
+  "original_tracked_count": 411,
+  "original_three_candidate_overlays": [
+    "README.md",
+    "comparator.json",
+    "lakefile.toml"
+  ],
+  "new_lean_modules": 43,
+  "direct_checked_source_modules": 39,
+  "planned_independent_endpoint_count": 25,
+  "candidate_status": "Integrated source and strict semantic/axiom comparisons verified locally; all three stock kernels accepted the exact exported solution. Official isolated preflight still required.",
+  "metadata_revision": "Scope wording, exact quantifiers and citations reviewed for the full source package; no changes to mathematical declarations or proof source."
+}

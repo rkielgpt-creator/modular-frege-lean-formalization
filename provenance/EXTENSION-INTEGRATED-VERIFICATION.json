@@ -1,0 +1,91 @@
+{
+  "status": "Local verification only. The exact v3 integrated package build and strict stock export-input semantic comparison with permitted axioms passed; ordinary official isolated kernel preflight required on final exact release commit. No public release or registry acceptance asserted.",
+  "checked_source_manifest_sha256": "3e8f34f9676605b725ed56cb2bf07921c9a291e2a769a3d551ba0444ab3172f5",
+  "final_overlay_scope": "Documentation, local independent audit runner (identical to checked runner), and stale Challenge comment only; no theorem, mathematical definition or proof changes. Final exact manifest is separately frozen. The release metadata and official preflight workflow are added without changing Lean source.",
+  "integrated_build_jobs": 7457,
+  "challenge_intentional_holes": 25,
+  "solution_local_declarations": 14522,
+  "solution_local_modules_with_declarations": 431,
+  "solution_local_theorems": 9106,
+  "all_transitive_closures_standard_only": true,
+  "safe_local_declarations": 14513,
+  "logical_dependency_edges": 947989,
+  "compiler_generated_runtime_only_helpers": 9,
+  "no_local_axiom_placeholder_or_challenge_import": true,
+  "all_25_targets_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "stock_semantic_comparison": "Passed compareAt (theorem statements and recursively used definitions) and checkAxioms; then attempted isolated Lean kernel. Exact error is host bwrap NETLINK_ROUTE permission, not an executed kernel proof rejection. No sandbox option relaxed.",
+  "ordinary_local_isolated_comparator": "Could not launch dependency resolution: bwrap cannot create /root on read-only host.",
+  "stock_export_sha256": {
+    "challenge": "3e8c1bd9adbec9f8da0432066fb9fbaa8a9dc11e5995ed7b4ce2259b4a10991c",
+    "solution": "d889120db65fe170c6ddf29c5530f6c7d5c172afdc1f9cd70c08d123ec3cc0a1"
+  },
+  "direct_local_stock_kernel_status": [
+    "export comparator: 1",
+    "Lean default kernel: 0 (06:42:02 UTC)",
+    "con-ron verified: 0 (06:43:39 UTC)",
+    "NanoDa: 0 (06:44:19 UTC)"
+  ],
+  "file_receipts": {
+    "final-preflight-20261226-0637-v3/build.log": {
+      "sha256": "427eb2d38af976f55c74201729ff0e2e597b168b3d31154f12d1ed2e7721b650",
+      "bytes": 225058
+    },
+    "final-preflight-20261226-0637-v3/source-before.txt": {
+      "sha256": "c699ea5614372fd2544caf8f41841ced7ef35146df07586aadc47e5d7e70b462",
+      "bytes": 110
+    },
+    "final-preflight-20261226-0630/solution-axiom-audit-runtime-v2.log": {
+      "sha256": "df1a0e8e6662e7faefb89a85bf85a7ef11a414b7c8c431e42c596e0668ab2e1f",
+      "bytes": 3818
+    },
+    "final-preflight-20261226-0630/solution-axiom-audit.log": {
+      "sha256": "b876ac8dbb998bd8e875d420d9482870a9f9b343d99712316934c6934b55f00c",
+      "bytes": 3584
+    },
+    "final-preflight-20261226-0630/ordinary-comparator.log": {
+      "sha256": "885291c30c4e5ae20ad115c4392ae5048e3730e718ed742fa8a6ac77ca3f4e16",
+      "bytes": 104
+    },
+    "final-preflight-20261226-0630/ordinary-comparator-status.txt": {
+      "sha256": "acc60921db23f4951c5546fd1a751e65a0db8fe0f3a31530cf861fc89ce59612",
+      "bytes": 27
+    },
+    "final-preflight-20261226-0637-v3/export-comparator.log": {
+      "sha256": "e1228622dbe57be7decc707b1f730a6f49cf2b62cbd94d8320e2a8855a642310",
+      "bytes": 196
+    },
+    "final-preflight-20261226-0637-v3/export-sha256.txt": {
+      "sha256": "51e228aec62218364c7e4ea06585524e3015941dbed74e050adfc8828a5d0d03",
+      "bytes": 406
+    },
+    "final-preflight-20261226-0637-v3/export-resource-check.txt": {
+      "sha256": "013f7469cb81ce7aa020571d27520527e4acc51d5e7aa140cd677a3944b9bbe5",
+      "bytes": 46
+    },
+    "final-preflight-20261226-0637-v3/direct-kernel-status.txt": {
+      "sha256": "dad7863d8ea1d19f5de2c77ad4f55cb16cb3d0c668a50b07f5f85b668d46c8ab",
+      "bytes": 119
+    },
+    "final-preflight-20261226-0637-v3/lean-kernel.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "final-preflight-20261226-0637-v3/con-ron.log": {
+      "sha256": "aab025db3b2ce4c13cdc8f34884f332b5588e78088b488f59ff7f684cc56a35d",
+      "bytes": 257
+    },
+    "final-preflight-20261226-0637-v3/nanoda.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "final-preflight-20261226-0637-v3/nanoda-config.json": {
+      "sha256": "766ed1c97071982ac6764408d4ab2eeeaca27c5a8c3727c2c6c80628889cf260",
+      "bytes": 301
+    }
+  },
+  "file_receipts_scope": "Exact content hashes of retained local verification records, recoverable from the author\u2019s private backup. Public reproduction instructions are in README.md."
+}

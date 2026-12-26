@@ -1,0 +1,248 @@
+{
+  "status": "SOURCE PREVIEW ONLY; NOT VERIFIED OR PUBLISHABLE",
+  "original_package_pin": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+  "modules": [
+    {
+      "file": "FregePaperArithmetic.lean",
+      "source_sha256": "33b1fe0ee2617b0562d3dcc9b8ffd1766b6071b8ae8c8da2e49d750b5f34f559",
+      "preview_sha256": "3cf856dbb2138aec23176c6b0322cdff8411c78cf4e3520e20597709aa5d9e6c"
+    },
+    {
+      "file": "FregeOntoUpper.lean",
+      "source_sha256": "d5417dc128b341c5d9d4ce940700bd1b794807b058190eaf1972287e8e29b4ca",
+      "preview_sha256": "df92c7640f010b1bd2f81af4d1c0d8e0dea8972bf418c6b7536a61a460655cab"
+    },
+    {
+      "file": "FregePaperAsymptotic.lean",
+      "source_sha256": "3289cd873018f2001cd0edeb5519484829b56b502319b0811c3f8e8a80215ace",
+      "preview_sha256": "f559189aff11800129ea909565c751c4fe58362a252404051a568eb5646bd1ce"
+    },
+    {
+      "file": "FregePaperAsymptoticMore.lean",
+      "source_sha256": "f49a1a6ae39a94da0f9eeb06eee30089d8d326544da8b394eea6f3a2952ccf59",
+      "preview_sha256": "402addde54a1b00409c741f7bc73ed851bb40870119119b474241d3a088cf18c"
+    },
+    {
+      "file": "FregePaperDeductions.lean",
+      "source_sha256": "3bd7d2ef57084787e284d9575b92b201b43fb26bd900f1bd7633179e62a70332",
+      "preview_sha256": "08ed7f59f1af30416516669b91658a7099cd0941e1ee34341881b2ba06e66cec"
+    },
+    {
+      "file": "FregeParityComparisonV2.lean",
+      "source_sha256": "efa071b59b69c00b4ebdd2a88b8238e4c11db1c12039ae14764e7210141b4c5b",
+      "preview_sha256": "4a59ee072def3f6672b72e4a37d7b1608f3a03907ca5bd4fdb9f738a13e219a9"
+    },
+    {
+      "file": "FregeAppendixCCount.lean",
+      "source_sha256": "4559efd57a7931e6854405c4d314afcf2b9f3969f68d734f5d926258c5fba1b3",
+      "preview_sha256": "f6d77842d6b27f9c1fe32c85c9ffc09879f6343a379fbdf21b9f7257e6c08464"
+    },
+    {
+      "file": "FregeAppendixCHalfSet.lean",
+      "source_sha256": "ef75553b5f153c4bc676beb321c42323dd4671cd9bf749adce178e447a513ac3",
+      "preview_sha256": "ffcd417847d3b7b903ce76449cd7c1992b3ff2a7852382e302863752ca6b95ed"
+    },
+    {
+      "file": "FregeAppendixCCover.lean",
+      "source_sha256": "31af2300d1304dad4a44ad4c907c95fc71b257e935f1cb36335782eb510f3ef8",
+      "preview_sha256": "5ed8b277b7942a135627c63db46f1515607efd2c0ea3150449f471030e9510aa"
+    },
+    {
+      "file": "FregeAppendixCBinomial.lean",
+      "source_sha256": "481c6f2efa4c380c1e24a23a4edcbcf94f97b8ecf76495f19e4c6494a77f5ba4",
+      "preview_sha256": "0ed470daa5d444def404865a474a3cf68d8b7cd4540d2acfb6f3b9a51b9d2728"
+    },
+    {
+      "file": "FregeAppendixCTermCounts.lean",
+      "source_sha256": "1d750c00b4c850f733bed323fcec9c2088c3462da8f4178eac17129cee721a39",
+      "preview_sha256": "8beae8129dc6c8d72a611820f4034f6e1ae9f3ad4413c35c42cac1e09f382c86"
+    },
+    {
+      "file": "FregeAppendixCConstants.lean",
+      "source_sha256": "0a9a8b74c53bd75ff0dbde050ca04e5c2ed2898363f08c562b9e6857a7bef55f",
+      "preview_sha256": "f90cdce158d1cb52e5d918ef377bd1e46238fc94e4e795790bd1f16dcb73d6ed"
+    },
+    {
+      "file": "FregeAppendixCProbTools.lean",
+      "source_sha256": "814912d896a56691685824d6976887f5693e7349f1265da84016bd0e0f97d4d6",
+      "preview_sha256": "54890980e6739f65d2c114d31c11d127cae182a008aa726b3b164c89560cb9e9"
+    },
+    {
+      "file": "FregeAppendixCTermProb.lean",
+      "source_sha256": "c5d8e00d504739a724d7587daab872cf75e09c394ead0aa1a8e64956bef0195e",
+      "preview_sha256": "fca10c14ade3864395a5e9e4c7153ac4e37a46042095904946072e55a89687bc"
+    },
+    {
+      "file": "FregeAppendixCCondition.lean",
+      "source_sha256": "4534efb02b5a4b1cd4a1a0e2397318bd9b97f08778b29494931ebeaa39a1e2b3",
+      "preview_sha256": "28823b08c0d6b978c1091b9a92613169990c4cb70ce91c7e1a706fa00bd6aa42"
+    },
+    {
+      "file": "FregeAppendixCShapeProb.lean",
+      "source_sha256": "4ace25e08fff4ebc7bf31f80faabfb7b542b01032a7209ec8309b421a85c705b",
+      "preview_sha256": "eea01ee44888812faf598b160d7f2d19ba9170c0675eebb18e0601896e44eb47"
+    },
+    {
+      "file": "FregeAppendixCListShapeBudget.lean",
+      "source_sha256": "1b8b75205435bef962f96648ebf5e9d2ec5d3d43e835414afb3fbfc4e425b319",
+      "preview_sha256": "ce000e1d974d23374c142e8fcbc71965ae756c9e45d33eb249325261721bfd37"
+    },
+    {
+      "file": "FregeAppendixCGoodListDefs.lean",
+      "source_sha256": "230c1dccad51be31314b72624554366a059bec3e95e1b9fcb92fe82d1a936495",
+      "preview_sha256": "4819e1e0c9f43286f845276e3da3b63f3b84849736911e7b27dbee60e0d883bf"
+    },
+    {
+      "file": "FregeAppendixCGoodListFinish.lean",
+      "source_sha256": "1313e165213c5cc5311d871860babc151bef830a04a0f2f2c4a3b91f2cfbfef3",
+      "preview_sha256": "f898dcfc43221f0a0365aacbc9ee3fe81d01b9c08dc71d2030d9f147da844326"
+    },
+    {
+      "file": "FregeAppendixCConditionedPair.lean",
+      "source_sha256": "5832a88853985338b1cfccea226af5273c9b061115fcb463d97c3cd2139f14fd",
+      "preview_sha256": "df357e040c71734e5c4068a23a5f2269a8e0fd808203f4ba26607051fac0e0f8"
+    },
+    {
+      "file": "FregeAppendixCGoodListGeneric.lean",
+      "source_sha256": "9a4395aa0910e907bfddf0f96cfce5fd14d1afc8311acee6daae6f2585fd5db2",
+      "preview_sha256": "b6130e239bf76cd01d8db17581fb24ccd35b2eaad363a51caa4d159c0b68dc24"
+    },
+    {
+      "file": "FregeAppendixCGoodListCore.lean",
+      "source_sha256": "548af369caef0403afb934f294cccb41668b459f87d9da1c300f7a26e42a93be",
+      "preview_sha256": "5834cf7486711665433cc8a78b5465a9d97a7e05546556ef820e16a7714931b5"
+    },
+    {
+      "file": "FregeAppendixCGoodList.lean",
+      "source_sha256": "4ef5b7a5eb1715ac9d99bc72dc00ec218a4709c44dd30591743b25059f76fc18",
+      "preview_sha256": "a10ef1cfe1ba6c62e302c281e895537c143568a0fa03a216250412cde2142e39"
+    },
+    {
+      "file": "FregeAppendixCDeterministic.lean",
+      "source_sha256": "c1a24400d5fceec4066af470eb7abf8738a60b156632e2a112318a30b5ad57b2",
+      "preview_sha256": "ceb6c1257b042f6dd6959399356d6e740aef40d172f4ba390db8903cb6722874"
+    },
+    {
+      "file": "FregeAppendixCSupportCount.lean",
+      "source_sha256": "dccf031e36cad80f79d9fdf4495eb542506a771594f8b5938e88643b6f28ebfc",
+      "preview_sha256": "f39c3e9e990f36df2e1e8455049e1f7666f8480ae08acd58cedef09a76163b68"
+    },
+    {
+      "file": "FregeAppendixCGeometry.lean",
+      "source_sha256": "8744fabcb13ed3f60e71c290abb6b7decc969fedc2de45bfd46ea5bb8abd6479",
+      "preview_sha256": "e72f38f7a5997832dd4e3fb6da297cc4a3f95e523cb776d71ce9741f2bc94cb1"
+    },
+    {
+      "file": "FregeAppendixCPair.lean",
+      "source_sha256": "18ffdb790591cc4dbf125fecabe1418eb6a07e336329b8c3ceca0f9d9695bb11",
+      "preview_sha256": "a7bcab113ee6efc45aac48dd9808d1bd324daa245b5d7fa63d4738579f68d6b8"
+    },
+    {
+      "file": "FregeAppendixCBudgets.lean",
+      "source_sha256": "e68a88427544e05d57a5ac73c9334d555e6194b7856d27f6759cda1d5f0a2933",
+      "preview_sha256": "4f2ec708aff1dc35d7b9713c21eabe497231f26816878bf92ee43be99e799f1c"
+    },
+    {
+      "file": "FregeAppendixCGeoLinkPair.lean",
+      "source_sha256": "7897152841e2d18690e7a2bb9647d3ccb7ebd5aa972f990ad630a5f90d5de1c6",
+      "preview_sha256": "50d3fd283f084c2d379422565ad369c112ab805852801d73ac87438e9f55cf0c"
+    },
+    {
+      "file": "FregeAppendixCGeoLinkTerms.lean",
+      "source_sha256": "ef43008b5f50123e128842d0cadc647d99790cd2a431132540aac891cf0d041e",
+      "preview_sha256": "197c45a3082f9791fa1e2e0bfccea3d3d60a3c4cf35fe580d2a07a71479950f7"
+    },
+    {
+      "file": "FregeAppendixCGeoLink.lean",
+      "source_sha256": "69431eacf710f6fc78e4b5c3e66c967eeff020227e25c69e6ef1a42e1b1e9118",
+      "preview_sha256": "d9977152752ef9b80d1bca3bd0a18a471b8ae6ab0f6e53c737720a54c5f54e65"
+    },
+    {
+      "file": "FregeAppendixCPolicy.lean",
+      "source_sha256": "534a578f2cdd74b7cfa95a37be5d3d2f97abe76bc18b0444ea7602fad43f92d9",
+      "preview_sha256": "902422bbedf6c9becb196ea9f9085100a7efc7fa2a8c547e6428890bc98e8bb5"
+    },
+    {
+      "file": "FregeAppendixCFormula.lean",
+      "source_sha256": "750c42def630f8562f0d235ed5d50c659d39f882d29fc9a34d28e2cae3ea1980",
+      "preview_sha256": "554f617a0bc13b18e131992aaa39be3b9ac6d21f452f3cf3964317d8b30c1a3b"
+    },
+    {
+      "file": "FregeAppendixCForOrder.lean",
+      "source_sha256": "555df66d8e5f460873aec33eb0dd4e2fa224cc6ed30bd684faa898d22a93ed66",
+      "preview_sha256": "ed1b868643fa8aea73809dd42f37ec5698aa2e88175e4adfad91f66e7737ab00"
+    },
+    {
+      "file": "FregeAppendixCGoodListUniverse.lean",
+      "source_sha256": "e43bf5c0ca31162b950f253e2c9d9e1fcea42894969003f7225e3c42f623253e",
+      "preview_sha256": "526e9b3248bdf0d6b2b86b124e565b81b2a777b0cd37ff9cd2d585d7a176c7ce"
+    },
+    {
+      "file": "FregeAppendixCPairProb.lean",
+      "source_sha256": "4204c77655df5613270f6298a245c74d9171da20548540251859963868eee289",
+      "preview_sha256": "da73ffaf45cd93d7f840f6ebd34e6a7a237587bdd5525e77f8f7ee6530aa5cb1"
+    },
+    {
+      "file": "FregeAppendixCCollectionCover.lean",
+      "source_sha256": "548b551570717eb278a1d24c74823af1740e3d2f00b51d24cd390610c4354cfc",
+      "preview_sha256": "bf3007a8d4db42a61bc048f92416c6317386034b2f27ad3befeb4bedf2f3605f"
+    },
+    {
+      "file": "FregeAppendixCActual.lean",
+      "source_sha256": "648dae55b815cb09e5aab05bfa0d44c48cff8d4218430215e966b576d0570fa3",
+      "preview_sha256": "653c9dd29e563fd83c2c96f0059a21053c9d6b22ace482f2f9d241c40e591f1c"
+    },
+    {
+      "file": "FregeAppendixCFull.lean",
+      "source_sha256": "0e4f828965b03fbf05fdf6fdfed83ee3d9093fa3218597c74bde890e6fbef25a",
+      "preview_sha256": "875a8e314f9472aa9f2e6e1f8e5ccb038060b33fcb6e2b974ea9de64233fd531"
+    },
+    {
+      "file": "FregeChallengeCoreV2.lean",
+      "source_sha256": "ac70916b31176f5a48fd2d5e8c34394a7ae0f02e0c20232911016172f12b4220",
+      "preview_sha256": "ac70916b31176f5a48fd2d5e8c34394a7ae0f02e0c20232911016172f12b4220"
+    },
+    {
+      "file": "FregeChallengeAppendixC.lean",
+      "source_sha256": "6c89e6e1bda52a1d0d7fa4d5ef02e5c905ee2ea7d782e1468beabe10a95438aa",
+      "preview_sha256": "6c89e6e1bda52a1d0d7fa4d5ef02e5c905ee2ea7d782e1468beabe10a95438aa"
+    },
+    {
+      "file": "FregeChallengeFullV2.lean",
+      "source_sha256": "f42b86105c9e21c5e45ee8e2ed6b4e166ff0782682c51445d7033ebc5ce0be46",
+      "preview_sha256": "f42b86105c9e21c5e45ee8e2ed6b4e166ff0782682c51445d7033ebc5ce0be46"
+    },
+    {
+      "file": "FregeSolutionFullV2.lean",
+      "source_sha256": "cd375f2e2a80de6e9b9d8c3a316d4de4b9af32df7a5aef3f447564b03874335f",
+      "preview_sha256": "cd375f2e2a80de6e9b9d8c3a316d4de4b9af32df7a5aef3f447564b03874335f"
+    }
+  ],
+  "theorem_names": [
+    "PublishedFrege.functionalLog",
+    "PublishedFrege.functionalUniform",
+    "PublishedFrege.writtenSurplus",
+    "PublishedFrege.forestSurplus",
+    "PublishedFrege.functionalExplicit",
+    "PublishedFrege.directUnary",
+    "PublishedFrege.directCodes",
+    "PublishedFrege.directOnto",
+    "PublishedFrege.functionalGrowingDepth",
+    "PublishedFrege.ontoLogLower",
+    "PublishedFrege.forestLog",
+    "PublishedFrege.ontoUpper",
+    "PublishedFrege.boardBound",
+    "PublishedFrege.ontoUpperOne",
+    "PublishedFrege.codesLog",
+    "PublishedFrege.codesUniform",
+    "PublishedFrege.surplusLogMin",
+    "PublishedFrege.surplusPersistent",
+    "PublishedFrege.surplusSuperpolynomial",
+    "PublishedFrege.varyingPrimeLog",
+    "PublishedFrege.ontoSuperpolynomial",
+    "PublishedFrege.ontoPowerExample",
+    "PublishedParityComparison.parityTransfer",
+    "TheoremP.Mobius.Stage.appendixCEmptyPolicies",
+    "FregePaperArithmetic.linearSurplusRootBound"
+  ]
+}

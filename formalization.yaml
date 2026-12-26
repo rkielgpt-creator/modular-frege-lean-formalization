@@ -1,105 +1,163 @@
 version: v0.4
 project:
-  name: "Written-size lower bounds for prime-modular Frege pigeonhole refutations"
-  description: >-
-    A formalization of the principal finite lower bounds in Ryan Kielhorn's 23 December 2026
-    preprint (Zenodo DOI 10.5281/zenodo.25571704). For each prime p and fixed depth d at least 2,
-    refutations in the specified syntactic modular Frege calculus of unary pigeonhole formulas
-    with N+1 pigeons and N holes have written size at least exponential in N to the power
-    1/(6d-9), uniformly in the clause subfamily. For N+B pigeons the entry also states the
-    explicit two-term finite bound with the printed constants, for both written size and the
-    number of distinct named subtrees. It includes the explicit witness bound and the direct finite unary, row-code and onto bounds of Proposition 8.1, with the onto surplus divisibility condition stated as a hypothesis. The distinct-name measure is not proof-line count. The scope
-    is bounded-depth prime-modular Frege, not arbitrary Frege or P versus NP. The licensed version-one
-    Zenodo theorem development is ported to Lean's module system, with independent local
-    implementations of the mathematical calculus, polynomial-state and rank interfaces. The
-    paper's other deductions are not all included in this entry.
-  authors: ["Ryan Kielhorn"]
-  responsible_maintainers: ["Ryan Kielhorn"]
+  name: Written-size lower bounds for prime-modular Frege pigeonhole refutations
+  description: 'A formalization of Ryan Kielhorn''s 23 December 2026 preprint (Zenodo DOI 10.5281/zenodo.25571704). For each fixed prime p and depth d at least 2, refutations in the specified syntactic prime-modular Frege calculus of any clause subfamily of the unary functional pigeonhole formula with N+1 pigeons and N holes require written size S > 2^(c*N^(1/(6d-9))) for sufficiently large N and c>0 dependent only on p,d. The 25 compared declarations include the printed finite logarithmic and explicit witness bounds, the two-term surplus tradeoff for written size and distinct canonical subtree names (not proof-line count), the growing-depth consequence, the one-way explicit-cedent parity-calculus translation, board bound, direct unary and injective row-code bounds, functional onto lower bounds with the stated divisibility and board hypotheses, and asymptotic deductions. When p does not divide the surplus B, the full functional onto formula has a depth-two refutation of size O((N+B)^2*N^2*(2N+B));
+    the B=1 instance is O(N^5). Appendix C formalizes the limitation of a particular capped support-family encoding method: put t=6(r+1), k=2^20*t, let n be polynomially bounded in t with n>=2^269*t^2, 1<=b<=n, 1<=M/n<=2^(-42)*t and D>=2*k. For sufficiently large t there is a formula collection of total written size at most 2^r on a (2M+b)-by-2M board such that for every two successive genuine matching restrictions leaving M and then n columns, some retained list in every ordering has at least (n/3)^k distinct supports of size k with weight at least one. The original query and saturation policies are proved empty for the constructed witnesses, establishing the exact equivalent independent comparison. This is a bounded-depth prime-modular Frege formalization, not a lower bound for unrestricted or mixed-modulus Frege. It formalizes the December 23 public paper, not later research.'
+  authors:
+  - Ryan Kielhorn
+  responsible_maintainers:
+  - Ryan Kielhorn
   license: CC-BY-4.0
 classification:
-  arxiv: [cs.CC, math.LO]
-  msc2020: [03F20, 03D15, 68Q15]
+  arxiv:
+  - cs.CC
+  - math.LO
+  msc2020:
+  - 03F20
+  - 03D15
+  - 68Q15
 sources:
-  - title: "A depth-size tradeoff for modular Frege refutations of the pigeonhole principle"
-    authors: ["Ryan Kielhorn"]
-    type: paper
-    relationship: formalizes
-    id: "https://doi.org/10.5281/zenodo.25571704"
-    note: "Version one, 23 December 2026. Theorems 1.1 and 1.2 and Proposition 8.1, with the public release Lean supplement."
-  - title: "Exponential lower bounds for AC0[p]-Frege on Tseitin formulas"
-    authors: ["M. Xiao"]
-    type: paper
-    relationship: background
-    id: "https://arxiv.org/abs/2612.22450v1"
-    note: "The syntactic calculus and proof-compilation framework used in the published manuscript."
-  - title: "AC0P-Frege Lean development"
-    authors: ["M. Xiao"]
-    type: other
-    relationship: background
-    id: "https://github.com/CAIMEOX/AC0P-Frege/tree/28f4fcd20026866803f4dd465e23a21c1c88f4e0/lean"
-    note: "Historical declaration-type interface and mathematical calculus background. The solution independently implements the needed interfaces locally; it neither imports nor redistributes the external Lean implementation."
-  - title: "Exponential lower bounds for the pigeonhole principle in syntactic AC0[2]-Frege at all constant depths"
-    authors: ["M. D. Izgarshev"]
-    type: paper
-    relationship: background
-    id: "https://doi.org/10.5281/zenodo.25365736"
-    note: "Prior parity-Frege result and restriction-method antecedent."
-  - title: "Degree profiles of uniform polynomial consequences: Linear lower bounds for Nullstellensatz and Polynomial Calculus"
-    authors: ["S. Riis"]
-    type: paper
-    relationship: background
-    id: "https://arxiv.org/abs/2611.07280"
-    note: "Earlier rectangular design method; supporting materials DOI 10.5281/zenodo.23965838. The formal proof constructs its needed inputs internally."
-  - title: "A degree-size relation for resolution over polynomials"
-    authors: ["S. Pang"]
-    type: paper
-    relationship: background
-    id: "https://arxiv.org/abs/2610.00837v2"
-    note: "Background for the rank method and modular proof system."
+- title: A depth-size tradeoff for modular Frege refutations of the pigeonhole principle
+  authors:
+  - Ryan Kielhorn
+  type: paper
+  relationship: formalizes
+  id: https://doi.org/10.5281/zenodo.25571704
+  note: Version one, 23 December 2026. Theorems 1.1 and 1.2, Corollaries 1.3 and 8.2, Proposition 2.1, Proposition 8.1 and 8.3, Section 2 parity comparison, explicit and asymptotic consequences, and Proposition C.1 with its actual support-family encoding scope.
+- title: Exponential lower bounds for AC0[p]-Frege on Tseitin formulas
+  authors:
+  - M. Xiao
+  type: paper
+  relationship: background
+  id: https://arxiv.org/abs/2612.22450v1
+  note: The syntactic calculus and proof-compilation framework used in the published manuscript.
+- title: AC0P-Frege Lean development
+  authors:
+  - M. Xiao
+  type: other
+  relationship: background
+  id: https://github.com/CAIMEOX/AC0P-Frege/tree/28f4fcd20026866803f4dd465e23a21c1c88f4e0/lean
+  note: Historical declaration-type interface and mathematical calculus background. The solution independently implements the needed interfaces locally; it neither imports nor redistributes the external Lean implementation.
+- title: Exponential lower bounds for the pigeonhole principle in syntactic AC0[2]-Frege at all constant depths
+  authors:
+  - M. D. Izgarshev
+  type: paper
+  relationship: background
+  id: https://doi.org/10.5281/zenodo.25365736
+  note: Prior parity-Frege result and restriction-method antecedent.
+- title: 'Degree profiles of uniform polynomial consequences: Linear lower bounds for Nullstellensatz and Polynomial Calculus'
+  authors:
+  - S. Riis
+  type: paper
+  relationship: background
+  id: https://arxiv.org/abs/2611.07280
+  note: Earlier rectangular design method; supporting materials DOI 10.5281/zenodo.23965838. The formal proof constructs its needed inputs internally.
+- title: A degree-size relation for resolution over polynomials
+  authors:
+  - S. Pang
+  type: paper
+  relationship: background
+  id: https://arxiv.org/abs/2610.00837v2
+  note: Background for the rank method and modular proof system.
 related_formalizations:
-  - title: "Original version-one Lean supplement to the Modular Frege paper"
-    authors: ["Ryan Kielhorn"]
-    id: "https://doi.org/10.5281/zenodo.25571704"
-    relationship: adapts
-    note: "The licensed published source is the basis of the module-system port. The earlier external proof interface is independently reimplemented; legacy alternate commands outside the submitted proof dependencies are omitted. The original article and proof map remain in the Zenodo record."
+- title: Original version-one Lean supplement to the Modular Frege paper
+  authors:
+  - Ryan Kielhorn
+  id: https://doi.org/10.5281/zenodo.25571704
+  relationship: adapts
+  note: The licensed published source is the basis of the module-system port. The earlier external proof interface is independently reimplemented; legacy alternate commands outside the submitted proof dependencies are omitted. The original article and proof map remain in the Zenodo record.
 status:
   sorry_count: 0
   sorry_in_definitions: 0
-  axioms: [propext, Quot.sound, Classical.choice]
-  scope: "Theorems 1.1 and 1.2 (finite, uniform, explicit witness and surplus bounds) and Proposition 8.1 (direct unary, row-code and onto bounds). No claims about full Frege."
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: Twenty-five exact compared declarations specifying bounded-depth prime-modular Frege written-size and surplus bounds, canonical subtree counts, substantial consequences and the Appendix C support-family limitation. No unrestricted or mixed-modulus Frege claim.
   main_results:
-    - declaration: "PublishedFrege.functionalLog"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.functionalUniform"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.writtenSurplus"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.forestSurplus"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.functionalExplicit"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.directUnary"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.directCodes"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
-    - declaration: "PublishedFrege.directOnto"
-      file: "FregeSolution.lean"
-      comparator_config: "comparator.json"
+  - declaration: PublishedFrege.functionalLog
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.functionalUniform
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.writtenSurplus
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.forestSurplus
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.functionalExplicit
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.directUnary
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.directCodes
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.directOnto
+    file: FregeSolution.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.functionalGrowingDepth
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.ontoLogLower
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.forestLog
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.ontoUpper
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.boardBound
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.ontoUpperOne
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.codesLog
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.codesUniform
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.surplusLogMin
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.surplusPersistent
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.surplusSuperpolynomial
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.varyingPrimeLog
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.ontoSuperpolynomial
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedFrege.ontoPowerExample
+    file: FregePaperDeductions.lean
+    comparator_config: comparator.json
+  - declaration: PublishedParityComparison.parityTransfer
+    file: FregeParityComparisonV2.lean
+    comparator_config: comparator.json
+  - declaration: TheoremP.Mobius.Stage.appendixCEmptyPolicies
+    file: FregeAppendixCFull.lean
+    comparator_config: comparator.json
+  - declaration: FregePaperArithmetic.linearSurplusRootBound
+    file: FregePaperAsymptoticMore.lean
+    comparator_config: comparator.json
 fidelity:
-  divergences: "This entry selects eight bounds from the published development with the exact finite constants, calculus, and quantifiers. Other paper-only deductions and the Appendix C support-method limitation are not compared here. The local interface implementation preserves the submitted mathematical calculus and statement surface without depending on the external Lean implementation. The port does not add post-publication research."
+  divergences: The eight original registered statements are unchanged, extended with seventeen substantial statements and deductions from the same public paper. The actual Appendix C theorem is proved in the Solution; its independently compared statement uses the separately proved equivalent empty query and saturation policies on the constructed witnesses, preserving every physical restriction, term ordering, support count and weight condition. The local calculus implementation preserves the mathematical interface without importing or redistributing external Lean proof code. No post-publication research is included.
 automation:
   methods:
-    - method: agent
-      tool_setup: "Fable 5.2 (Anthropic) and Astra 6.3 (OpenAI) are credited as the primary research and Lean agents in the original manuscript; Claude Opus 5.5 and GPT-family agents contributed to parts of the formalization. Ryan Kielhorn directed and coordinated the project. ChatGPT reviewed and revised the exposition and mathematics."
-    - method: agent
-      tool_setup: "ChatGPT Dot and supporting ChatGPT agents (underlying model identities not exposed) independently formalized the local calculus and polynomial/rank interfaces, ported the licensed version-one proof, and prepared and checked the separate Challenge and Solution."
+  - method: agent
+    tool_setup: Fable 5.2 (Anthropic) and Astra 6.3 (OpenAI) are credited as the primary research and Lean agents in the original manuscript; Claude Opus 5.5 and GPT-family agents contributed to parts of the formalization. Ryan Kielhorn directed and coordinated the project. ChatGPT reviewed and revised the exposition and mathematics.
+  - method: agent
+    tool_setup: ChatGPT Dot and supporting ChatGPT agents (underlying model identities not exposed) independently formalized the local calculus and polynomial/rank interfaces, ported the licensed version-one proof, and prepared and checked the separate Challenge and Solution.
 review:
   status: agent-reviewed
-  notes: "The final module-format local Lake build succeeded after a transparent internal proof-assembly refactor preserving the exact submitted statement surface. The solution-only audit checked 13,721 declarations across 395 local modules and 8,502 theorem axiom closures with no placeholders or nonstandard axioms. The separate structural statement comparison matched all eight theorem types and 71 public definition/type surfaces. The exact exported solution was accepted by the stock Lean, NanoDa and con-ron kernels, including 39,570 declarations checked by con-ron. The registry performs its own verification. The Challenge has eight deliberate statement holes; sorry counts concern the Solution. No independent human referee decision is claimed."
+  notes: The integrated module-format build passed 7457 jobs. The complete Solution-only transitive audit covered 14522 declarations across 431 locally imported modules, 9106 theorems and 947989 logical dependency edges; all 25 targets depend exclusively on propext, Classical.choice and Quot.sound. Nine compiler-generated constructor-index execution helpers are not referenced by any logical dependency. The stock exact export-input Comparator passed theorem-type, dependent-definition and axiom checks; its local isolated kernel subprocess could not launch because of host permission restrictions. The same exact Solution export independently passed the stock Lean, con-ron (40429 declarations) and NanoDa kernels in direct local checks. The independent Challenge intentionally has 25 statement holes; the Solution has no unproved placeholders. The official isolated Palomar preflight remains required. No human referee endorsement or new registry acceptance is claimed.

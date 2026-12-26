@@ -1,6 +1,6 @@
 name = "publishedFrege"
 version = "0.1.0"
-defaultTargets = ["FregeSolution"]
+defaultTargets = ["FregeSolutionFullV2"]
 
 # Same pinned Lean and Mathlib as the published 2026 supplement.
 # The calculus and rank interfaces have independent local implementations.
@@ -30,3 +30,133 @@ name = "FregeChallenge"
 
 [[lean_lib]]
 name = "FregeSolution"
+
+[[lean_lib]]
+name = "FregePaperArithmetic"
+
+[[lean_lib]]
+name = "FregeOntoUpper"
+
+[[lean_lib]]
+name = "FregePaperAsymptotic"
+
+[[lean_lib]]
+name = "FregePaperAsymptoticMore"
+
+[[lean_lib]]
+name = "FregePaperDeductions"
+
+[[lean_lib]]
+name = "FregeParityComparisonV2"
+
+[[lean_lib]]
+name = "FregeAppendixCCount"
+
+[[lean_lib]]
+name = "FregeAppendixCHalfSet"
+
+[[lean_lib]]
+name = "FregeAppendixCCover"
+
+[[lean_lib]]
+name = "FregeAppendixCBinomial"
+
+[[lean_lib]]
+name = "FregeAppendixCTermCounts"
+
+[[lean_lib]]
+name = "FregeAppendixCConstants"
+
+[[lean_lib]]
+name = "FregeAppendixCProbTools"
+
+[[lean_lib]]
+name = "FregeAppendixCTermProb"
+
+[[lean_lib]]
+name = "FregeAppendixCCondition"
+
+[[lean_lib]]
+name = "FregeAppendixCShapeProb"
+
+[[lean_lib]]
+name = "FregeAppendixCListShapeBudget"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodListDefs"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodListFinish"
+
+[[lean_lib]]
+name = "FregeAppendixCConditionedPair"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodListGeneric"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodListCore"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodList"
+
+[[lean_lib]]
+name = "FregeAppendixCDeterministic"
+
+[[lean_lib]]
+name = "FregeAppendixCSupportCount"
+
+[[lean_lib]]
+name = "FregeAppendixCGeometry"
+
+[[lean_lib]]
+name = "FregeAppendixCPair"
+
+[[lean_lib]]
+name = "FregeAppendixCBudgets"
+
+[[lean_lib]]
+name = "FregeAppendixCGeoLinkPair"
+
+[[lean_lib]]
+name = "FregeAppendixCGeoLinkTerms"
+
+[[lean_lib]]
+name = "FregeAppendixCGeoLink"
+
+[[lean_lib]]
+name = "FregeAppendixCPolicy"
+
+[[lean_lib]]
+name = "FregeAppendixCFormula"
+
+[[lean_lib]]
+name = "FregeAppendixCForOrder"
+
+[[lean_lib]]
+name = "FregeAppendixCGoodListUniverse"
+
+[[lean_lib]]
+name = "FregeAppendixCPairProb"
+
+[[lean_lib]]
+name = "FregeAppendixCCollectionCover"
+
+[[lean_lib]]
+name = "FregeAppendixCActual"
+
+[[lean_lib]]
+name = "FregeAppendixCFull"
+
+[[lean_lib]]
+name = "FregeChallengeCoreV2"
+
+[[lean_lib]]
+name = "FregeChallengeAppendixC"
+
+[[lean_lib]]
+name = "FregeChallengeFullV2"
+
+[[lean_lib]]
+name = "FregeSolutionFullV2"
+
