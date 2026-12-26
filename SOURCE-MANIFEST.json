@@ -193,8 +193,8 @@
     },
     {
       "path": "FregeChallengeFullV2.lean",
-      "sha256": "60ec54a809ec2b2b9f873fd13be3668ccbcc60b94c80144c0a219af8ccf1af2f",
-      "bytes": 4962
+      "sha256": "1365289411929698ac086ac7aebb0ee5926a09652341b0cedb5e547d9288b67c",
+      "bytes": 44228
     },
     {
       "path": "FregeOntoUpper.lean",
@@ -318,7 +318,7 @@
     },
     {
       "path": "SOURCE-CHECKSUMS.sha256",
-      "sha256": "e54500438db3c5a0c015289beca54d8afbc9cf1537dc3513a8f056013c01e037",
+      "sha256": "aa77336ba2a4d3a6677e9406b82b44f1622515215de0e0ca5dd3fbc983e0098f",
       "bytes": 42817
     },
     {
